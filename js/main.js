@@ -211,7 +211,7 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'elite',
       categoryName: 'مشاريع النخبة',
       status: 'available',
-      statusText: 'متاح للحجز الفوري',
+      statusText: '',
       area: '450 - 620 م²',
       rooms: '6 أجنحة ماستر ملكية',
       warranty: '25 سنة هيكل إنشائي معتمد',
@@ -229,7 +229,7 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'elite',
       categoryName: 'مشاريع النخبة',
       status: 'available',
-      statusText: 'متاح للحجز الفوري',
+      statusText: '',
       area: '380 - 480 م²',
       rooms: '5 أجنحة ماستر',
       warranty: '25 سنة هيكل إنشائي',
@@ -247,7 +247,7 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'elite',
       categoryName: 'مشاريع النخبة',
       status: 'available',
-      statusText: 'متاح للحجز',
+      statusText: '',
       area: '220 - 340 م²',
       rooms: '4 غرف نوم',
       warranty: '15 سنة شاملة',
@@ -265,7 +265,7 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'elite',
       categoryName: 'مشاريع النخبة',
       status: 'sold',
-      statusText: 'مباع بالكامل (Sold Out)',
+      statusText: '',
       area: '400 - 520 م²',
       rooms: '5 أجنحة ماستر',
       warranty: '25 سنة',
@@ -283,7 +283,7 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'series',
       categoryName: 'سلسلة رسوخ السكنية',
       status: 'available',
-      statusText: 'متاح للحجز',
+      statusText: '',
       area: '320 - 410 م²',
       rooms: '5 غرف ماستر',
       warranty: '20 سنة',
@@ -301,14 +301,14 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'series',
       categoryName: 'سلسلة رسوخ السكنية',
       status: 'sold',
-      statusText: 'مباع بالكامل',
+      statusText: '',
       area: '260 - 350 م²',
       rooms: '4 غرف نوم',
       warranty: '20 سنة',
       deed: 'تم الإفراغ للملاك',
       desc: 'تاون هاوس وأدوار سكنية مستقلة بمداخل سيارات خاصة وتشطيب سوبر ديلوكس في قلب حي النرجس الحيوي.',
       img: 'img/projects/card-235.webp',
-      features: ['مدخل خاص لكل وحدة', 'عدادات كهرباء ومياه مستقلة', 'مباع بالكامل']
+      features: ['مدخل خاص لكل وحدة', 'عدادات كهرباء ومياه مستقلة']
     },
     247: {
       id: '247',
@@ -319,7 +319,7 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'series',
       categoryName: 'سلسلة رسوخ السكنية',
       status: 'available',
-      statusText: 'متاح للحجز',
+      statusText: '',
       area: '350 - 450 م²',
       rooms: '5 أجنحة ماستر',
       warranty: '25 سنة',
@@ -337,7 +337,7 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'series',
       categoryName: 'سلسلة رسوخ السكنية',
       status: 'available',
-      statusText: 'متاح للحجز',
+      statusText: '',
       area: '360 - 430 م²',
       rooms: '5 غرف ماستر',
       warranty: '25 سنة',
@@ -355,14 +355,14 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'series',
       categoryName: 'سلسلة رسوخ السكنية',
       status: 'sold',
-      statusText: 'مباع بالكامل',
+      statusText: '',
       area: '300 - 380 م²',
       rooms: '4 غرف نوم',
       warranty: '20 سنة',
       deed: 'تم الإفراغ للملاك',
       desc: 'مجمع فلل متلاصقة بتشطيبات إيطالية وموقع استراتيجي ممتاز بالقرب من طريق الملك فهد وأبراج الأعمال.',
       img: 'img/projects/card-251.webp',
-      features: ['موقع استثماري متميز', 'تشطيبات أوروبية فاخرة', 'مباع بالكامل']
+      features: ['موقع استثماري متميز', 'تشطيبات أوروبية فاخرة']
     },
     257: {
       id: '257',
@@ -373,7 +373,7 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'series',
       categoryName: 'سلسلة رسوخ السكنية',
       status: 'available',
-      statusText: 'متاح للحجز',
+      statusText: '',
       area: '390 - 510 م²',
       rooms: '5 أجنحة ماستر',
       warranty: '25 سنة',
@@ -391,7 +391,7 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'series',
       categoryName: 'سلسلة رسوخ السكنية',
       status: 'available',
-      statusText: 'متاح للحجز',
+      statusText: '',
       area: '280 - 370 م²',
       rooms: '4 غرف نوم',
       warranty: '20 سنة',
@@ -409,14 +409,14 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'series',
       categoryName: 'سلسلة رسوخ السكنية',
       status: 'sold',
-      statusText: 'مباع بالكامل',
+      statusText: '',
       area: '310 - 400 م²',
       rooms: '4 غرف نوم',
       warranty: '20 سنة',
       deed: 'تم الإفراغ للملاك',
       desc: 'فلل دبلكس مودرن مع حدائق أسطح مجهزة لجلسات الشواء وإطلالات ساحرة على شمال الرياض.',
       img: 'img/projects/card-259.webp',
-      features: ['حديقة سطح VIP', 'تصميم دبلكس فسيح', 'مباع بالكامل']
+      features: ['حديقة سطح VIP', 'تصميم دبلكس فسيح']
     },
     261: {
       id: '261',
@@ -427,7 +427,7 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'series',
       categoryName: 'سلسلة رسوخ السكنية',
       status: 'available',
-      statusText: 'متاح للحجز',
+      statusText: '',
       area: '420 - 560 م²',
       rooms: '5 أجنحة ماستر',
       warranty: '25 سنة',
@@ -448,7 +448,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const sold = p.status === 'sold';
       q.district = [p.location?.city, p.location?.district].filter(Boolean).join(' - ');
       q.status = sold ? 'sold' : 'available';
-      q.statusText = sold ? 'مباع بالكامل' : 'متاح للحجز';
+      q.statusText = '';
       q.desc = p.overview || p.subtitle || q.desc;
       if (p.summary) {
         q.area = p.summary.areaRange;

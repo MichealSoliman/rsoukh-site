@@ -68,16 +68,16 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   const isAvailable = project.isAvailable !== false && project.status !== 'sold' && (project.availableUnits === undefined || project.availableUnits > 0);
-  const statusLabel = isAvailable ? 'متاح للحجز' : 'غير متاح';
+  const statusLabel = '';
   const totalUnits = project.totalUnits || 16;
   const soldUnits = project.soldUnits !== undefined ? project.soldUnits : (isAvailable ? 12 : totalUnits);
-  const soldUnitsText = isAvailable ? `تم بيع ${soldUnits} من أصل ${totalUnits} وحدة` : `مباع بالكامل (${totalUnits} وحدة)`;
+  const soldUnitsText = `تم بيع ${soldUnits} من أصل ${totalUnits} وحدة`;
 
   const pStatusBadge = document.getElementById('pStatusBadge');
   if (pStatusBadge) {
     pStatusBadge.innerHTML = `<span class="${isAvailable ? 'pulse-status-dot' : ''}"></span> <span>${statusLabel}</span>`;
     pStatusBadge.className = `badge-status-pill ${isAvailable ? 'available' : 'sold'}`;
-    pStatusBadge.style.display = '';
+    pStatusBadge.style.display = 'none';
   }
 
   const pSoldUnitsBadge = document.getElementById('pSoldUnitsBadge');

@@ -9,7 +9,7 @@ window.PROJECTS_DATA = {
     "category": "سلسلة رسوخ السكنية",
     "categoryKey": "series",
     "status": "sold",
-    "statusLabel": "غير متاح",
+    "statusLabel": "",
     "location": {
       "city": "جدة",
       "district": "مخطط درب الحرمين",
@@ -250,7 +250,7 @@ window.PROJECTS_DATA = {
     "category": "سلسلة رسوخ السكنية",
     "categoryKey": "series",
     "status": "available",
-    "statusLabel": "متاح للحجز",
+    "statusLabel": "",
     "location": {
       "city": "جدة",
       "district": "حي الزهراء",
@@ -550,7 +550,7 @@ window.PROJECTS_DATA = {
     "category": "سلسلة رسوخ السكنية",
     "categoryKey": "series",
     "status": "available",
-    "statusLabel": "متاح للحجز",
+    "statusLabel": "",
     "location": {
       "city": "جدة",
       "district": "حي الزهراء",
@@ -843,7 +843,7 @@ window.PROJECTS_DATA = {
     "category": "سلسلة رسوخ السكنية",
     "categoryKey": "series",
     "status": "sold",
-    "statusLabel": "غير متاح",
+    "statusLabel": "",
     "location": {
       "city": "جدة",
       "district": "حي مشرفة",
@@ -1109,7 +1109,7 @@ window.PROJECTS_DATA = {
     "category": "سلسلة رسوخ السكنية",
     "categoryKey": "series",
     "status": "available",
-    "statusLabel": "متاح للحجز",
+    "statusLabel": "",
     "location": {
       "city": "جدة",
       "district": "حي الشرفية",
@@ -1338,7 +1338,7 @@ window.PROJECTS_DATA = {
     "category": "سلسلة رسوخ السكنية",
     "categoryKey": "series",
     "status": "available",
-    "statusLabel": "متاح للحجز",
+    "statusLabel": "",
     "location": {
       "city": "جدة",
       "district": "حي مشرفة",
@@ -1634,7 +1634,7 @@ window.PROJECTS_DATA = {
     "category": "سلسلة رسوخ السكنية",
     "categoryKey": "series",
     "status": "sold",
-    "statusLabel": "غير متاح",
+    "statusLabel": "",
     "location": {
       "city": "جدة",
       "district": "حي الروضة",
@@ -1878,7 +1878,7 @@ window.PROJECTS_DATA = {
     "category": "سلسلة رسوخ السكنية",
     "categoryKey": "series",
     "status": "sold",
-    "statusLabel": "غير متاح",
+    "statusLabel": "",
     "location": {
       "city": "جدة",
       "district": "حي الزهراء",
@@ -2166,7 +2166,7 @@ window.PROJECTS_DATA = {
     "category": "سلسلة رسوخ السكنية",
     "categoryKey": "series",
     "status": "available",
-    "statusLabel": "متاح للحجز",
+    "statusLabel": "",
     "location": {
       "city": "جدة",
       "district": "حي الحمراء",
@@ -2490,7 +2490,7 @@ window.PROJECTS_DATA = {
     "category": "سلسلة رسوخ السكنية",
     "categoryKey": "series",
     "status": "available",
-    "statusLabel": "متاح للحجز",
+    "statusLabel": "",
     "location": {
       "city": "جدة",
       "district": "حي مشرفة",
@@ -2724,7 +2724,7 @@ window.PROJECTS_DATA = {
     "category": "مشاريع النخبة",
     "categoryKey": "elite",
     "status": "available",
-    "statusLabel": "متاح للحجز",
+    "statusLabel": "",
     "paymentPlan": {
       "downPayment": "10% دفعة أولى تعاقدية",
       "milestones": "دفعات ميسرة مرتبطة بمراحل الإنجاز أو إفراغ فوري للمشترين عبر البنوك المعتمدة"
@@ -3001,7 +3001,7 @@ window.PROJECTS_DATA = {
     "category": "مشاريع النخبة",
     "categoryKey": "elite",
     "status": "available",
-    "statusLabel": "متاح للحجز",
+    "statusLabel": "",
     "paymentPlan": {
       "downPayment": "15% دفعة أولى",
       "milestones": "أقساط متوافقة مع مراحل البناء أو تمويل بنكي معتمد"
@@ -3802,7 +3802,7 @@ window.PROJECTS_DATA = {
     "category": "مشاريع النخبة",
     "categoryKey": "elite",
     "status": "available",
-    "statusLabel": "متاح للحجز",
+    "statusLabel": "",
     "location": {
       "city": "جدة",
       "district": "مخطط درب الحرمين",
@@ -4040,7 +4040,7 @@ window.PROJECTS_DATA = {
     "category": "مشاريع النخبة",
     "categoryKey": "elite",
     "status": "sold",
-    "statusLabel": "غير متاح",
+    "statusLabel": "",
     "location": {
       "city": "جدة",
       "district": "حي الشرفية",

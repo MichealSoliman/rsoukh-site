@@ -57,7 +57,7 @@
       <div class="rmap-info-body">
         <div class="rmap-info-top">
           <strong>${esc(p.name)}</strong>
-          <span class="rmap-info-status ${p.sold ? 'sold' : 'available'}">${p.sold ? 'مباع بالكامل' : 'متاح للحجز'}</span>
+          
         </div>
         <span class="rmap-info-district">${esc(p.district)}</span>
         <div class="rmap-info-actions">
