@@ -7,13 +7,16 @@
 document.addEventListener('DOMContentLoaded', () => {
   // 1. Header Scroll Effect
   const header = document.querySelector('.site-header');
-  window.addEventListener('scroll', () => {
+  function updateMainHeaderScroll() {
+    if (!header) return;
     if (window.scrollY > 40) {
       header.classList.add('scrolled');
     } else {
       header.classList.remove('scrolled');
     }
-  });
+  }
+  window.addEventListener('scroll', updateMainHeaderScroll, { passive: true });
+  updateMainHeaderScroll();
 
   // 2. Mode Switcher (Full Video Hero vs Flyer Shape Cut)
   const heroSection = document.getElementById('hero');

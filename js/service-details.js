@@ -4,6 +4,20 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
+  // Header Scroll Effect (Take primary solid color on scroll)
+  const siteHeader = document.querySelector('.site-header');
+  function updateHeaderScroll() {
+    if (!siteHeader) return;
+    if (window.scrollY > 40) {
+      siteHeader.classList.add('scrolled');
+    } else {
+      siteHeader.classList.remove('scrolled');
+    }
+  }
+  window.addEventListener('scroll', updateHeaderScroll, { passive: true });
+  updateHeaderScroll();
+
+
   // 1. Dynamic Router (for service-single.html?id=...)
   if (document.body.getAttribute('data-dynamic') === 'true') {
     handleDynamicServiceRender();

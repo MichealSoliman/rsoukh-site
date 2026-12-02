@@ -14,7 +14,9 @@ window.PROJECTS_DATA = {
       "city": "جدة",
       "district": "مخطط درب الحرمين",
       "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d118804.88!2d39.18!3d21.54!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDMyJzI0LjAiTiAzOcKwMTAnNDguMCJF!5e0!3m2!1sar!2ssa!4v1",
-      "googleMapsLink": "https://maps.app.goo.gl/hL41ZK9FU5DQ7nVm8"
+      "googleMapsLink": "https://maps.app.goo.gl/gam1UhehME6xTT4c7",
+      "lat": 21.5047258,
+      "lng": 39.2349721
     },
     "specs": {
       "landArea": "260 - 350 م²",
@@ -253,7 +255,9 @@ window.PROJECTS_DATA = {
       "city": "جدة",
       "district": "حي الزهراء",
       "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d118804.88!2d39.18!3d21.54!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDMyJzI0LjAiTiAzOcKwMTAnNDguMCJF!5e0!3m2!1sar!2ssa!4v1",
-      "googleMapsLink": "https://maps.app.goo.gl/hL41ZK9FU5DQ7nVm8"
+      "googleMapsLink": "https://maps.app.goo.gl/6NMJMmzDovESFXjT9",
+      "lat": 21.5850229,
+      "lng": 39.1363089
     },
     "features": [
       {
@@ -551,7 +555,9 @@ window.PROJECTS_DATA = {
       "city": "جدة",
       "district": "حي الزهراء",
       "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d118804.88!2d39.18!3d21.54!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDMyJzI0LjAiTiAzOcKwMTAnNDguMCJF!5e0!3m2!1sar!2ssa!4v1",
-      "googleMapsLink": "https://maps.app.goo.gl/hL41ZK9FU5DQ7nVm8"
+      "googleMapsLink": "https://maps.app.goo.gl/vPEYkJzQFhyjjrvK6",
+      "lat": 21.5903122,
+      "lng": 39.1376403
     },
     "features": [
       {
@@ -842,7 +848,9 @@ window.PROJECTS_DATA = {
       "city": "جدة",
       "district": "حي مشرفة",
       "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d118804.88!2d39.18!3d21.54!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDMyJzI0LjAiTiAzOcKwMTAnNDguMCJF!5e0!3m2!1sar!2ssa!4v1",
-      "googleMapsLink": "https://maps.app.goo.gl/hL41ZK9FU5DQ7nVm8"
+      "googleMapsLink": "https://maps.app.goo.gl/FnUviYR22eoSiJXm9",
+      "lat": 21.537212,
+      "lng": 39.183453
     },
     "features": [
       {
@@ -1106,7 +1114,9 @@ window.PROJECTS_DATA = {
       "city": "جدة",
       "district": "حي الشرفية",
       "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d118804.88!2d39.18!3d21.54!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDMyJzI0LjAiTiAzOcKwMTAnNDguMCJF!5e0!3m2!1sar!2ssa!4v1",
-      "googleMapsLink": "https://maps.app.goo.gl/hL41ZK9FU5DQ7nVm8"
+      "googleMapsLink": "https://maps.app.goo.gl/bZjpeYtrXcXEwRad8",
+      "lat": 21.5247245,
+      "lng": 39.183935
     },
     "specs": {
       "landArea": "390 - 510 م²",
@@ -1333,7 +1343,9 @@ window.PROJECTS_DATA = {
       "city": "جدة",
       "district": "حي مشرفة",
       "mapEmbedUrl": "https://maps.google.com/maps?q=Al%20Nada%20Riyadh&t=&z=14&ie=UTF8&iwloc=&output=embed",
-      "googleMapsLink": "https://maps.app.goo.gl/hL41ZK9FU5DQ7nVm8"
+      "googleMapsLink": "https://maps.app.goo.gl/s8TCiT3vmnQ37nRo6",
+      "lat": 21.537226,
+      "lng": 39.184536
     },
     "features": [
       {
@@ -1627,7 +1639,9 @@ window.PROJECTS_DATA = {
       "city": "جدة",
       "district": "حي الروضة",
       "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d118804.88!2d39.18!3d21.54!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDMyJzI0LjAiTiAzOcKwMTAnNDguMCJF!5e0!3m2!1sar!2ssa!4v1",
-      "googleMapsLink": "https://maps.app.goo.gl/hL41ZK9FU5DQ7nVm8"
+      "googleMapsLink": "https://maps.app.goo.gl/MpFo1TsLdocpMD4d9",
+      "lat": 21.5665194,
+      "lng": 39.1586107
     },
     "features": [
       {
@@ -1870,7 +1884,9 @@ window.PROJECTS_DATA = {
       "district": "حي الزهراء",
       "street": "على شارع 12م",
       "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d118804.88!2d39.18!3d21.54!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDMyJzI0LjAiTiAzOcKwMTAnNDguMCJF!5e0!3m2!1sar!2ssa!4v1",
-      "googleMapsLink": "https://maps.app.goo.gl/hL41ZK9FU5DQ7nVm8"
+      "googleMapsLink": "https://maps.app.goo.gl/71RpZeTzftzfipKY9",
+      "lat": 21.5904167,
+      "lng": 39.1375
     },
     "features": [
       {
@@ -2155,7 +2171,9 @@ window.PROJECTS_DATA = {
       "city": "جدة",
       "district": "حي الحمراء",
       "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d118804.88!2d39.18!3d21.54!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDMyJzI0LjAiTiAzOcKwMTAnNDguMCJF!5e0!3m2!1sar!2ssa!4v1",
-      "googleMapsLink": "https://maps.app.goo.gl/hL41ZK9FU5DQ7nVm8"
+      "googleMapsLink": "https://maps.app.goo.gl/zzcfchtJN9fVzKM86",
+      "lat": 21.5323259,
+      "lng": 39.1743441
     },
     "features": [
       {
@@ -2477,7 +2495,10 @@ window.PROJECTS_DATA = {
       "city": "جدة",
       "district": "حي مشرفة",
       "mapEmbedUrl": "https://maps.google.com/maps?q=Al%20Nada%20Riyadh&t=&z=14&ie=UTF8&iwloc=&output=embed",
-      "googleMapsLink": "https://maps.app.goo.gl/hL41ZK9FU5DQ7nVm8"
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B3%D9%88%D8%AE%20285%20%D8%AD%D9%8A%20%D9%85%D8%B4%D8%B1%D9%81%D8%A9%20%D8%AC%D8%AF%D8%A9",
+      "lat": 21.562,
+      "lng": 39.208,
+      "approx": true
     },
     "specs": {
       "landArea": "280 - 370 م²",
@@ -2713,7 +2734,9 @@ window.PROJECTS_DATA = {
       "district": "حي الحمراء",
       "street": "بالقرب من طريق الأمير تركي بن عبدالعزيز الأول وشارع الخير",
       "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d118804.88!2d39.18!3d21.54!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDMyJzI0LjAiTiAzOcKwMTAnNDguMCJF!5e0!3m2!1sar!2ssa!4v1",
-      "googleMapsLink": "https://maps.app.goo.gl/hL41ZK9FU5DQ7nVm8"
+      "googleMapsLink": "https://maps.app.goo.gl/smmtAZ6hoAnpAKut6",
+      "lat": 21.5319375,
+      "lng": 39.1735625
     },
     "specs": {
       "landArea": "450 - 620 م²",
@@ -2987,7 +3010,9 @@ window.PROJECTS_DATA = {
       "city": "جدة",
       "district": "مخطط درب الحرمين",
       "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d118804.88!2d39.18!3d21.54!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDMyJzI0LjAiTiAzOcKwMTAnNDguMCJF!5e0!3m2!1sar!2ssa!4v1",
-      "googleMapsLink": "https://maps.app.goo.gl/hL41ZK9FU5DQ7nVm8"
+      "googleMapsLink": "https://maps.app.goo.gl/bQyRQyF1eFhTb6tAA",
+      "lat": 21.5033955,
+      "lng": 39.2324375
     },
     "features": [
       {
@@ -3783,7 +3808,9 @@ window.PROJECTS_DATA = {
       "district": "مخطط درب الحرمين",
       "street": "طريق أبي بكر الصديق رضي الله عنه",
       "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d118804.88!2d39.18!3d21.54!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDMyJzI0LjAiTiAzOcKwMTAnNDguMCJF!5e0!3m2!1sar!2ssa!4v1",
-      "googleMapsLink": "https://maps.app.goo.gl/hL41ZK9FU5DQ7nVm8"
+      "googleMapsLink": "https://maps.app.goo.gl/vmd4YLbzU3n2KvKL9",
+      "lat": 21.504825,
+      "lng": 39.2283874
     },
     "specs": {
       "landArea": "220 - 340 م²",
@@ -4018,7 +4045,9 @@ window.PROJECTS_DATA = {
       "city": "جدة",
       "district": "حي الشرفية",
       "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d118804.88!2d39.18!3d21.54!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDMyJzI0LjAiTiAzOcKwMTAnNDguMCJF!5e0!3m2!1sar!2ssa!4v1",
-      "googleMapsLink": "https://maps.app.goo.gl/hL41ZK9FU5DQ7nVm8"
+      "googleMapsLink": "https://maps.app.goo.gl/9enRHD1vbTdayi237",
+      "lat": 21.5167708,
+      "lng": 39.1849012
     },
     "features": [
       {

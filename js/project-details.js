@@ -6,6 +6,19 @@
  */
 
 document.addEventListener('DOMContentLoaded', async () => {
+  // 0. Header Scroll Effect (Take primary solid color on scroll)
+  const siteHeader = document.querySelector('.site-header');
+  function updateHeaderScroll() {
+    if (!siteHeader) return;
+    if (window.scrollY > 40) {
+      siteHeader.classList.add('scrolled');
+    } else {
+      siteHeader.classList.remove('scrolled');
+    }
+  }
+  window.addEventListener('scroll', updateHeaderScroll, { passive: true });
+  updateHeaderScroll();
+
   // 1. Get Project ID from URL query parameters (e.g. ?id=elite)
   const urlParams = new URLSearchParams(window.location.search);
   const projectId = urlParams.get('id') || 'elite';
@@ -822,25 +835,19 @@ document.addEventListener('DOMContentLoaded', async () => {
           <div class="p-card-media">
             <img src="${simImg}" alt="${sim.name}" loading="lazy">
             <div class="p-card-overlay"></div>
-            <div class="p-card-top-badges">
-              <span class="p-category-tag ${sim.categoryKey === 'elite' ? 'tag-elite' : 'tag-series'}">${sim.category || 'مشروع سكني'}</span>
-              <span class="p-status-pill ${sim.status === 'available' ? 'pill-available' : 'pill-sold'}">
-                <span class="dot"></span> ${sim.statusLabel || 'متاح'}
-              </span>
-            </div>
             <span class="p-code-badge">${sim.code || ''}</span>
           </div>
           <div class="p-card-body">
+            <h3 class="p-card-title">${sim.name}</h3>
             <div class="p-card-location">
               <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-              <span>${sim.location?.district || 'الرياض'}</span>
+              <span>${sim.location?.city ? `${sim.location.city} - ${sim.location.district}` : (sim.location?.district || 'جدة')}</span>
             </div>
-            <h3 class="p-card-title">${sim.name}</h3>
             <p class="p-card-type">${sim.subtitle || ''}</p>
             
             <div class="p-card-footer">
               <a href="project-single.html?id=${sim.id}" class="p-card-link-btn" style="width:100%;justify-content:center;">
-                <span>عرض الصرح</span>
+                <span>عرض المشروع</span>
                 <svg viewBox="0 0 24 24"><path d="M14 7l-5 5 5 5V7z"/></svg>
               </a>
             </div>
