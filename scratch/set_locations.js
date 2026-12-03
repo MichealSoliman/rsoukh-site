@@ -25,10 +25,7 @@ const LOCATIONS = {
   '259':  { lat: 21.5665194, lng: 39.1586107, link: 'https://maps.app.goo.gl/MpFo1TsLdocpMD4d9' },
   '251':  { lat: 21.5372120, lng: 39.1834530, link: 'https://maps.app.goo.gl/FnUviYR22eoSiJXm9' },
   '258':  { lat: 21.5372260, lng: 39.1845360, link: 'https://maps.app.goo.gl/s8TCiT3vmnQ37nRo6' },
-  '261':  { lat: 21.5904167, lng: 39.1375000, link: 'https://maps.app.goo.gl/71RpZeTzftzfipKY9' },
-
-  // ---- temporary position (no link yet) ----
-  '285':  { lat: 21.5620, lng: 39.2080, approx: true, link: search('رسوخ 285 حي مشرفة جدة') }
+  '261':  { lat: 21.5904167, lng: 39.1375000, link: 'https://maps.app.goo.gl/71RpZeTzftzfipKY9' }
 };
 
 const jsonPath = path.join(ROOT, 'data/projects.json');

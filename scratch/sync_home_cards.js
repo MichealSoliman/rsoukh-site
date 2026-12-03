@@ -48,6 +48,10 @@ html = html.replace(/<article class="project-matrix-card"[\s\S]*?<\/article>/g, 
     .replace(/(<div class="p-card-location">[\s\S]*?<\/svg>\s*<span>)[^<]*(<\/span>)/, `$1${city} - ${district}$2`)
     .replace(/(<p class="p-card-type">)[^<]*(<\/p>)/, `$1${p.subtitle || ''}$2`);
 
+  // the home-card image is the project's image on every other card too (map, similar projects)
+  const img = card.match(/<img src="([^"]+)"/);
+  if (img) p.cardImage = img[1];
+
   const specs = specsFor(p);
   let i = 0;
   card = card.replace(/<span class="lbl">[^<]*<\/span>(\s*)<span class="val">[^<]*<\/span>/g, (all, ws) => {
@@ -59,4 +63,8 @@ html = html.replace(/<article class="project-matrix-card"[\s\S]*?<\/article>/g, 
 });
 
 fs.writeFileSync(file, html, 'utf8');
+const json = JSON.stringify(DATA, null, 2);
+fs.writeFileSync(path.join(ROOT, 'data/projects.json'), json + '\n', 'utf8');
+fs.writeFileSync(path.join(ROOT, 'data/projects-data.js'),
+  '// Auto-generated comprehensive projects dataset for Rosokh Real Estate\nwindow.PROJECTS_DATA = ' + json + ';\n', 'utf8');
 console.log('cards updated:', count);

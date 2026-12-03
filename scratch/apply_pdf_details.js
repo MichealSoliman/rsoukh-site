@@ -16,26 +16,40 @@ const img = (id, f) => `img/${id}/brochure/${f}.webp`;
 const plan = (id, p) => img(id, `plan-p${String(p).padStart(2, '0')}`);
 const R = (label, count) => ({ label, count });
 
+/** optional extras shared by apartments and annexes */
+function extras(u, o) {
+  // per-floor prices: fp = [['الأرضي', 890000], ['1', 890000], ...] -> price = lowest
+  if (o.fp) {
+    u.floorPrices = o.fp.map(([floor, price]) => ({ floor, price }));
+    u.price = Math.min(...o.fp.map(x => x[1]));
+  }
+  // brochures that count every room (incl. majlis) as "غرف"
+  if (o.roomsLabel) u.roomsLabel = o.roomsLabel;
+  if (o.typeLabel) u.typeLabel = o.typeLabel;
+  return u;
+}
+
 /** apartment */
 function apt(id, o) {
-  return {
+  return extras({
     code: o.code, name: o.name || `نموذج ${o.code}`, type: 'apartment', typeLabel: 'شقة',
     group: o.group || 'الدور المتكرر', position: o.position || '', floors: o.floors || '',
     area: o.area, price: o.price || null,
-    bedrooms: o.bed, bathrooms: o.bath, balconies: o.balc || 0,
+    bedrooms: o.bed, bathrooms: o.bath ?? null, balconies: o.balc || 0,
     rooms: o.rooms || [], image: plan(id, o.p)
-  };
+  }, o);
 }
 /** annex / penthouse with private roof */
 function annex(id, o) {
-  return {
+  const total = o.total || (o.built != null && o.roof != null ? +(o.built + o.roof).toFixed(2) : o.built);
+  return extras({
     code: o.code, name: o.name || `ملحق ${o.code}`, type: 'annex', typeLabel: 'ملحق علوي',
     group: o.group || 'دور الملحق', position: o.position || '', floors: o.floors || '',
-    builtArea: o.built, roofArea: o.roof, totalArea: o.total || +(o.built + o.roof).toFixed(2),
+    builtArea: o.built ?? null, roofArea: o.roof ?? null, totalArea: total,
     price: o.price || null,
-    bedrooms: o.bed, bathrooms: o.bath, balconies: o.balc || 0,
+    bedrooms: o.bed, bathrooms: o.bath ?? null, balconies: o.balc || 0,
     rooms: o.rooms || [], image: plan(id, o.p)
-  };
+  }, o);
 }
 
 const W = {
@@ -65,7 +79,10 @@ const FILES = {
   '259': 'رســوخ 259 الـروضة.pdf',
   '261': 'رســوخ 261 الزهراء.pdf',
   '269': 'رسوخ 269 حي الحمراء.pdf',
-  residence: 'رسوخ ريزنديس.pdf'
+  residence: 'رسوخ ريزنديس.pdf',
+  riwaq: 'بروشور رواق  رسوخ.pdf',
+  '235': 'رســـــوخ 235 درب الحرمين.pdf',
+  '257': 'رسوخ تـــاور 257 الشرفية.pdf'
 };
 
 // ---------- per-project details (from the brochures) ----------
@@ -313,6 +330,139 @@ P[X] = {
   ]
 };
 
+/* ===== رواق – الفيحاء (مخطط درب الحرمين) ===== */
+const Q = 'riwaq';
+const qb = n => `مبنى ${n}`;
+const qa = n => `ملاحق مبنى ${n}`;
+P[Q] = {
+  district: 'حي الفيحاء - مخطط درب الحرمين',
+  subtitle: 'مجمع سكني من ثلاث عمائر على ثلاثة شوارع — 89 وحدة ومرافق متكاملة',
+  overview: 'يقع مشروع رِواق في موقع مميز بحي الفيحاء – مخطط درب الحرمين بمدينة جدة، ويتميز بتصميم عصري يواكب أسلوب الحياة الحديثة ويوفر بيئة سكنية متكاملة. يتكوّن المشروع من ثلاث عمائر سكنية (A - B - C) تطل على ثلاثة شوارع على أرض بمساحة 3,793.66 م² وتضم 89 وحدة سكنية، ما يمنح سهولة في الوصول وخصوصية أكبر للسكان. ويضم أربعة مرافق ترفيهية: نادٍ رياضي رجالي وآخر نسائي، لاونج للسكان، منطقة ألعاب للأطفال، ومساحات خضراء بتصميم لاندسكيب. رِواق… أسلوب سكن يجمع بين الموقع المميز والتصميم العصري والمرافق المتكاملة.',
+  totalUnits: 89,
+  renders: [['render-p01-1', 'واجهة مشروع رِواق'], ['render-p03-1', 'الواجهة الحجرية والبلكونات الخضراء'], ['render-p05-3', 'اللاند سكيب والفناء الداخلي'], ['render-p05-1', 'النادي الرياضي'], ['render-p05-4', 'اللاونج'], ['render-p05-2', 'منطقة ألعاب الأطفال']],
+  amenities: [['نادي رياضي رجالي / نسائي', 'render-p05-1'], ['منطقة ألعاب', 'render-p05-2'], ['لاند سكيب', 'render-p05-3'], ['لاونج', 'render-p05-4']],
+  typicalPlans: [[6, 'حجم المشروع — المخطط العام (3 مباني على 3 شوارع)'], [7, 'المخطط المتكرر لمبنى A'], [12, 'دور الملاحق لمبنى A'], [16, 'المخطط المتكرر لمبنى B'], [21, 'دور الملاحق لمبنى B'], [24, 'المخطط المتكرر لمبنى C'], [29, 'دور الملاحق لمبنى C']],
+  services: [...STD_SERVICES,
+    { name: 'نادي رياضي رجالي ونسائي', desc: 'ناديان رياضيان منفصلان للرجال والنساء', icon: 'gym' },
+    { name: 'لاونج للسكان', desc: 'لاونج مخصص لسكان المشروع', icon: 'sound' },
+    { name: 'منطقة ألعاب للأطفال', desc: 'منطقة ألعاب داخلية آمنة للأطفال', icon: 'smart' },
+    { name: 'لاند سكيب', desc: 'مساحات خضراء وفناء داخلي بتصميم لاندسكيب', icon: 'water' }],
+  landmarks: [
+    ['المخرج الرئيسي لمخطط درب الحرمين', 'قريب', ''], ['محطة قطار الحرمين', 'قريب', ''], ['جامعة الملك عبدالعزيز', 'قريب', ''],
+    ['المجمعات التجارية', 'قريب', ''], ['الحدائق العامة', 'قريب', ''], ['المساجد', 'قريب', '']
+  ],
+  warranties: [W.structure(), W.fittings, W.elevator(), W.plumbing, W.owners(),
+    { title: 'غطاس الخزان', period: 'سنتان', desc: 'ضمان على غطاس (مضخة) الخزان' },
+    { title: 'الكوالين الإلكترونية', period: 'سنتان', desc: 'ضمان على أقفال الأبواب الإلكترونية' },
+    { title: 'السماعة', period: 'سنتان', desc: 'ضمان على السماعات الذكية' },
+    { title: 'النظام الصوتي ونظام الدخول الذكي', period: 'سنتان', desc: 'ضمان على الأنظمة الصوتية وأنظمة الدخول الذكي' }],
+  units: [
+    apt(Q, { code: 'A1', group: qb('A'), position: 'شمالي غربي - أمامية على شارعين', area: 185.24, bed: 2, bath: 4, balc: 2, rooms: ['مجلس', 'صالة معيشة', 'غرفة طعام', 'مطبخ', 'غرفة عاملة'], p: 8 }),
+    apt(Q, { code: 'A2', group: qb('A'), position: 'جنوبي غربي - أمامية على شارع', area: 232.41, bed: 3, bath: 4, balc: 2, rooms: ['مجلس', 'صالة معيشة', 'غرفة طعام', 'مطبخ', 'غرفة عاملة'], p: 9 }),
+    apt(Q, { code: 'A3', group: qb('A'), position: 'جنوبي شرقي - داخلية مطلة على اللاند سكيب', area: 248.83, bed: 3, bath: 5, balc: 5, rooms: ['مجلس', 'صالة معيشة', 'غرفة طعام', 'مطبخ', 'غرفة ملابس', 'غرفة عاملة'], p: 10 }),
+    apt(Q, { code: 'A4', group: qb('A'), position: 'شمالي شرقي - على شارع', area: 258.1, bed: 3, bath: 5, balc: 3, rooms: ['مجلس', 'صالة معيشة', 'غرفة طعام', 'مطبخ', 'غرفة ملابس', 'غرفة عاملة'], p: 11 }),
+    annex(Q, { code: 'A1', group: qa('A'), position: 'غربي - على شارعين', built: 353.15, roof: 70.75, bed: 5, bath: 8, balc: 3, rooms: ['مجلس', 'صالة معيشة', 'مطبخ', 'غرفة ملابس', 'غرفة عاملة', 'سطح خاص'], p: 13 }),
+    annex(Q, { code: 'A2', name: 'ملحق A2 (بنظام شقة)', typeLabel: 'ملحق بنظام شقة', group: qa('A'), position: 'جنوبي شرقي - داخلية مطلة على اللاند سكيب', built: 205.95, bed: 2, bath: 4, balc: 4, rooms: ['مجلس', 'صالة معيشة', 'غرفة طعام', 'مطبخ', 'غرفة عاملة'], p: 14 }),
+    annex(Q, { code: 'A3', group: qa('A'), position: 'شمالي شرقي - على شارع', built: 199.41, roof: 90.40, bed: 3, bath: 4, balc: 1, rooms: ['مجلس', 'صالة معيشة', 'مطبخ', 'غرفة ملابس', 'غرفة عاملة', 'سطح خاص'], p: 15 }),
+    apt(Q, { code: 'B1', group: qb('B'), floors: 'الدور الأول فقط', position: 'جنوبي - أمامية على شارع ومطلة على اللاند سكيب', area: 223.77, bed: 3, bath: 4, balc: 3, rooms: ['مجلس', 'صالة معيشة', 'غرفة طعام', 'مطبخ', 'غرفة عاملة'], p: 17 }),
+    apt(Q, { code: 'B2', group: qb('B'), floors: 'الدور الأول فقط', position: 'شمالي - أمامية على شارع ومطلة على اللاند سكيب', area: 223.77, bed: 3, bath: 4, balc: 3, rooms: ['مجلس', 'صالة معيشة', 'غرفة طعام', 'مطبخ', 'غرفة عاملة'], p: 18 }),
+    apt(Q, { code: 'B3', group: qb('B'), floors: 'الأدوار 2 - 8', position: 'جنوبي - أمامية على شارع ومطلة على اللاند سكيب', area: 297.47, bed: 4, bath: 5, balc: 5, rooms: ['مجلس', 'صالة معيشة', 'غرفة طعام', 'مطبخ', 'غرفة عاملة'], p: 19 }),
+    apt(Q, { code: 'B4', group: qb('B'), floors: 'الأدوار 2 - 8', position: 'شمالي - أمامية على شارع ومطلة على اللاند سكيب', area: 297.47, bed: 4, bath: 5, balc: 5, rooms: ['مجلس', 'صالة معيشة', 'غرفة طعام', 'مطبخ', 'غرفة عاملة'], p: 20 }),
+    annex(Q, { code: 'B1', group: qa('B'), position: 'جنوبي - على شارع ومطل على اللاند سكيب', built: 254.74, roof: 39.86, bed: 4, bath: 5, balc: 4, rooms: ['مجلس', 'صالة معيشة', 'مطبخ', 'غرفة عاملة', 'سطح خاص', 'سكاي لايت'], p: 22 }),
+    annex(Q, { code: 'B2', group: qa('B'), position: 'شمالي - على شارع ومطل على اللاند سكيب', built: 254.71, roof: 39.86, bed: 4, bath: 5, balc: 4, rooms: ['مجلس', 'صالة معيشة', 'مطبخ', 'غرفة عاملة', 'سطح خاص', 'سكاي لايت'], p: 23 }),
+    apt(Q, { code: 'C1', group: qb('C'), position: 'جنوبي شرقي - على شارع', area: 258.09, bed: 3, bath: 5, balc: 3, rooms: ['مجلس', 'صالة معيشة', 'غرفة طعام', 'مطبخ', 'غرفة ملابس', 'غرفة عاملة'], p: 25 }),
+    apt(Q, { code: 'C2', group: qb('C'), position: 'شمالي شرقي - داخلية مطلة على اللاند سكيب', area: 248.38, bed: 3, bath: 5, balc: 5, rooms: ['مجلس', 'صالة معيشة', 'غرفة طعام', 'مطبخ', 'غرفة ملابس', 'غرفة عاملة'], p: 26 }),
+    apt(Q, { code: 'C3', group: qb('C'), position: 'شمالي غربي - أمامية على شارع', area: 232.41, bed: 3, bath: 4, balc: 2, rooms: ['مجلس', 'صالة معيشة', 'غرفة طعام', 'مطبخ', 'غرفة ملابس', 'غرفة عاملة'], p: 27 }),
+    apt(Q, { code: 'C4', group: qb('C'), position: 'جنوبي غربي - على شارعين', area: 185.24, bed: 2, bath: 4, balc: 2, rooms: ['مجلس', 'صالة معيشة', 'غرفة طعام', 'مطبخ', 'غرفة عاملة'], p: 28 }),
+    annex(Q, { code: 'C1', group: qa('C'), position: 'جنوبي شرقي - على شارع', built: 199.5, roof: 90.40, bed: 3, bath: 4, balc: 1, rooms: ['مجلس', 'صالة معيشة', 'مطبخ', 'غرفة ملابس', 'غرفة عاملة', 'سطح خاص'], p: 30 }),
+    annex(Q, { code: 'C2', name: 'ملحق C2 (بنظام شقة)', typeLabel: 'ملحق بنظام شقة', group: qa('C'), position: 'شمالي شرقي - داخلية مطلة على اللاند سكيب', built: 205.81, bed: 2, bath: 4, balc: 4, rooms: ['مجلس', 'صالة معيشة', 'غرفة طعام', 'مطبخ', 'غرفة عاملة'], p: 31 }),
+    annex(Q, { code: 'C3', name: 'ملحق C3 (بنظام شقة)', typeLabel: 'ملحق بنظام شقة', group: qa('C'), position: 'شمالي غربي - على شارع', built: 166.84, bed: 2, bath: 2, balc: 1, rooms: ['مجلس', 'صالة معيشة', 'مطبخ', 'غرفة ملابس'], p: 32 }),
+    annex(Q, { code: 'C4', group: qa('C'), position: 'جنوبي غربي - على شارع', built: 186.31, roof: 71.42, bed: 2, bath: 4, balc: 2, rooms: ['مجلس', 'صالة معيشة', 'مطبخ', 'غرفة عاملة', 'سطح خاص'], p: 33 })
+  ]
+};
+
+/* ===== 235 – الفيحاء (مخطط درب الحرمين) ===== */
+const T = '235';
+const ROOMS_ALL = 'غرف (شاملة المجالس)';
+const fp = (a, b, c) => [['الأرضي', a], ['الأول', a], ['الثاني', b], ['الثالث', b], ['الرابع', c], ['الخامس', c]];
+P[T] = {
+  district: 'حي الفيحاء - مخطط درب الحرمين',
+  subtitle: 'شقق 171-232 م² بمدخلين وأسعار حسب الدور، وملاحق علوية بسطح خاص وسكاي لايت',
+  overview: 'مشروع رسوخ 235 في حي الفيحاء – مخطط درب الحرمين بجدة، مخطط سكني مميز وحيوي، والمشروع مطل على الحديقة العامة في درب الحرمين. يضم ستة نماذج شقق في الدور المتكرر (A - B - C - D - F - G) بمساحات من 170.93 إلى 232.14 م² أغلبها بمدخلين وغرفة عاملة خاصة، وتتدرج أسعارها حسب الدور، إضافة إلى أربعة ملاحق علوية فسيحة بمساحات حتى 343.53 م² مع أسطح خاصة وسكاي لايت. بجانب جامعة الملك عبدالعزيز والسلام مول والأندلس مول، وعلى بعد دقيقة من طريق السبعين و5 دقائق من محطة قطار الحرمين.',
+  renders: [['render-p01-1', 'الواجهة الرئيسية لرسوخ 235'], ['render-p02-1', 'منظور الواجهة بالإضاءة الليلية'], ['render-p17-1', 'الواجهة الأمامية والمدخل']],
+  typicalPlans: [[4, 'المخطط العام للدور المتكرر (A - B - C - D - F - G)'], [11, 'المخطط العام لدور الملاحق (A - B - C - D)']],
+  locationImage: img(T, 'location-p02'),
+  services: [
+    { name: 'دخول ذكي', desc: 'أنظمة دخول ذكية للمبنى والوحدات', icon: 'smart' },
+    { name: 'إضاءات موفرة للطاقة', desc: 'إضاءة LED موفرة للطاقة', icon: 'light' },
+    { name: 'أفضل أنواع العوازل', desc: 'عزل حراري ومائي عالي الجودة', icon: 'water' },
+    { name: 'أعلى معايير الجودة والسلامة', desc: 'تنفيذ وفق أعلى معايير الجودة والسلامة', icon: 'fire' },
+    { name: 'أفضل مواد السباكة والكهرباء', desc: 'مواد سباكة وكهرباء من أفضل الأنواع', icon: 'meter' },
+    S.meter, S.audio, S.parking,
+    { name: 'خزانات مستقلة', desc: 'خزانات مياه مستقلة لكل وحدة', icon: 'water' },
+    { name: 'لاندسكيب وإطلالات بانورامية', desc: 'مطل على الحديقة العامة بإطلالات مفتوحة', icon: 'light' }
+  ],
+  landmarks: [
+    ['الحديقة العامة في درب الحرمين', 'مباشرة', 'المشروع مطل على الحديقة'], ['جامعة الملك عبدالعزيز', 'بجانبه', ''], ['السلام مول', 'بجانبه', ''],
+    ['الأندلس مول', 'بجانبه', ''], ['طريق السبعين', 'دقيقة', ''], ['محطة قطار الحرمين', '5 دقائق', ''], ['ممشى ومدارس ومجمعات تجارية', 'قريب', '']
+  ],
+  warranties: STD_WARRANTIES,
+  units: [
+    apt(T, { code: 'A', position: 'أمامية على شارع وحديقة', area: 213.13, bed: 5, roomsLabel: ROOMS_ALL, bath: 4, balc: 1, rooms: ['مدخلين', 'مجلس', 'طعام أو مجلس', 'صالة معيشة', 'مطبخ', 'غرفة عاملة خاصة'], fp: fp(890000, 950000, 1050000), p: 5 }),
+    apt(T, { code: 'B', position: 'داخلية (لاند سكيب)', area: 213.15, bed: 5, roomsLabel: ROOMS_ALL, bath: 4, balc: 2, rooms: ['مدخلين', 'مجلس', 'طعام أو مجلس', 'غرفة متعددة الاستخدام', 'صالة معيشة', 'غرفة عاملة خاصة'], fp: fp(750000, 790000, 850000), p: 6 }),
+    apt(T, { code: 'C', position: 'داخلية', area: 184.31, bed: 5, roomsLabel: ROOMS_ALL, bath: 4, balc: 1, rooms: ['مدخل', 'مجلس', 'غرفة طعام', 'غرفة متعددة الاستخدام', 'صالة معيشة', 'مخزن', 'غرفة عاملة خاصة'], fp: fp(680000, 720000, 760000), p: 7 }),
+    apt(T, { code: 'D', position: 'خلفية داخلية', area: 170.93, bed: 5, roomsLabel: ROOMS_ALL, bath: 4, balc: 3, rooms: ['مدخل', 'مجلس', 'غرفة طعام', 'صالة معيشة', 'مطبخ', 'غرفة عاملة خاصة'], fp: fp(640000, 680000, 720000), p: 8 }),
+    apt(T, { code: 'F', position: 'داخلية (لاند سكيب)', area: 213.15, bed: 5, roomsLabel: ROOMS_ALL, bath: 4, balc: 2, rooms: ['مدخلين', 'مجلس', 'طعام أو مجلس', 'صالة معيشة', 'مطبخ', 'غرفة عاملة خاصة'], fp: fp(750000, 790000, 850000), p: 9 }),
+    apt(T, { code: 'G', position: 'أمامية على شارع وحديقة', area: 232.14, bed: 5, roomsLabel: ROOMS_ALL, bath: 4, balc: 3, rooms: ['مدخلين', 'مجلس', 'طعام أو مجلس', 'صالة معيشة', 'مطبخ', 'غرفة عاملة خاصة'], fp: fp(950000, 990000, 1090000), p: 10 }),
+    annex(T, { code: 'A', position: 'أمامي على حديقة', built: 283, roof: 57, total: 341, price: 1500000, bed: 6, roomsLabel: ROOMS_ALL, bath: 5, balc: 1, rooms: ['مدخلين', 'مجلس', 'غرفة طعام', 'صالة معيشة', 'غرفة عاملة خاصة', 'سطح خاص', 'سكاي لايت على مجلس الضيوف'], p: 12 }),
+    annex(T, { code: 'B', position: 'داخلي', total: 268.81, price: 1200000, bed: 5, roomsLabel: ROOMS_ALL, bath: 4, balc: 1, rooms: ['مدخلين', 'مجلس', 'غرفة طعام', 'صالة معيشة', 'غرفة عاملة خاصة', 'سطح مستقل', 'سكاي لايت على صالة المعيشة والمطبخ'], p: 13 }),
+    annex(T, { code: 'C', position: 'داخلي', total: 259, price: 1150000, bed: 5, roomsLabel: ROOMS_ALL, bath: 4, balc: 1, rooms: ['مدخل واحد', 'مجلس', 'صالة معيشة', 'مطبخ', 'غرفة عاملة خاصة', 'سكاي لايت على صالة الطعام'], p: 14 }),
+    annex(T, { code: 'D', position: 'أمامي على حديقة', built: 281.97, roof: 61.56, total: 343.53, price: 1500000, bed: 6, roomsLabel: ROOMS_ALL, bath: 5, balc: 1, rooms: ['مدخلين', 'مجلس', 'غرفة طعام', 'صالة معيشة', 'غرفة ملابس', 'غرفة عاملة خاصة', 'سطح مستقل', 'سكاي لايت على مجلس الضيوف'], p: 15 })
+  ]
+};
+
+/* ===== 257 تاور – الشرفية ===== */
+const G = '257';
+const gb = n => `مبنى ${n}`;
+P[G] = {
+  district: 'حي الشرفية',
+  subtitle: 'رسوخ تاور — مبنيان على ثلاثة شوارع، شقق 112-188 م² وملاحق بسطح خاص',
+  overview: 'رسوخ تاور 257 في حي الشرفية، أحد الأحياء السكنية الواقعة في قلب جدة النابض، يمتاز بالحيوية والنشاط ويبعد مسافة قصيرة عن الواجهة البحرية. يقع المشروع على ثلاثة شوارع بالقرب من جامع الملك سعود أحد أبرز معالم الحي، وعلى بعد دقائق من هيفاء مول وحديقة وممشى السجى. يتكوّن من مبنيين (A - B) يضمان ثمانية نماذج شقق بمساحات من 112.51 إلى 188.12 م²، وأربعة ملاحق علوية بمدخلين وأسطح خاصة وسكاي لايت بمساحات إجمالية حتى 322.56 م²، بأسعار تبدأ من 540,000 ريال.',
+  renders: [['render-p01-1', 'واجهة رسوخ تاور 257'], ['render-p03-1', 'منظور المبنى على الشارع'], ['render-p20-1', 'الواجهة الليلية لرسوخ تاور']],
+  typicalPlans: [[5, 'المخطط العام للدور المتكرر (المبنى A و B)'], [14, 'المخطط العام لدور الملاحق']],
+  locationImage: img(G, 'location-p02'),
+  services: [
+    { name: 'دخول ذكي', desc: 'أنظمة دخول ذكية للمبنى والوحدات', icon: 'smart' },
+    { name: 'أنظمة صوتية ومراقبة', desc: 'أنظمة صوتية وكاميرات مراقبة', icon: 'camera' },
+    { name: 'إضاءة موفرة للطاقة', desc: 'إضاءة LED موفرة للطاقة', icon: 'light' },
+    { name: 'أعلى معايير الجودة والسلامة', desc: 'تنفيذ وفق أعلى معايير الجودة والسلامة', icon: 'fire' },
+    S.meter, S.tanks,
+    { name: 'تصميم عصري وبلكونات مطلة', desc: 'واجهات عصرية وبلكونات مطلة على الشارع', icon: 'light' },
+    { name: 'غاز مركزي', desc: 'تمديدات غاز مركزي', icon: 'meter' },
+    S.parking
+  ],
+  landmarks: [
+    ['جامع الملك سعود', 'قريب', 'أبرز معالم حي الشرفية'], ['حديقة وممشى السجى', 'دقيقة', ''], ['طريق الملك فهد (الستين) وشارع فلسطين', '2 دقيقة', ''],
+    ['هيفاء مول', '3 دقائق', ''], ['طريق الملك عبدالله', '4 دقائق', ''], ['الواجهة البحرية', 'قريب', ''], ['مطاعم ومحطة ومجمعات تجارية', 'قريب', '']
+  ],
+  // the brochure prints the elevator period without a number
+  warranties: [W.structure(), W.fittings, W.elevator('حسب ضمان الوكيل'), W.plumbing, W.owners()],
+  units: [
+    apt(G, { code: 'A-1', group: gb('A'), position: 'على شارعين (واجهة جنوبية غربية)', area: 112.51, price: 570000, bed: 3, roomsLabel: 'غرف', balc: 2, rooms: ['مجلس', 'صالة معيشة', 'مطبخ'], p: 6 }),
+    apt(G, { code: 'A-2', group: gb('A'), position: 'على شارعين (واجهة جنوبية شرقية)', area: 144.24, price: 590000, bed: 4, roomsLabel: 'غرف', bath: 4, balc: 2, rooms: ['مجلس أو نوم', 'صالة معيشة', 'مطبخ', 'غرفة عاملة خاصة'], p: 7 }),
+    apt(G, { code: 'A-3', group: gb('A'), position: 'على شارع (واجهة شرقية)', area: 151.34, price: 590000, bed: 4, roomsLabel: 'غرف', bath: 4, balc: 2, rooms: ['صالة معيشة', 'مطبخ'], p: 8 }),
+    apt(G, { code: 'A-4', group: gb('A'), position: 'أمامية على شارع (واجهة غربية)', area: 140.36, price: 580000, bed: 3, roomsLabel: 'غرف', bath: 3, balc: 2, rooms: ['مجلس', 'صالة معيشة', 'مطبخ'], p: 9 }),
+    apt(G, { code: 'B-1', group: gb('B'), position: 'أمامية على شارع (واجهة غربية)', area: 157.18, price: 640000, bed: 3, roomsLabel: 'غرف', bath: 4, balc: 2, rooms: ['نوم أو مجلس', 'صالة معيشة', 'غرفة طعام', 'مطبخ', 'غرفة عاملة خاصة'], p: 10 }),
+    apt(G, { code: 'B-2', group: gb('B'), position: 'أمامية على شارع (واجهة شرقية)', area: 146.95, price: 590000, bed: 3, roomsLabel: 'غرف', bath: 4, balc: 2, rooms: ['مجلس أو نوم', 'صالة معيشة', 'غرفة طعام', 'مطبخ', 'غرفة عاملة خاصة'], p: 11 }),
+    apt(G, { code: 'B-3', group: gb('B'), position: 'أمامية على شارع (واجهة شرقية)', area: 134.06, price: 540000, bed: 3, roomsLabel: 'غرف', bath: 4, balc: 3, rooms: ['مجلس أو نوم', 'صالة معيشة', 'غرفة طعام', 'مطبخ', 'غرفة عاملة خاصة'], p: 12 }),
+    apt(G, { code: 'B-4', group: gb('B'), position: 'أمامية على شارع (واجهة غربية)', area: 188.12, price: 680000, bed: 5, roomsLabel: 'غرف', bath: 5, balc: 5, rooms: ['مجلس', 'صالة معيشة', 'مطبخ', 'غرفة عاملة خاصة'], p: 13 }),
+    annex(G, { code: 'A-1', group: gb('A'), position: 'على ثلاثة شوارع (غربية جنوبية شرقية)', built: 223.05, roof: 39.27, total: 262.32, price: 1190000, bed: 5, roomsLabel: 'غرف', bath: 6, balc: 3, rooms: ['مدخلين', 'صالة معيشة مطلة على السطح', 'مطبخ مطل على السطح', 'غرفة عاملة خاصة + ركن غسيل', 'سكاي لايت على المجلس', 'سطح خاص'], p: 15 }),
+    annex(G, { code: 'A-2', group: gb('A'), position: 'على شارعين (غربي شرقي)', built: 250.01, roof: 45.20, total: 295.21, price: 1100000, bed: 6, roomsLabel: 'غرف', bath: 7, balc: 2, rooms: ['مدخلين', 'صالة معيشة مطلة على السطح', 'مطبخ مطل على السطح', 'غرفة عاملة خاصة + ركن غسيل', 'سكاي لايت على المجلس', 'سطح خاص'], p: 16 }),
+    annex(G, { code: 'B-1', group: gb('B'), position: 'على شارعين (غربي شرقي)', built: 266.86, roof: 39.17, total: 306.03, price: 1100000, bed: 5, roomsLabel: 'غرف', bath: 6, balc: 3, rooms: ['مدخلين', 'صالة طعام مطلة على السطح', 'غرفة عاملة خاصة', 'سطح مستقل'], p: 17 }),
+    annex(G, { code: 'B-2', group: gb('B'), position: 'على شارعين (غربي شرقي)', built: 274.30, roof: 48.26, total: 322.56, price: 1150000, bed: 5, roomsLabel: 'غرف', bath: 6, balc: 3, rooms: ['مدخلين', 'غرفة عاملة خاصة', 'سكاي لايت على منطقة الطعام', 'سطح مستقل'], p: 18 })
+  ]
+};
+
 // Short accurate subtitles (shown on the hero and the home-page cards)
 const SUBTITLES = {
   '247': 'عمارة سكنية بجوار جامع — شقق 155-159 م² بأربع غرف وملحق علوي بسطح مستقل',
@@ -347,14 +497,16 @@ for (const [id, d] of Object.entries(P)) {
   p.amenities = (d.amenities || []).map(([name, f]) => ({ name, image: img(id, f) }));
   p.features = d.services;
   p.warranties = d.warranties;
+  if (d.totalUnits) p.totalUnits = d.totalUnits;
+  if (d.facts) p.projectFacts = d.facts; else delete p.projectFacts;
   if (d.landmarks) p.nearbyLandmarks = d.landmarks.map(([name, time, desc]) => ({ name, time, desc }));
   p.brochurePdf = `pdf/${FILES[id]}`;
 
   // derived summary specs
   const apts = d.units.filter(u => u.type === 'apartment');
   const annexes = d.units.filter(u => u.type === 'annex');
-  const areas = [...apts.map(u => u.area), ...annexes.map(u => u.builtArea)];
-  const prices = d.units.map(u => u.price).filter(Boolean);
+  const areas = [...apts.map(u => u.area), ...annexes.map(u => u.builtArea || u.totalArea)];
+  const prices = d.units.flatMap(u => u.floorPrices ? u.floorPrices.map(f => f.price) : [u.price]).filter(Boolean);
   const beds = d.units.map(u => u.bedrooms);
   p.summary = {
     modelsCount: d.units.length,

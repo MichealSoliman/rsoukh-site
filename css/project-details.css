@@ -3082,3 +3082,24 @@
   .unit-metrics-grid { grid-template-columns: repeat(2, 1fr); }
   .unit-plan-preview .floorplan-main-img { max-height: 460px; }
 }
+
+/* Per-floor prices inside the unit detail card */
+.unit-floor-prices {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.ufp-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  background: rgba(191, 159, 118, 0.08);
+  border: 1px solid rgba(191, 159, 118, 0.25);
+  font-size: 0.85rem;
+}
+.ufp-floor { color: #64748B; font-weight: 700; }
+.ufp-price { color: var(--primary, #101F30); font-weight: 800; white-space: nowrap; }

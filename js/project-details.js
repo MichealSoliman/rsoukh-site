@@ -443,7 +443,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const extra = [
       ['عدد النماذج', `${s.modelsCount} نموذج${s.annexModels ? ` (${s.apartmentModels} شقق + ${s.annexModels} ملاحق)` : ''}`],
       ['المساحات', s.areaRange],
-      ['غرف النوم', `${s.bedroomsRange} غرف`],
+      [(project.units || []).some(u => u.roomsLabel) ? 'عدد الغرف' : 'غرف النوم', `${s.bedroomsRange} غرف`],
       s.priceFrom ? ['الأسعار تبدأ من', fmtPrice(s.priceFrom)] : null
     ].filter(Boolean);
     extra.forEach(([label, val]) => {
@@ -500,7 +500,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       function renderChips() {
         chipRow.innerHTML = groups[activeGroup].items.map(i => {
           const u = units[i];
-          const area = u.type === 'annex' ? u.builtArea : u.area;
+          const area = u.type === 'annex' ? (u.builtArea || u.totalArea) : u.area;
           return `<button class="unit-chip ${u.type}" data-unit="${i}">
             <span class="c-type">${u.typeLabel}</span>
             <span class="c-name">${esc(u.code || u.name)}</span>
@@ -516,14 +516,14 @@ document.addEventListener('DOMContentLoaded', async () => {
         chipRow.querySelectorAll('.unit-chip').forEach(c => c.classList.toggle('active', +c.dataset.unit === i));
         const metrics = [];
         if (u.type === 'annex') {
-          metrics.push(['area', `${fmtNum(u.builtArea)} م²`, 'مساحة البناء', true]);
-          metrics.push(['roof', `${fmtNum(u.roofArea)} م²`, 'مساحة السطح الخاص']);
-          metrics.push(['total', `${fmtNum(u.totalArea)} م²`, 'المساحة الإجمالية']);
+          if (u.builtArea) metrics.push(['area', `${fmtNum(u.builtArea)} م²`, 'مساحة البناء', true]);
+          if (u.roofArea) metrics.push(['roof', `${fmtNum(u.roofArea)} م²`, 'مساحة السطح الخاص']);
+          if (u.totalArea && (u.roofArea || !u.builtArea)) metrics.push(['total', `${fmtNum(u.totalArea)} م²`, 'المساحة الإجمالية', !u.builtArea]);
         } else {
           metrics.push(['area', `${fmtNum(u.area)} م²`, 'مساحة الشقة', true]);
         }
-        metrics.push(['bed', `${u.bedrooms}`, u.bedrooms === 1 ? 'غرفة نوم' : 'غرف نوم']);
-        metrics.push(['bath', `${u.bathrooms}`, 'دورات مياه']);
+        metrics.push(['bed', `${u.bedrooms}`, u.roomsLabel || (u.bedrooms === 1 ? 'غرفة نوم' : 'غرف نوم')]);
+        if (u.bathrooms != null) metrics.push(['bath', `${u.bathrooms}`, 'دورات مياه']);
         if (u.balconies) metrics.push(['balcony', `${u.balconies}`, u.balconies === 1 ? 'بلكونة' : 'بلكونات']);
 
         detail.innerHTML = `
@@ -538,7 +538,7 @@ document.addEventListener('DOMContentLoaded', async () => {
               </div>
             </div>
             <div class="unit-price-box ${u.price ? '' : 'on-request'}">
-              <span class="p-label">السعر</span>
+              <span class="p-label">${u.floorPrices ? 'السعر يبدأ من' : 'السعر'}</span>
               <span class="p-val">${fmtPrice(u.price)}</span>
             </div>
           </div>
@@ -558,6 +558,11 @@ document.addEventListener('DOMContentLoaded', async () => {
               ${u.rooms && u.rooms.length ? `
                 <h5 class="unit-rooms-title">مكونات الوحدة</h5>
                 <ul class="unit-rooms-list">${u.rooms.map(r => `<li>${svg('check')}${esc(r)}</li>`).join('')}</ul>` : ''}
+              ${u.floorPrices ? `
+                <h5 class="unit-rooms-title">الأسعار حسب الدور</h5>
+                <div class="unit-floor-prices">${u.floorPrices.map(f => `
+                  <div class="ufp-row"><span class="ufp-floor">الدور ${esc(f.floor)}</span><span class="ufp-price">${fmtPrice(f.price)}</span></div>`).join('')}
+                </div>` : ''}
               <button class="btn-unit-inquire" type="button">استفسر عن ${esc(u.name)}</button>
             </div>
           </div>
@@ -595,10 +600,12 @@ document.addEventListener('DOMContentLoaded', async () => {
               <td><strong>${esc(u.code || u.name)}</strong></td>
               <td><span class="unit-type-pill sm ${u.type}">${u.typeLabel}</span></td>
               <td class="td-pos">${esc(u.position || u.floors || '—')}</td>
-              <td dir="ltr">${u.type === 'annex' ? `${fmtNum(u.builtArea)} + ${fmtNum(u.roofArea)} سطح` : fmtNum(u.area)} م²</td>
+              <td dir="ltr">${u.type === 'annex' ? (u.builtArea && u.roofArea ? `${fmtNum(u.builtArea)} + ${fmtNum(u.roofArea)} سطح` : fmtNum(u.builtArea || u.totalArea)) : fmtNum(u.area)} م²</td>
               <td>${u.bedrooms}</td>
-              <td>${u.bathrooms}</td>
-              ${hasPrice ? `<td class="td-price">${u.price ? fmtNum(u.price) : '—'}</td>` : ''}
+              <td>${u.bathrooms ?? '—'}</td>
+              ${hasPrice ? `<td class="td-price">${u.floorPrices
+                ? `${fmtNum(Math.min(...u.floorPrices.map(f => f.price)))} - ${fmtNum(Math.max(...u.floorPrices.map(f => f.price)))}`
+                : (u.price ? fmtNum(u.price) : '—')}</td>` : ''}
             </tr>`).join('')}
           </tbody>`;
         table.querySelectorAll('tbody tr').forEach(tr => tr.addEventListener('click', () => {
@@ -687,6 +694,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       light: '<path d="M9 21c0 .55.45 1 1 1h4c.55 0 1-.45 1-1v-1H9v1zm3-19C8.14 2 5 5.14 5 9c0 2.38 1.19 4.47 3 5.74V17c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2.26c1.81-1.27 3-3.36 3-5.74 0-3.86-3.14-7-7-7z"/>',
       door: '<path d="M19 19V5c0-1.1-.9-2-2-2H7c-1.1 0-2 .9-2 2v14H3v2h18v-2h-2zm-4-6h-2v-2h2v2z"/>',
       panel: '<path d="M21 3H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h5v2h8v-2h5c1.1 0 1.99-.9 1.99-2L23 5c0-1.1-.9-2-2-2zm0 14H3V5h18v12z"/>',
+      gym: '<path d="M20.57 14.86L22 13.43 20.57 12 17 15.57 8.43 7 12 3.43 10.57 2 9.14 3.43 7.71 2 5.57 4.14 4.14 2.71 2.71 4.14l1.43 1.43L2 7.71l1.43 1.43L2 10.57 3.43 12 7 8.43 15.57 17 12 20.57 13.43 22l1.43-1.43L16.29 22l2.14-2.14 1.43 1.43 1.43-1.43-1.43-1.43L22 16.29z"/>',
       ac: '<path d="M22 11h-4.17l3.24-3.24-1.41-1.42L15 11h-2V9l4.66-4.66-1.42-1.41L13 6.17V2h-2v4.17L7.76 2.93 6.34 4.34 11 9v2H9L4.34 6.34 2.93 7.76 6.17 11H2v2h4.17l-3.24 3.24 1.41 1.42L9 13h2v2l-4.66 4.66 1.42 1.41L11 17.83V22h2v-4.17l3.24 3.24 1.42-1.41L13 15v-2h2l4.66 4.66 1.41-1.42L17.83 13H22z"/>'
     };
     project.features.forEach(f => {
@@ -830,7 +838,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       validSimilar.forEach(sim => {
         const card = document.createElement('article');
         card.className = 'project-matrix-card';
-        const simImg = (sim.gallery && sim.gallery[0]?.url) || 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80';
+        const simImg = sim.cardImage || (sim.gallery && sim.gallery[0]?.url) || 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80';
         card.innerHTML = `
           <div class="p-card-media">
             <img src="${simImg}" alt="${sim.name}" loading="lazy">

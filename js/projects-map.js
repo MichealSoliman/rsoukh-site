@@ -15,7 +15,6 @@
   const BASE = scriptSrc.replace(/js\/projects-map\.js.*$/, '');
   const fromRoot = (u) => (!u || /^(https?:|data:|\/)/.test(u)) ? u : BASE + u;
 
-  const CARD_IMAGES = ['elite', 'residence', 'riwaq', 'darwazah262', '269', '235', '247', '248', '251', '257', '258', '259', '261'];
   const esc = (s) => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const isTouch = window.matchMedia('(hover: none)').matches;
 
@@ -29,7 +28,7 @@
       link: p.location.googleMapsLink || `https://www.google.com/maps/search/?api=1&query=${p.location.lat},${p.location.lng}`,
       lat: p.location.lat,
       lng: p.location.lng,
-      img: fromRoot(CARD_IMAGES.includes(p.id) ? `img/projects/card-${p.id}.webp` : (p.gallery && p.gallery[0] ? p.gallery[0].url : '')),
+      img: fromRoot(p.cardImage || (p.gallery && p.gallery[0] ? p.gallery[0].url : '')),
       subtitle: p.subtitle || ''
     }));
 
