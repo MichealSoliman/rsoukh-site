@@ -445,7 +445,7 @@
 .lightbox-modal {
   position: fixed;
   inset: 0;
-  z-index: 2000;
+  z-index: 99999;
   background: rgba(9, 19, 29, 0.96);
   backdrop-filter: blur(16px);
   display: none;
@@ -463,6 +463,7 @@
   position: absolute;
   top: 25px;
   left: 30px;
+  z-index: 100001;
   width: 44px;
   height: 44px;
   border-radius: 50%;

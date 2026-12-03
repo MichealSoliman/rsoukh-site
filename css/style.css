@@ -2559,7 +2559,7 @@ img, video {
   background: rgba(9, 19, 29, 0.9);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  z-index: 2000;
+  z-index: 99990;
   display: flex;
   align-items: center;
   justify-content: center;
