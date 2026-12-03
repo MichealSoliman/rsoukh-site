@@ -1,7 +1,7 @@
 /* ==========================================================================
    شركة رسوخ العقارية - Rosokh Real Estate
    Project Details Single Page Stylesheet (صفحة تفاصيل المشروع)
-   Colors: Primary #101F30 | Secondary #BF9F76 | Font: Almarai
+   Colors: Primary #101F30 | Secondary #BF9F76 | Font: Alexandria
    ========================================================================== */
 
 /* ==========================================================================
@@ -2130,7 +2130,7 @@
   padding: 10px 14px;
   border: 1px solid #CBD5E1;
   border-radius: var(--radius-sm);
-  font-family: 'Almarai', sans-serif;
+  font-family: 'Alexandria', sans-serif;
   font-size: 0.88rem;
   color: #101F30;
   background: #FFFFFF;

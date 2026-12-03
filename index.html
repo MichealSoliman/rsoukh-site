@@ -2,1145 +2,1150 @@
 <html lang="ar" dir="rtl">
 
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <meta name="description"
- content="شركة رسوخ العقارية - ريادة في تطوير وتسويق الصروح والفلل العقارية الفاخرة بالمملكة العربية السعودية. نحن نبني مجتمعات تدوم.">
- <title>شركة رسوخ العقارية | بيت الأحلام - نحن نبني مجتمعات تدوم</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="شركة رسوخ العقارية - ريادة في تطوير وتسويق الصروح والفلل العقارية الفاخرة بالمملكة العربية السعودية. نحن نبني مجتمعات تدوم.">
+  <title>شركة رسوخ العقارية | بيت الأحلام - نحن نبني مجتمعات تدوم</title>
 
- <!-- Google Fonts: Almarai (الخط المعتمد في هوية شركة رسوخ) -->
- <link rel="preconnect" href="https://fonts.googleapis.com">
- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
- <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
+  <!-- Google Fonts: Alexandria (الخط المعتمد في هوية شركة رسوخ) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
- <!-- Main Stylesheet -->
- <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
- <link rel="stylesheet" href="css/style.css">
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
- <!-- ==========================================================================
+  <!-- ==========================================================================
  Creative Navbar
  ========================================================================== -->
- <header class="site-header">
- <div class="container">
- <nav class="navbar">
- <!-- Brand Logo (Official Artwork without Side Text) -->
- <a href="index.html" class="brand-logo" aria-label="شركة رسوخ العقارية">
- <img src="./img/logo.webp" alt="شركة رسوخ العقارية" class="navbar-brand-logo">
- </a>
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar">
+        <!-- Brand Logo (Official Artwork without Side Text) -->
+        <a href="index.html" class="brand-logo" aria-label="شركة رسوخ العقارية">
+          <img src="./img/logo.webp" alt="شركة رسوخ العقارية" class="navbar-brand-logo">
+        </a>
 
- <!-- Desktop Navigation Menu -->
- <ul class="nav-menu" id="navMenu">
- <li><a href="#hero" class="nav-link active">الرئيسية</a></li>
- <li><a href="about/" class="nav-link">من نحن</a></li>
+        <!-- Desktop Navigation Menu -->
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#hero" class="nav-link active">الرئيسية</a></li>
+          <li><a href="about/" class="nav-link">من نحن</a></li>
 
- <!-- Dropdown 1: خدماتنا -->
- <li class="nav-item-dropdown">
- <a href="#services" class="nav-link">
- <span>خدماتنا</span>
- <svg class="dropdown-arrow" viewBox="0 0 24 24">
- <path d="M7 10l5 5 5-5z" />
- </svg>
- </a>
- <div class="dropdown-menu services-dropdown">
- <a href="service-development/" class="dropdown-item">
- <div class="item-icon-box">
- <svg viewBox="0 0 24 24">
- <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3zm0 3.8l6 4.5v9.7h-3v-7H9v7H6V11.3l6-4.5z" />
- </svg>
- </div>
- <span>التطوير العقاري والاستثمار</span>
- </a>
- <a href="service-project-management/" class="dropdown-item">
- <div class="item-icon-box">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
- </svg>
- </div>
- <span>إدارة المشاريع والإشراف الهندسي</span>
- </a>
- <a href="service-sales-marketing/" class="dropdown-item">
- <div class="item-icon-box">
- <svg viewBox="0 0 24 24">
- <path d="M16 6l2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z" />
- </svg>
- </div>
- <span>التسويق والمبيعات وحلول التملّك</span>
- </a>
- <a href="service-consulting/" class="dropdown-item">
- <div class="item-icon-box">
- <svg viewBox="0 0 24 24">
- <path
- d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" />
- </svg>
- </div>
- <span>الاستشارات ودراسات الجدوى</span>
- </a>
- <a href="service-architectural-design/" class="dropdown-item">
- <div class="item-icon-box">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z" />
- </svg>
- </div>
- <span>التصميم المعماري والديكور الداخلي</span>
- </a>
- <a href="service-facility-management/" class="dropdown-item">
- <div class="item-icon-box">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z" />
- </svg>
- </div>
- <span>إدارة الأصول وتشغيل المرافق</span>
- </a>
- </div>
- </li>
+          <!-- Dropdown 1: خدماتنا -->
+          <li class="nav-item-dropdown">
+            <a href="#services" class="nav-link">
+              <span>خدماتنا</span>
+              <svg class="dropdown-arrow" viewBox="0 0 24 24">
+                <path d="M7 10l5 5 5-5z" />
+              </svg>
+            </a>
+            <div class="dropdown-menu services-dropdown">
+              <a href="service-development/" class="dropdown-item">
+                <div class="item-icon-box">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3zm0 3.8l6 4.5v9.7h-3v-7H9v7H6V11.3l6-4.5z" />
+                  </svg>
+                </div>
+                <span>التطوير العقاري والاستثمار</span>
+              </a>
+              <a href="service-project-management/" class="dropdown-item">
+                <div class="item-icon-box">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
+                  </svg>
+                </div>
+                <span>إدارة المشاريع والإشراف الهندسي</span>
+              </a>
+              <a href="service-sales-marketing/" class="dropdown-item">
+                <div class="item-icon-box">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M16 6l2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z" />
+                  </svg>
+                </div>
+                <span>التسويق والمبيعات وحلول التملّك</span>
+              </a>
+              <a href="service-consulting/" class="dropdown-item">
+                <div class="item-icon-box">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" />
+                  </svg>
+                </div>
+                <span>الاستشارات ودراسات الجدوى</span>
+              </a>
+              <a href="service-architectural-design/" class="dropdown-item">
+                <div class="item-icon-box">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z" />
+                  </svg>
+                </div>
+                <span>التصميم المعماري والديكور الداخلي</span>
+              </a>
+              <a href="service-facility-management/" class="dropdown-item">
+                <div class="item-icon-box">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z" />
+                  </svg>
+                </div>
+                <span>إدارة الأصول وتشغيل المرافق</span>
+              </a>
+            </div>
+          </li>
 
- <!-- Dropdown 2: مشاريعنا (Mega-Dropdown with 13 projects) -->
- <li class="nav-item-dropdown">
- <a href="#projects" class="nav-link">
- <span>مشاريعنا</span>
- <svg class="dropdown-arrow" viewBox="0 0 24 24">
- <path d="M7 10l5 5 5-5z" />
- </svg>
- </a>
- <div class="dropdown-menu projects-mega-dropdown">
- <div class="mega-columns-grid">
- <!-- Col 1: مشاريع النخبة الأيقونية -->
- <div class="mega-column">
- <div class="mega-group-title">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
- </svg>
- <span>مشاريع النخبة</span>
- </div>
- <a href="project-single.html?id=elite" class="project-item">
- <div class="project-item-inner">
- <div class="project-mini-icon"><svg viewBox="0 0 24 24">
- <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z" />
- </svg></div>
- <span>رسوخ إيليت</span>
- </div>
- <span class="project-tag">فاخر</span>
- </a>
- <a href="project-single.html?id=residence" class="project-item">
- <div class="project-item-inner">
- <div class="project-mini-icon"><svg viewBox="0 0 24 24">
- <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z" />
- </svg></div>
- <span>رسوخ ريزيدنس</span>
- </div>
- <span class="project-tag">سكني</span>
- </a>
- <a href="project-single.html?id=riwaq" class="project-item">
- <div class="project-item-inner">
- <div class="project-mini-icon"><svg viewBox="0 0 24 24">
- <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z" />
- </svg></div>
- <span>رسوخ رواق</span>
- </div>
- <span class="project-tag">عصري</span>
- </a>
- <a href="project-single.html?id=darwazah262" class="project-item">
- <div class="project-item-inner">
- <div class="project-mini-icon"><svg viewBox="0 0 24 24">
- <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z" />
- </svg></div>
- <span>رسوخ دروازة 262</span>
- </div>
- <span class="project-tag">حصري</span>
- </a>
- </div>
+          <!-- Dropdown 2: مشاريعنا (Mega-Dropdown with 13 projects) -->
+          <li class="nav-item-dropdown">
+            <a href="#projects" class="nav-link">
+              <span>مشاريعنا</span>
+              <svg class="dropdown-arrow" viewBox="0 0 24 24">
+                <path d="M7 10l5 5 5-5z" />
+              </svg>
+            </a>
+            <div class="dropdown-menu projects-mega-dropdown">
+              <div class="mega-columns-grid">
+                <!-- Col 1: مشاريع النخبة الأيقونية -->
+                <div class="mega-column">
+                  <div class="mega-group-title">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                    </svg>
+                    <span>مشاريع النخبة</span>
+                  </div>
+                  <a href="project-single.html?id=elite" class="project-item">
+                    <div class="project-item-inner">
+                      <div class="project-mini-icon"><svg viewBox="0 0 24 24">
+                          <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z" />
+                        </svg></div>
+                      <span>رسوخ إيليت</span>
+                    </div>
+                    <span class="project-tag">فاخر</span>
+                  </a>
+                  <a href="project-single.html?id=residence" class="project-item">
+                    <div class="project-item-inner">
+                      <div class="project-mini-icon"><svg viewBox="0 0 24 24">
+                          <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z" />
+                        </svg></div>
+                      <span>رسوخ ريزيدنس</span>
+                    </div>
+                    <span class="project-tag">سكني</span>
+                  </a>
+                  <a href="project-single.html?id=riwaq" class="project-item">
+                    <div class="project-item-inner">
+                      <div class="project-mini-icon"><svg viewBox="0 0 24 24">
+                          <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z" />
+                        </svg></div>
+                      <span>رسوخ رواق</span>
+                    </div>
+                    <span class="project-tag">عصري</span>
+                  </a>
+                  <a href="project-single.html?id=darwazah262" class="project-item">
+                    <div class="project-item-inner">
+                      <div class="project-mini-icon"><svg viewBox="0 0 24 24">
+                          <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z" />
+                        </svg></div>
+                      <span>رسوخ دروازة 262</span>
+                    </div>
+                    <span class="project-tag">حصري</span>
+                  </a>
+                </div>
 
- <!-- Col 2: سلسلة رسوخ (المجموعة الأولى) -->
- <div class="mega-column">
- <div class="mega-group-title">
- <svg viewBox="0 0 24 24">
- <path
- d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12z" />
- </svg>
- <span>سلسلة رسوخ السكنية</span>
- </div>
- <a href="project-single.html?id=269" class="project-item">
- <div class="project-item-inner">
- <div class="project-mini-icon"><svg viewBox="0 0 24 24">
- <path d="M19 12h-2V8h-2v4h-2V6H9v6H7V9H5v10h14v-7z" />
- </svg></div>
- <span>رسوخ 269</span>
- </div>
- </a>
- <a href="project-single.html?id=235" class="project-item">
- <div class="project-item-inner">
- <div class="project-mini-icon"><svg viewBox="0 0 24 24">
- <path d="M19 12h-2V8h-2v4h-2V6H9v6H7V9H5v10h14v-7z" />
- </svg></div>
- <span>رسوخ 235</span>
- </div>
- </a>
- <a href="project-single.html?id=247" class="project-item">
- <div class="project-item-inner">
- <div class="project-mini-icon"><svg viewBox="0 0 24 24">
- <path d="M19 12h-2V8h-2v4h-2V6H9v6H7V9H5v10h14v-7z" />
- </svg></div>
- <span>رسوخ 247</span>
- </div>
- </a>
- <a href="project-single.html?id=248" class="project-item">
- <div class="project-item-inner">
- <div class="project-mini-icon"><svg viewBox="0 0 24 24">
- <path d="M19 12h-2V8h-2v4h-2V6H9v6H7V9H5v10h14v-7z" />
- </svg></div>
- <span>رسوخ 248</span>
- </div>
- </a>
- <a href="project-single.html?id=251" class="project-item">
- <div class="project-item-inner">
- <div class="project-mini-icon"><svg viewBox="0 0 24 24">
- <path d="M19 12h-2V8h-2v4h-2V6H9v6H7V9H5v10h14v-7z" />
- </svg></div>
- <span>رسوخ 251</span>
- </div>
- </a>
- </div>
+                <!-- Col 2: سلسلة رسوخ (المجموعة الأولى) -->
+                <div class="mega-column">
+                  <div class="mega-group-title">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12z" />
+                    </svg>
+                    <span>سلسلة رسوخ السكنية</span>
+                  </div>
+                  <a href="project-single.html?id=269" class="project-item">
+                    <div class="project-item-inner">
+                      <div class="project-mini-icon"><svg viewBox="0 0 24 24">
+                          <path d="M19 12h-2V8h-2v4h-2V6H9v6H7V9H5v10h14v-7z" />
+                        </svg></div>
+                      <span>رسوخ 269</span>
+                    </div>
+                  </a>
+                  <a href="project-single.html?id=235" class="project-item">
+                    <div class="project-item-inner">
+                      <div class="project-mini-icon"><svg viewBox="0 0 24 24">
+                          <path d="M19 12h-2V8h-2v4h-2V6H9v6H7V9H5v10h14v-7z" />
+                        </svg></div>
+                      <span>رسوخ 235</span>
+                    </div>
+                  </a>
+                  <a href="project-single.html?id=247" class="project-item">
+                    <div class="project-item-inner">
+                      <div class="project-mini-icon"><svg viewBox="0 0 24 24">
+                          <path d="M19 12h-2V8h-2v4h-2V6H9v6H7V9H5v10h14v-7z" />
+                        </svg></div>
+                      <span>رسوخ 247</span>
+                    </div>
+                  </a>
+                  <a href="project-single.html?id=248" class="project-item">
+                    <div class="project-item-inner">
+                      <div class="project-mini-icon"><svg viewBox="0 0 24 24">
+                          <path d="M19 12h-2V8h-2v4h-2V6H9v6H7V9H5v10h14v-7z" />
+                        </svg></div>
+                      <span>رسوخ 248</span>
+                    </div>
+                  </a>
+                  <a href="project-single.html?id=251" class="project-item">
+                    <div class="project-item-inner">
+                      <div class="project-mini-icon"><svg viewBox="0 0 24 24">
+                          <path d="M19 12h-2V8h-2v4h-2V6H9v6H7V9H5v10h14v-7z" />
+                        </svg></div>
+                      <span>رسوخ 251</span>
+                    </div>
+                  </a>
+                </div>
 
- <!-- Col 3: سلسلة رسوخ (المجموعة الثانية) -->
- <div class="mega-column">
- <div class="mega-group-title">
- <svg viewBox="0 0 24 24">
- <path
- d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12z" />
- </svg>
- <span>سلسلة رسوخ السكنية</span>
- </div>
- <a href="project-single.html?id=257" class="project-item">
- <div class="project-item-inner">
- <div class="project-mini-icon"><svg viewBox="0 0 24 24">
- <path d="M19 12h-2V8h-2v4h-2V6H9v6H7V9H5v10h14v-7z" />
- </svg></div>
- <span>رسوخ 257</span>
- </div>
- </a>
- <a href="project-single.html?id=258" class="project-item">
- <div class="project-item-inner">
- <div class="project-mini-icon"><svg viewBox="0 0 24 24">
- <path d="M19 12h-2V8h-2v4h-2V6H9v6H7V9H5v10h14v-7z" />
- </svg></div>
- <span>رسوخ 258</span>
- </div>
- </a>
- <a href="project-single.html?id=259" class="project-item">
- <div class="project-item-inner">
- <div class="project-mini-icon"><svg viewBox="0 0 24 24">
- <path d="M19 12h-2V8h-2v4h-2V6H9v6H7V9H5v10h14v-7z" />
- </svg></div>
- <span>رسوخ 259</span>
- </div>
- </a>
- <a href="project-single.html?id=261" class="project-item">
- <div class="project-item-inner">
- <div class="project-mini-icon"><svg viewBox="0 0 24 24">
- <path d="M19 12h-2V8h-2v4h-2V6H9v6H7V9H5v10h14v-7z" />
- </svg></div>
- <span>رسوخ 261</span>
- </div>
- </a>
- </div>
- </div>
- </div>
- </li>
+                <!-- Col 3: سلسلة رسوخ (المجموعة الثانية) -->
+                <div class="mega-column">
+                  <div class="mega-group-title">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12z" />
+                    </svg>
+                    <span>سلسلة رسوخ السكنية</span>
+                  </div>
+                  <a href="project-single.html?id=257" class="project-item">
+                    <div class="project-item-inner">
+                      <div class="project-mini-icon"><svg viewBox="0 0 24 24">
+                          <path d="M19 12h-2V8h-2v4h-2V6H9v6H7V9H5v10h14v-7z" />
+                        </svg></div>
+                      <span>رسوخ 257</span>
+                    </div>
+                  </a>
+                  <a href="project-single.html?id=258" class="project-item">
+                    <div class="project-item-inner">
+                      <div class="project-mini-icon"><svg viewBox="0 0 24 24">
+                          <path d="M19 12h-2V8h-2v4h-2V6H9v6H7V9H5v10h14v-7z" />
+                        </svg></div>
+                      <span>رسوخ 258</span>
+                    </div>
+                  </a>
+                  <a href="project-single.html?id=259" class="project-item">
+                    <div class="project-item-inner">
+                      <div class="project-mini-icon"><svg viewBox="0 0 24 24">
+                          <path d="M19 12h-2V8h-2v4h-2V6H9v6H7V9H5v10h14v-7z" />
+                        </svg></div>
+                      <span>رسوخ 259</span>
+                    </div>
+                  </a>
+                  <a href="project-single.html?id=261" class="project-item">
+                    <div class="project-item-inner">
+                      <div class="project-mini-icon"><svg viewBox="0 0 24 24">
+                          <path d="M19 12h-2V8h-2v4h-2V6H9v6H7V9H5v10h14v-7z" />
+                        </svg></div>
+                      <span>رسوخ 261</span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
 
- <li><a href="blog/" class="nav-link">أخبار رسوخ</a></li>
- <li><a href="contact/" class="nav-link">تواصل معنا</a></li>
+          <li><a href="blog/" class="nav-link">أخبار رسوخ</a></li>
+          <li><a href="contact/" class="nav-link">تواصل معنا</a></li>
 
- <!-- Mobile Drawer Quick Actions -->
- <li class="nav-drawer-footer">
- <a href="https://wa.me/966920035338?text=مرحباً%20شركة%20رسوخ%20العقارية" target="_blank" rel="noopener"
- class="nav-drawer-btn wa">
- <svg style="width:18px;height:18px;fill:currentColor" viewBox="0 0 24 24">
- <path
- d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.328-1.766-.656-3.094-1.344-5.109-4.469-5.266-4.672-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.609-.391.813-.391s.406 0 .578.016c.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.203.781-.906.984-1.219.203-.313.406-.266.688-.156.281.109 1.797.844 2.109 1s.516.234.594.359c.078.125.078.734-.172 1.438z" />
- </svg>
- <span>محادثة واتساب مباشرة</span>
- </a>
- <a href="tel:920035338" class="nav-drawer-btn phone">
- <svg style="width:16px;height:16px;fill:currentColor" viewBox="0 0 24 24">
- <path
- d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-2.2 2.2a15.053 15.053 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1.01A11.36 11.36 0 0 1 8.5 3.92c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.54c0-.55-.45-1-.99-1z" />
- </svg>
- <span>الاتصال الهاتفي: 920035338</span>
- </a>
- </li>
- </ul>
+          <!-- Mobile Drawer Quick Actions -->
+          <li class="nav-drawer-footer">
+            <a href="https://wa.me/966920035338?text=مرحباً%20شركة%20رسوخ%20العقارية" target="_blank" rel="noopener"
+              class="nav-drawer-btn wa">
+              <svg style="width:18px;height:18px;fill:currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.328-1.766-.656-3.094-1.344-5.109-4.469-5.266-4.672-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.609-.391.813-.391s.406 0 .578.016c.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.203.781-.906.984-1.219.203-.313.406-.266.688-.156.281.109 1.797.844 2.109 1s.516.234.594.359c.078.125.078.734-.172 1.438z" />
+              </svg>
+              <span>محادثة واتساب مباشرة</span>
+            </a>
+            <a href="tel:920035338" class="nav-drawer-btn phone">
+              <svg style="width:16px;height:16px;fill:currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-2.2 2.2a15.053 15.053 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1.01A11.36 11.36 0 0 1 8.5 3.92c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.54c0-.55-.45-1-.99-1z" />
+              </svg>
+              <span>الاتصال الهاتفي: 920035338</span>
+            </a>
+          </li>
+        </ul>
 
- <!-- Nav Actions: Phone, WhatsApp, Email Icon Buttons & Hamburger -->
- <div class="nav-actions">
- <!-- Phone Call Icon Button -->
- <a href="tel:920035338" class="nav-action-icon-btn btn-call" title="اتصل بنا: 920035338"
- aria-label="اتصال هاتفي">
- <svg viewBox="0 0 24 24">
- <path
- d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-2.2 2.2a15.053 15.053 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1.01A11.36 11.36 0 0 1 8.5 3.92c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.54c0-.55-.45-1-.99-1z" />
- </svg>
- </a>
+        <!-- Nav Actions: Phone, WhatsApp, Email Icon Buttons & Hamburger -->
+        <div class="nav-actions">
+          <!-- Phone Call Icon Button -->
+          <a href="tel:920035338" class="nav-action-icon-btn btn-call" title="اتصل بنا: 920035338"
+            aria-label="اتصال هاتفي">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-2.2 2.2a15.053 15.053 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1.01A11.36 11.36 0 0 1 8.5 3.92c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.54c0-.55-.45-1-.99-1z" />
+            </svg>
+          </a>
 
- <!-- WhatsApp Icon Button -->
- <a href="https://wa.me/966920035338?text=مرحباً%20شركة%20رسوخ%20العقارية" target="_blank" rel="noopener"
- class="nav-action-icon-btn btn-wa" title="تواصل عبر واتساب" aria-label="واتساب">
- <svg viewBox="0 0 24 24">
- <path
- d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.328-1.766-.656-3.094-1.344-5.109-4.469-5.266-4.672-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.609-.391.813-.391s.406 0 .578.016c.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.203.781-.906.984-1.219.203-.313.406-.266.688-.156.281.109 1.797.844 2.109 1s.516.234.594.359c.078.125.078.734-.172 1.438z" />
- </svg>
- </a>
+          <!-- WhatsApp Icon Button -->
+          <a href="https://wa.me/966920035338?text=مرحباً%20شركة%20رسوخ%20العقارية" target="_blank" rel="noopener"
+            class="nav-action-icon-btn btn-wa" title="تواصل عبر واتساب" aria-label="واتساب">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.328-1.766-.656-3.094-1.344-5.109-4.469-5.266-4.672-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.609-.391.813-.391s.406 0 .578.016c.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.203.781-.906.984-1.219.203-.313.406-.266.688-.156.281.109 1.797.844 2.109 1s.516.234.594.359c.078.125.078.734-.172 1.438z" />
+            </svg>
+          </a>
 
- <!-- Email Icon Button (Icon only) -->
- <a href="mailto:info@rosohk.com" class="nav-action-icon-btn btn-mail" title="راسلنا: info@rosohk.com"
- aria-label="البريد الإلكتروني">
- <svg viewBox="0 0 24 24">
- <path
- d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
- </svg>
- </a>
+          <!-- Email Icon Button (Icon only) -->
+          <a href="mailto:info@rosohk.com" class="nav-action-icon-btn btn-mail" title="راسلنا: info@rosohk.com"
+            aria-label="البريد الإلكتروني">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+            </svg>
+          </a>
 
- <!-- Mobile Hamburger Toggle -->
- <button class="mobile-toggle" id="mobileToggle" aria-label="القائمة">
- <span></span>
- <span></span>
- <span></span>
- </button>
- </div>
- </nav>
- </div>
- </header>
- <!-- Dark Backdrop for Mobile Navigation Drawer -->
- <div class="nav-backdrop" id="navBackdrop"></div>
+          <!-- Mobile Hamburger Toggle -->
+          <button class="mobile-toggle" id="mobileToggle" aria-label="القائمة">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <!-- Dark Backdrop for Mobile Navigation Drawer -->
+  <div class="nav-backdrop" id="navBackdrop"></div>
 
- <!-- ==========================================================================
+  <!-- ==========================================================================
  Hero Section (Clean Cinematic Architectural Video Only)
  ========================================================================== -->
- <main>
- <section class="hero-section" id="hero">
+  <main>
+    <section class="hero-section" id="hero">
 
- <!-- The Full-Screen Architectural Background Video -->
- <div class="hero-full-bg-video-wrap">
- <video id="heroVideo" class="hero-full-video" autoplay loop muted playsinline
- poster="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1600&q=85">
- <source src="https://videos.pexels.com/video-files/7578544/7578544-uhd_2560_1440_30fps.mp4" type="video/mp4">
- <source src="https://assets.codepen.io/3364143/7btrrd.mp4" type="video/mp4">
- متصفحك لا يدعم تشغيل الفيديو.
- </video>
- </div>
+      <!-- The Full-Screen Architectural Background Video -->
+      <div class="hero-full-bg-video-wrap">
+        <video id="heroVideo" class="hero-full-video" autoplay loop muted playsinline
+          poster="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1600&q=85">
+          <source src="https://videos.pexels.com/video-files/7578544/7578544-uhd_2560_1440_30fps.mp4" type="video/mp4">
+          <source src="https://assets.codepen.io/3364143/7btrrd.mp4" type="video/mp4">
+          متصفحك لا يدعم تشغيل الفيديو.
+        </video>
+      </div>
 
- <!-- Cinematic Luxury Navy Gradient Overlay -->
- <div class="hero-cinematic-overlay"></div>
+      <!-- Cinematic Luxury Navy Gradient Overlay -->
+      <div class="hero-cinematic-overlay"></div>
 
- </section>
+    </section>
 
- <!-- ==========================================================================
+    <!-- ==========================================================================
  Rosokh About & Stats Section (Centered Luxury Card - No Images - Updated Stats)
  ========================================================================== -->
- <section class="rosokh-about-section" id="about-rosokh">
- <div class="container rosokh-about-container">
+    <section class="rosokh-about-section" id="about-rosokh">
+      <div class="container rosokh-about-container">
 
- <!-- Centered Luxury White Card -->
- <div class="rosokh-about-card">
- <div class="rosokh-about-header">
- <span class="rosokh-about-tag">من نحن</span>
- <h2 class="rosokh-about-headline">نحن نبني مجتمعات تدوم</h2>
- <p class="rosokh-about-desc">
- رسوخ العمرانية شركة تطوير عقاري في جدة تركز على بناء مجتمعات سكنية عملية و مريحة ومستدامة حيث نختار مواقعنا بعناية ونطور منتجات عقارية تراعي جودة الحياة واحتياجات الأسرة.
- </p>
- </div>
+        <!-- Centered Luxury White Card -->
+        <div class="rosokh-about-card">
+          <div class="rosokh-about-header">
+            <span class="rosokh-about-tag">من نحن</span>
+            <h2 class="rosokh-about-headline">نحن نبني مجتمعات تدوم</h2>
+            <p class="rosokh-about-desc">
+              رسوخ العمرانية شركة تطوير عقاري في جدة تركز على بناء مجتمعات سكنية عملية و مريحة ومستدامة حيث نختار
+              مواقعنا بعناية ونطور منتجات عقارية تراعي جودة الحياة واحتياجات الأسرة.
+            </p>
+          </div>
 
- <!-- The 3 Stats Columns -->
- <div class="rosokh-stats-grid">
- <div class="rosokh-stat-item">
- <span class="rosokh-stat-number">+80</span>
- <span class="rosokh-stat-label">مشروع سكني</span>
- </div>
+          <!-- The 3 Stats Columns -->
+          <div class="rosokh-stats-grid">
+            <div class="rosokh-stat-item">
+              <span class="rosokh-stat-number">+80</span>
+              <span class="rosokh-stat-label">مشروع سكني</span>
+            </div>
 
- <div class="rosokh-stat-item">
- <span class="rosokh-stat-number">+1,800</span>
- <span class="rosokh-stat-label">وحدة سكنية</span>
- </div>
+            <div class="rosokh-stat-item">
+              <span class="rosokh-stat-number">+1,800</span>
+              <span class="rosokh-stat-label">وحدة سكنية</span>
+            </div>
 
- <div class="rosokh-stat-item">
- <span class="rosokh-stat-number">+15</span>
- <span class="rosokh-stat-label">سنة خبرة</span>
- </div>
- </div>
- </div>
+            <div class="rosokh-stat-item">
+              <span class="rosokh-stat-number">+15</span>
+              <span class="rosokh-stat-label">سنة خبرة</span>
+            </div>
+          </div>
+        </div>
 
- </div>
- </section>
+      </div>
+    </section>
 
- <!-- ==========================================================================
+    <!-- ==========================================================================
  Section: Our Projects (مشاريعنا - صروح رسوخ المعمارية الـ 13)
  Ultra-Luxurious Interactive Architectural Portfolio
  ========================================================================== -->
- <section class="rosokh-projects-section" id="projects">
- <div class="container">
+    <section class="rosokh-projects-section" id="projects">
+      <div class="container">
 
- <!-- Section Header -->
- <div class="projects-header-box">
+        <!-- Section Header -->
+        <div class="projects-header-box">
 
 
- <h2 class="projects-main-title">
- شركة رسوخ العمرانية اساس راسخ 
- <span class="title-gold-accent">  واسلوب حياة يدوم</span>
- </h2>
+          <h2 class="projects-main-title">
+            شركة رسوخ العمرانية اساس راسخ
+            <span class="title-gold-accent"> واسلوب حياة يدوم</span>
+          </h2>
 
- <p class="projects-lead-desc">
- نطور مجتمعات سكنية متكاملة وتحفاً معمارية في أرقى أحياء العاصمة الرياض؛ 13 صرحاً حياً تم تصميمها وتنفيذها
- بأعلى معايير الإتقان والاستدامة، مع صكوك إلكترونية مستقلة وضمانات تمتد لـ 25 عاماً.
- </p>
+          <p class="projects-lead-desc">
+            نطور مجتمعات سكنية متكاملة وتحفاً معمارية في أرقى أحياء العاصمة الرياض؛ 13 صرحاً حياً تم تصميمها وتنفيذها
+            بأعلى معايير الإتقان والاستدامة، مع صكوك إلكترونية مستقلة وضمانات تمتد لـ 25 عاماً.
+          </p>
 
- <!-- Trust Badges Strip -->
- <div class="projects-trust-strip">
- <!-- <div class="trust-pill">
+          <!-- Trust Badges Strip -->
+          <div class="projects-trust-strip">
+            <!-- <div class="trust-pill">
  <svg viewBox="0 0 24 24">
  <path
  d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z" />
  </svg>
  <span>100% صكوك إلكترونية مستقلة وإفراغ فوري</span>
  </div> -->
- <div class="trust-pill">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
- </svg>
- <span>ضمانات شاملة تصل إلى 25 سنة  </span>
- </div>
- <div class="trust-pill">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
- </svg>
- <span>مواقع استراتيجية في جدة </span>
- </div>
- </div>
- </div>
+            <div class="trust-pill">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+              </svg>
+              <span>ضمانات شاملة تصل إلى 25 سنة </span>
+            </div>
+            <div class="trust-pill">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+              </svg>
+              <span>مواقع استراتيجية في جدة </span>
+            </div>
+          </div>
+        </div>
 
 
 
 
 
- <!-- ====================================================================
+        <!-- ====================================================================
  Complete Projects Matrix (All 13 Masterpiece Projects)
  ==================================================================== -->
- <div class="projects-master-grid" id="projectsGrid">
+        <div class="projects-master-grid" id="projectsGrid">
 
- <!-- Card 1: رسوخ إيليت -->
- <article class="project-matrix-card" data-category="elite" data-status="available" data-title="رسوخ إيليت"
- data-district="حي الحمراء">
- <div class="p-card-media">
- <img src="img/projects/card-elite.webp" alt="مشروع رسوخ إيليت" loading="lazy">
- <div class="p-card-overlay"></div>
- <span class="p-code-badge">ELITE • #01</span>
- <button class="p-quickview-trigger open-quickview-btn" data-project-id="elite" title="معاينة سريعة">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
- </svg>
- </button>
- </div>
- <div class="p-card-body">
- <h3 class="p-card-title">رسوخ إيليت</h3>
-            <div class="p-card-location">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
- </svg>
- <span>جدة - حي الحمراء</span>
- </div>
- <p class="p-card-type">تحفة معمارية تنبض بالفخامة والخصوصية في حي الحمراء بجدة</p>
+          <!-- Card 1: رسوخ إيليت -->
+          <article class="project-matrix-card" data-category="elite" data-status="available" data-title="رسوخ إيليت"
+            data-district="حي الحمراء">
+            <div class="p-card-media">
+              <img src="img/projects/card-elite.webp" alt="مشروع رسوخ إيليت" loading="lazy">
+              <div class="p-card-overlay"></div>
+              <span class="p-code-badge">ELITE • #01</span>
+              <button class="p-quickview-trigger open-quickview-btn" data-project-id="elite" title="معاينة سريعة">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
+                </svg>
+              </button>
+            </div>
+            <div class="p-card-body">
+              <h3 class="p-card-title">رسوخ إيليت</h3>
+              <div class="p-card-location">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                </svg>
+                <span>جدة - حي الحمراء</span>
+              </div>
+              <p class="p-card-type">تحفة معمارية تنبض بالفخامة والخصوصية في حي الحمراء بجدة</p>
 
- <div class="p-card-specs-row">
- <div class="p-spec-item">
- <span class="lbl">المساحة</span>
- <span class="val">450 - 620 م²</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">الغرف</span>
- <span class="val">6 أجنحة ماستر</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">الضمان</span>
- <span class="val">25 سنة</span>
- </div>
- </div>
+              <div class="p-card-specs-row">
+                <div class="p-spec-item">
+                  <span class="lbl">المساحة</span>
+                  <span class="val">450 - 620 م²</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">الغرف</span>
+                  <span class="val">6 أجنحة ماستر</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">الضمان</span>
+                  <span class="val">25 سنة</span>
+                </div>
+              </div>
 
- <div class="p-card-footer">
- <a href="project-single.html?id=elite" class="p-card-link-btn" title="صفحة المشروع المستقلة">
- <span>عرض المشروع</span>
- <svg viewBox="0 0 24 24">
- <path d="M14 7l-5 5 5 5V7z" />
- </svg>
- </a>
- </div>
- </div>
- </article>
+              <div class="p-card-footer">
+                <a href="project-single.html?id=elite" class="p-card-link-btn" title="صفحة المشروع المستقلة">
+                  <span>عرض المشروع</span>
+                  <svg viewBox="0 0 24 24">
+                    <path d="M14 7l-5 5 5 5V7z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
 
- <!-- Card 2: رسوخ ريزيدنس -->
- <article class="project-matrix-card" data-category="elite" data-status="available" data-title="رسوخ ريزيدنس"
- data-district="مخطط درب الحرمين">
- <div class="p-card-media">
- <img src="img/projects/card-residence.webp" alt="مشروع رسوخ ريزيدنس" loading="lazy">
- <div class="p-card-overlay"></div>
- <span class="p-code-badge">RESIDENCE • #02</span>
- <button class="p-quickview-trigger open-quickview-btn" data-project-id="residence" title="معاينة سريعة">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
- </svg>
- </button>
- </div>
- <div class="p-card-body">
- <h3 class="p-card-title">رسوخ ريزيدنس</h3>
-            <div class="p-card-location">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
- </svg>
- <span>جدة - مخطط درب الحرمين</span>
- </div>
- <p class="p-card-type">مجتمع سكني متكامل من خمسة مباني بحديقة مركزية ومرافق حيوية</p>
+          <!-- Card 2: رسوخ ريزيدنس -->
+          <article class="project-matrix-card" data-category="elite" data-status="available" data-title="رسوخ ريزيدنس"
+            data-district="مخطط درب الحرمين">
+            <div class="p-card-media">
+              <img src="img/projects/card-residence.webp" alt="مشروع رسوخ ريزيدنس" loading="lazy">
+              <div class="p-card-overlay"></div>
+              <span class="p-code-badge">RESIDENCE • #02</span>
+              <button class="p-quickview-trigger open-quickview-btn" data-project-id="residence" title="معاينة سريعة">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
+                </svg>
+              </button>
+            </div>
+            <div class="p-card-body">
+              <h3 class="p-card-title">رسوخ ريزيدنس</h3>
+              <div class="p-card-location">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                </svg>
+                <span>جدة - مخطط درب الحرمين</span>
+              </div>
+              <p class="p-card-type">مجتمع سكني متكامل من خمسة مباني بحديقة مركزية ومرافق حيوية</p>
 
- <div class="p-card-specs-row">
- <div class="p-spec-item">
- <span class="lbl">المساحة</span>
- <span class="val">202.95 - 344.79 م²</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">الغرف</span>
- <span class="val">4 - 7 غرف</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">النماذج</span>
- <span class="val">26 نموذج</span>
- </div>
- </div>
+              <div class="p-card-specs-row">
+                <div class="p-spec-item">
+                  <span class="lbl">المساحة</span>
+                  <span class="val">202.95 - 344.79 م²</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">الغرف</span>
+                  <span class="val">4 - 7 غرف</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">النماذج</span>
+                  <span class="val">26 نموذج</span>
+                </div>
+              </div>
 
- <div class="p-card-footer">
- <a href="project-single.html?id=residence" class="p-card-link-btn" title="صفحة المشروع المستقلة">
- <span>عرض المشروع</span>
- <svg viewBox="0 0 24 24">
- <path d="M14 7l-5 5 5 5V7z" />
- </svg>
- </a>
- </div>
- </div>
- </article>
+              <div class="p-card-footer">
+                <a href="project-single.html?id=residence" class="p-card-link-btn" title="صفحة المشروع المستقلة">
+                  <span>عرض المشروع</span>
+                  <svg viewBox="0 0 24 24">
+                    <path d="M14 7l-5 5 5 5V7z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
 
- <!-- Card 3: رسوخ رواق -->
- <article class="project-matrix-card" data-category="elite" data-status="available" data-title="رسوخ رواق"
- data-district="حي الفيحاء - مخطط درب الحرمين">
- <div class="p-card-media">
- <img src="img/projects/card-riwaq.webp" alt="مشروع رسوخ رواق" loading="lazy">
- <div class="p-card-overlay"></div>
- <span class="p-code-badge">RIWAQ • #03</span>
- <button class="p-quickview-trigger open-quickview-btn" data-project-id="riwaq" title="معاينة سريعة">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
- </svg>
- </button>
- </div>
- <div class="p-card-body">
- <h3 class="p-card-title">رسوخ رواق</h3>
-            <div class="p-card-location">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
- </svg>
- <span>جدة - حي الفيحاء - مخطط درب الحرمين</span>
- </div>
- <p class="p-card-type">مجمع سكني من ثلاث عمائر على ثلاثة شوارع — 89 وحدة ومرافق متكاملة</p>
+          <!-- Card 3: رسوخ رواق -->
+          <article class="project-matrix-card" data-category="elite" data-status="available" data-title="رسوخ رواق"
+            data-district="حي الفيحاء - مخطط درب الحرمين">
+            <div class="p-card-media">
+              <img src="img/projects/card-riwaq.webp" alt="مشروع رسوخ رواق" loading="lazy">
+              <div class="p-card-overlay"></div>
+              <span class="p-code-badge">RIWAQ • #03</span>
+              <button class="p-quickview-trigger open-quickview-btn" data-project-id="riwaq" title="معاينة سريعة">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
+                </svg>
+              </button>
+            </div>
+            <div class="p-card-body">
+              <h3 class="p-card-title">رسوخ رواق</h3>
+              <div class="p-card-location">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                </svg>
+                <span>جدة - حي الفيحاء - مخطط درب الحرمين</span>
+              </div>
+              <p class="p-card-type">مجمع سكني من ثلاث عمائر على ثلاثة شوارع — 89 وحدة ومرافق متكاملة</p>
 
- <div class="p-card-specs-row">
- <div class="p-spec-item">
- <span class="lbl">المساحة</span>
- <span class="val">166.84 - 353.15 م²</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">الغرف</span>
- <span class="val">2 - 5 غرف</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">النماذج</span>
- <span class="val">21 نموذج</span>
- </div>
- </div>
+              <div class="p-card-specs-row">
+                <div class="p-spec-item">
+                  <span class="lbl">المساحة</span>
+                  <span class="val">166.84 - 353.15 م²</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">الغرف</span>
+                  <span class="val">2 - 5 غرف</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">النماذج</span>
+                  <span class="val">21 نموذج</span>
+                </div>
+              </div>
 
- <div class="p-card-footer">
- <a href="project-single.html?id=riwaq" class="p-card-link-btn" title="صفحة المشروع المستقلة">
- <span>عرض المشروع</span>
- <svg viewBox="0 0 24 24">
- <path d="M14 7l-5 5 5 5V7z" />
- </svg>
- </a>
- </div>
- </div>
- </article>
+              <div class="p-card-footer">
+                <a href="project-single.html?id=riwaq" class="p-card-link-btn" title="صفحة المشروع المستقلة">
+                  <span>عرض المشروع</span>
+                  <svg viewBox="0 0 24 24">
+                    <path d="M14 7l-5 5 5 5V7z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
 
- <!-- Card 4: رسوخ دروازة 262 -->
- <article class="project-matrix-card" data-category="elite" data-status="sold" data-title="رسوخ دروازة 262"
- data-district="حي الشرفية">
- <div class="p-card-media">
- <img src="img/projects/card-darwazah262.webp" alt="مشروع رسوخ دروازة 262" loading="lazy">
- <div class="p-card-overlay"></div>
- <span class="p-code-badge">DARWAZAH • #262</span>
- <button class="p-quickview-trigger open-quickview-btn" data-project-id="darwazah262" title="معاينة سريعة">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
- </svg>
- </button>
- </div>
- <div class="p-card-body">
- <h3 class="p-card-title">رسوخ دروازة 262</h3>
-            <div class="p-card-location">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
- </svg>
- <span>جدة - حي الشرفية</span>
- </div>
- <p class="p-card-type">مجمع سكني من أربعة مباني بمرافق متكاملة — حيث تلتقي الجودة بالتفاصيل</p>
+          <!-- Card 4: رسوخ دروازة 262 -->
+          <article class="project-matrix-card" data-category="elite" data-status="sold" data-title="رسوخ دروازة 262"
+            data-district="حي الشرفية">
+            <div class="p-card-media">
+              <img src="img/projects/card-darwazah262.webp" alt="مشروع رسوخ دروازة 262" loading="lazy">
+              <div class="p-card-overlay"></div>
+              <span class="p-code-badge">DARWAZAH • #262</span>
+              <button class="p-quickview-trigger open-quickview-btn" data-project-id="darwazah262" title="معاينة سريعة">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
+                </svg>
+              </button>
+            </div>
+            <div class="p-card-body">
+              <h3 class="p-card-title">رسوخ دروازة 262</h3>
+              <div class="p-card-location">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                </svg>
+                <span>جدة - حي الشرفية</span>
+              </div>
+              <p class="p-card-type">مجمع سكني من أربعة مباني بمرافق متكاملة — حيث تلتقي الجودة بالتفاصيل</p>
 
- <div class="p-card-specs-row">
- <div class="p-spec-item">
- <span class="lbl">المساحة</span>
- <span class="val">90.94 - 226.29 م²</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">الغرف</span>
- <span class="val">2 - 4 غرف</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">يبدأ من</span>
- <span class="val">410 ألف ريال</span>
- </div>
- </div>
+              <div class="p-card-specs-row">
+                <div class="p-spec-item">
+                  <span class="lbl">المساحة</span>
+                  <span class="val">90.94 - 226.29 م²</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">الغرف</span>
+                  <span class="val">2 - 4 غرف</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">يبدأ من</span>
+                  <span class="val">410 ألف ريال</span>
+                </div>
+              </div>
 
- <div class="p-card-footer">
- <a href="project-single.html?id=darwazah262" class="p-card-link-btn" title="صفحة المشروع المستقلة">
- <span>عرض المشروع</span>
- <svg viewBox="0 0 24 24">
- <path d="M14 7l-5 5 5 5V7z" />
- </svg>
- </a>
- </div>
- </div>
- </article>
+              <div class="p-card-footer">
+                <a href="project-single.html?id=darwazah262" class="p-card-link-btn" title="صفحة المشروع المستقلة">
+                  <span>عرض المشروع</span>
+                  <svg viewBox="0 0 24 24">
+                    <path d="M14 7l-5 5 5 5V7z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
 
- <!-- Card 5: رسوخ 269 -->
- <article class="project-matrix-card" data-category="series" data-status="available" data-title="رسوخ 269"
- data-district="حي الحمراء">
- <div class="p-card-media">
- <img src="img/projects/card-269.webp" alt="مشروع رسوخ 269" loading="lazy">
- <div class="p-card-overlay"></div>
- <span class="p-code-badge">SERIES • #269</span>
- <button class="p-quickview-trigger open-quickview-btn" data-project-id="269" title="معاينة سريعة">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
- </svg>
- </button>
- </div>
- <div class="p-card-body">
- <h3 class="p-card-title">رسوخ 269</h3>
-            <div class="p-card-location">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
- </svg>
- <span>جدة - حي الحمراء</span>
- </div>
- <p class="p-card-type">عمارة سكنية واحدة لخصوصية أكبر — شقق من غرفة حتى ثلاث غرف وملحق بسطح خاص</p>
+          <!-- Card 5: رسوخ 269 -->
+          <article class="project-matrix-card" data-category="series" data-status="available" data-title="رسوخ 269"
+            data-district="حي الحمراء">
+            <div class="p-card-media">
+              <img src="img/projects/card-269.webp" alt="مشروع رسوخ 269" loading="lazy">
+              <div class="p-card-overlay"></div>
+              <span class="p-code-badge">SERIES • #269</span>
+              <button class="p-quickview-trigger open-quickview-btn" data-project-id="269" title="معاينة سريعة">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
+                </svg>
+              </button>
+            </div>
+            <div class="p-card-body">
+              <h3 class="p-card-title">رسوخ 269</h3>
+              <div class="p-card-location">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                </svg>
+                <span>جدة - حي الحمراء</span>
+              </div>
+              <p class="p-card-type">عمارة سكنية واحدة لخصوصية أكبر — شقق من غرفة حتى ثلاث غرف وملحق بسطح خاص</p>
 
- <div class="p-card-specs-row">
- <div class="p-spec-item">
- <span class="lbl">المساحة</span>
- <span class="val">88.48 - 176.8 م²</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">الغرف</span>
- <span class="val">1 - 3 غرف</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">النماذج</span>
- <span class="val">6 نموذج</span>
- </div>
- </div>
+              <div class="p-card-specs-row">
+                <div class="p-spec-item">
+                  <span class="lbl">المساحة</span>
+                  <span class="val">88.48 - 176.8 م²</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">الغرف</span>
+                  <span class="val">1 - 3 غرف</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">النماذج</span>
+                  <span class="val">6 نموذج</span>
+                </div>
+              </div>
 
- <div class="p-card-footer">
- <a href="project-single.html?id=269" class="p-card-link-btn" title="صفحة المشروع المستقلة">
- <span>عرض المشروع</span>
- <svg viewBox="0 0 24 24">
- <path d="M14 7l-5 5 5 5V7z" />
- </svg>
- </a>
- </div>
- </div>
- </article>
+              <div class="p-card-footer">
+                <a href="project-single.html?id=269" class="p-card-link-btn" title="صفحة المشروع المستقلة">
+                  <span>عرض المشروع</span>
+                  <svg viewBox="0 0 24 24">
+                    <path d="M14 7l-5 5 5 5V7z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
 
- <!-- Card 6: رسوخ 235 -->
- <article class="project-matrix-card" data-category="series" data-status="sold" data-title="رسوخ 235"
- data-district="حي الفيحاء - مخطط درب الحرمين">
- <div class="p-card-media">
- <img src="img/projects/card-235.webp" alt="مشروع رسوخ 235" loading="lazy">
- <div class="p-card-overlay"></div>
- <span class="p-code-badge">SERIES • #235</span>
- <button class="p-quickview-trigger open-quickview-btn" data-project-id="235" title="معاينة سريعة">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
- </svg>
- </button>
- </div>
- <div class="p-card-body">
- <h3 class="p-card-title">رسوخ 235</h3>
-            <div class="p-card-location">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
- </svg>
- <span>جدة - حي الفيحاء - مخطط درب الحرمين</span>
- </div>
- <p class="p-card-type">شقق 171-232 م² بمدخلين وأسعار حسب الدور، وملاحق علوية بسطح خاص وسكاي لايت</p>
+          <!-- Card 6: رسوخ 235 -->
+          <article class="project-matrix-card" data-category="series" data-status="sold" data-title="رسوخ 235"
+            data-district="حي الفيحاء - مخطط درب الحرمين">
+            <div class="p-card-media">
+              <img src="img/projects/card-235.webp" alt="مشروع رسوخ 235" loading="lazy">
+              <div class="p-card-overlay"></div>
+              <span class="p-code-badge">SERIES • #235</span>
+              <button class="p-quickview-trigger open-quickview-btn" data-project-id="235" title="معاينة سريعة">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
+                </svg>
+              </button>
+            </div>
+            <div class="p-card-body">
+              <h3 class="p-card-title">رسوخ 235</h3>
+              <div class="p-card-location">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                </svg>
+                <span>جدة - حي الفيحاء - مخطط درب الحرمين</span>
+              </div>
+              <p class="p-card-type">شقق 171-232 م² بمدخلين وأسعار حسب الدور، وملاحق علوية بسطح خاص وسكاي لايت</p>
 
- <div class="p-card-specs-row">
- <div class="p-spec-item">
- <span class="lbl">المساحة</span>
- <span class="val">170.93 - 283 م²</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">الغرف</span>
- <span class="val">5 - 6 غرف</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">يبدأ من</span>
- <span class="val">640 ألف ريال</span>
- </div>
- </div>
+              <div class="p-card-specs-row">
+                <div class="p-spec-item">
+                  <span class="lbl">المساحة</span>
+                  <span class="val">170.93 - 283 م²</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">الغرف</span>
+                  <span class="val">5 - 6 غرف</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">يبدأ من</span>
+                  <span class="val">640 ألف ريال</span>
+                </div>
+              </div>
 
- <div class="p-card-footer">
- <a href="project-single.html?id=235" class="p-card-link-btn" title="صفحة المشروع المستقلة">
- <span>عرض المشروع</span>
- <svg viewBox="0 0 24 24">
- <path d="M14 7l-5 5 5 5V7z" />
- </svg>
- </a>
- </div>
- </div>
- </article>
+              <div class="p-card-footer">
+                <a href="project-single.html?id=235" class="p-card-link-btn" title="صفحة المشروع المستقلة">
+                  <span>عرض المشروع</span>
+                  <svg viewBox="0 0 24 24">
+                    <path d="M14 7l-5 5 5 5V7z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
 
- <!-- Card 7: رسوخ 247 -->
- <article class="project-matrix-card" data-category="series" data-status="available" data-title="رسوخ 247"
- data-district="حي الزهراء">
- <div class="p-card-media">
- <img src="img/projects/card-247.webp" alt="مشروع رسوخ 247" loading="lazy">
- <div class="p-card-overlay"></div>
- <span class="p-code-badge">SERIES • #247</span>
- <button class="p-quickview-trigger open-quickview-btn" data-project-id="247" title="معاينة سريعة">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
- </svg>
- </button>
- </div>
- <div class="p-card-body">
- <h3 class="p-card-title">رسوخ 247</h3>
-            <div class="p-card-location">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
- </svg>
- <span>جدة - حي الزهراء</span>
- </div>
- <p class="p-card-type">عمارة سكنية بجوار جامع — شقق 155-159 م² بأربع غرف وملحق علوي بسطح مستقل</p>
+          <!-- Card 7: رسوخ 247 -->
+          <article class="project-matrix-card" data-category="series" data-status="available" data-title="رسوخ 247"
+            data-district="حي الزهراء">
+            <div class="p-card-media">
+              <img src="img/projects/card-247.webp" alt="مشروع رسوخ 247" loading="lazy">
+              <div class="p-card-overlay"></div>
+              <span class="p-code-badge">SERIES • #247</span>
+              <button class="p-quickview-trigger open-quickview-btn" data-project-id="247" title="معاينة سريعة">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
+                </svg>
+              </button>
+            </div>
+            <div class="p-card-body">
+              <h3 class="p-card-title">رسوخ 247</h3>
+              <div class="p-card-location">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                </svg>
+                <span>جدة - حي الزهراء</span>
+              </div>
+              <p class="p-card-type">عمارة سكنية بجوار جامع — شقق 155-159 م² بأربع غرف وملحق علوي بسطح مستقل</p>
 
- <div class="p-card-specs-row">
- <div class="p-spec-item">
- <span class="lbl">المساحة</span>
- <span class="val">155 - 270 م²</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">الغرف</span>
- <span class="val">4 - 6 غرف</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">يبدأ من</span>
- <span class="val">870 ألف ريال</span>
- </div>
- </div>
+              <div class="p-card-specs-row">
+                <div class="p-spec-item">
+                  <span class="lbl">المساحة</span>
+                  <span class="val">155 - 270 م²</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">الغرف</span>
+                  <span class="val">4 - 6 غرف</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">يبدأ من</span>
+                  <span class="val">870 ألف ريال</span>
+                </div>
+              </div>
 
- <div class="p-card-footer">
- <a href="project-single.html?id=247" class="p-card-link-btn" title="صفحة المشروع المستقلة">
- <span>عرض المشروع</span>
- <svg viewBox="0 0 24 24">
- <path d="M14 7l-5 5 5 5V7z" />
- </svg>
- </a>
- </div>
- </div>
- </article>
+              <div class="p-card-footer">
+                <a href="project-single.html?id=247" class="p-card-link-btn" title="صفحة المشروع المستقلة">
+                  <span>عرض المشروع</span>
+                  <svg viewBox="0 0 24 24">
+                    <path d="M14 7l-5 5 5 5V7z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
 
- <!-- Card 8: رسوخ 248 -->
- <article class="project-matrix-card" data-category="series" data-status="available" data-title="رسوخ 248"
- data-district="حي الزهراء">
- <div class="p-card-media">
- <img src="img/projects/card-248.webp" alt="مشروع رسوخ 248" loading="lazy">
- <div class="p-card-overlay"></div>
- <span class="p-code-badge">SERIES • #248</span>
- <button class="p-quickview-trigger open-quickview-btn" data-project-id="248" title="معاينة سريعة">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
- </svg>
- </button>
- </div>
- <div class="p-card-body">
- <h3 class="p-card-title">رسوخ 248</h3>
-            <div class="p-card-location">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
- </svg>
- <span>جدة - حي الزهراء</span>
- </div>
- <p class="p-card-type">شقق عائلية بثلاث غرف نوم (138-144 م²) وملحقان علويان بسطح خاص</p>
+          <!-- Card 8: رسوخ 248 -->
+          <article class="project-matrix-card" data-category="series" data-status="available" data-title="رسوخ 248"
+            data-district="حي الزهراء">
+            <div class="p-card-media">
+              <img src="img/projects/card-248.webp" alt="مشروع رسوخ 248" loading="lazy">
+              <div class="p-card-overlay"></div>
+              <span class="p-code-badge">SERIES • #248</span>
+              <button class="p-quickview-trigger open-quickview-btn" data-project-id="248" title="معاينة سريعة">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
+                </svg>
+              </button>
+            </div>
+            <div class="p-card-body">
+              <h3 class="p-card-title">رسوخ 248</h3>
+              <div class="p-card-location">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                </svg>
+                <span>جدة - حي الزهراء</span>
+              </div>
+              <p class="p-card-type">شقق عائلية بثلاث غرف نوم (138-144 م²) وملحقان علويان بسطح خاص</p>
 
- <div class="p-card-specs-row">
- <div class="p-spec-item">
- <span class="lbl">المساحة</span>
- <span class="val">138.47 - 240.34 م²</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">الغرف</span>
- <span class="val">3 - 4 غرف</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">النماذج</span>
- <span class="val">6 نموذج</span>
- </div>
- </div>
+              <div class="p-card-specs-row">
+                <div class="p-spec-item">
+                  <span class="lbl">المساحة</span>
+                  <span class="val">138.47 - 240.34 م²</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">الغرف</span>
+                  <span class="val">3 - 4 غرف</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">النماذج</span>
+                  <span class="val">6 نموذج</span>
+                </div>
+              </div>
 
- <div class="p-card-footer">
- <a href="project-single.html?id=248" class="p-card-link-btn" title="صفحة المشروع المستقلة">
- <span>عرض المشروع</span>
- <svg viewBox="0 0 24 24">
- <path d="M14 7l-5 5 5 5V7z" />
- </svg>
- </a>
- </div>
- </div>
- </article>
+              <div class="p-card-footer">
+                <a href="project-single.html?id=248" class="p-card-link-btn" title="صفحة المشروع المستقلة">
+                  <span>عرض المشروع</span>
+                  <svg viewBox="0 0 24 24">
+                    <path d="M14 7l-5 5 5 5V7z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
 
- <!-- Card 9: رسوخ 251 -->
- <article class="project-matrix-card" data-category="series" data-status="sold" data-title="رسوخ 251"
- data-district="حي مشرفة">
- <div class="p-card-media">
- <img src="img/projects/card-251.webp" alt="مشروع رسوخ 251" loading="lazy">
- <div class="p-card-overlay"></div>
- <span class="p-code-badge">SERIES • #251</span>
- <button class="p-quickview-trigger open-quickview-btn" data-project-id="251" title="معاينة سريعة">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
- </svg>
- </button>
- </div>
- <div class="p-card-body">
- <h3 class="p-card-title">رسوخ 251</h3>
-            <div class="p-card-location">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
- </svg>
- <span>جدة - حي مشرفة</span>
- </div>
- <p class="p-card-type">شقق عملية من غرفتين (92-111 م²) وملاحق علوية بسطح خاص</p>
+          <!-- Card 9: رسوخ 251 -->
+          <article class="project-matrix-card" data-category="series" data-status="sold" data-title="رسوخ 251"
+            data-district="حي مشرفة">
+            <div class="p-card-media">
+              <img src="img/projects/card-251.webp" alt="مشروع رسوخ 251" loading="lazy">
+              <div class="p-card-overlay"></div>
+              <span class="p-code-badge">SERIES • #251</span>
+              <button class="p-quickview-trigger open-quickview-btn" data-project-id="251" title="معاينة سريعة">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
+                </svg>
+              </button>
+            </div>
+            <div class="p-card-body">
+              <h3 class="p-card-title">رسوخ 251</h3>
+              <div class="p-card-location">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                </svg>
+                <span>جدة - حي مشرفة</span>
+              </div>
+              <p class="p-card-type">شقق عملية من غرفتين (92-111 م²) وملاحق علوية بسطح خاص</p>
 
- <div class="p-card-specs-row">
- <div class="p-spec-item">
- <span class="lbl">المساحة</span>
- <span class="val">92.12 - 131.55 م²</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">الغرف</span>
- <span class="val">2 - 3 غرف</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">يبدأ من</span>
- <span class="val">370 ألف ريال</span>
- </div>
- </div>
+              <div class="p-card-specs-row">
+                <div class="p-spec-item">
+                  <span class="lbl">المساحة</span>
+                  <span class="val">92.12 - 131.55 م²</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">الغرف</span>
+                  <span class="val">2 - 3 غرف</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">يبدأ من</span>
+                  <span class="val">370 ألف ريال</span>
+                </div>
+              </div>
 
- <div class="p-card-footer">
- <a href="project-single.html?id=251" class="p-card-link-btn" title="صفحة المشروع المستقلة">
- <span>عرض المشروع</span>
- <svg viewBox="0 0 24 24">
- <path d="M14 7l-5 5 5 5V7z" />
- </svg>
- </a>
- </div>
- </div>
- </article>
+              <div class="p-card-footer">
+                <a href="project-single.html?id=251" class="p-card-link-btn" title="صفحة المشروع المستقلة">
+                  <span>عرض المشروع</span>
+                  <svg viewBox="0 0 24 24">
+                    <path d="M14 7l-5 5 5 5V7z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
 
- <!-- Card 10: رسوخ 257 -->
- <article class="project-matrix-card" data-category="series" data-status="available" data-title="رسوخ 257"
- data-district="حي الشرفية">
- <div class="p-card-media">
- <img src="img/projects/card-257.webp" alt="مشروع رسوخ 257" loading="lazy">
- <div class="p-card-overlay"></div>
- <span class="p-code-badge">SERIES • #257</span>
- <button class="p-quickview-trigger open-quickview-btn" data-project-id="257" title="معاينة سريعة">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
- </svg>
- </button>
- </div>
- <div class="p-card-body">
- <h3 class="p-card-title">رسوخ 257</h3>
-            <div class="p-card-location">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
- </svg>
- <span>جدة - حي الشرفية</span>
- </div>
- <p class="p-card-type">رسوخ تاور — مبنيان على ثلاثة شوارع، شقق 112-188 م² وملاحق بسطح خاص</p>
+          <!-- Card 10: رسوخ 257 -->
+          <article class="project-matrix-card" data-category="series" data-status="available" data-title="رسوخ 257"
+            data-district="حي الشرفية">
+            <div class="p-card-media">
+              <img src="img/projects/card-257.webp" alt="مشروع رسوخ 257" loading="lazy">
+              <div class="p-card-overlay"></div>
+              <span class="p-code-badge">SERIES • #257</span>
+              <button class="p-quickview-trigger open-quickview-btn" data-project-id="257" title="معاينة سريعة">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
+                </svg>
+              </button>
+            </div>
+            <div class="p-card-body">
+              <h3 class="p-card-title">رسوخ 257</h3>
+              <div class="p-card-location">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                </svg>
+                <span>جدة - حي الشرفية</span>
+              </div>
+              <p class="p-card-type">رسوخ تاور — مبنيان على ثلاثة شوارع، شقق 112-188 م² وملاحق بسطح خاص</p>
 
- <div class="p-card-specs-row">
- <div class="p-spec-item">
- <span class="lbl">المساحة</span>
- <span class="val">112.51 - 274.3 م²</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">الغرف</span>
- <span class="val">3 - 6 غرف</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">يبدأ من</span>
- <span class="val">540 ألف ريال</span>
- </div>
- </div>
+              <div class="p-card-specs-row">
+                <div class="p-spec-item">
+                  <span class="lbl">المساحة</span>
+                  <span class="val">112.51 - 274.3 م²</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">الغرف</span>
+                  <span class="val">3 - 6 غرف</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">يبدأ من</span>
+                  <span class="val">540 ألف ريال</span>
+                </div>
+              </div>
 
- <div class="p-card-footer">
- <a href="project-single.html?id=257" class="p-card-link-btn" title="صفحة المشروع المستقلة">
- <span>عرض المشروع</span>
- <svg viewBox="0 0 24 24">
- <path d="M14 7l-5 5 5 5V7z" />
- </svg>
- </a>
- </div>
- </div>
- </article>
+              <div class="p-card-footer">
+                <a href="project-single.html?id=257" class="p-card-link-btn" title="صفحة المشروع المستقلة">
+                  <span>عرض المشروع</span>
+                  <svg viewBox="0 0 24 24">
+                    <path d="M14 7l-5 5 5 5V7z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
 
- <!-- Card 11: رسوخ 258 -->
- <article class="project-matrix-card" data-category="series" data-status="available" data-title="رسوخ 258"
- data-district="حي مشرفة">
- <div class="p-card-media">
- <img src="img/projects/card-258.webp" alt="مشروع رسوخ 258" loading="lazy">
- <div class="p-card-overlay"></div>
- <span class="p-code-badge">SERIES • #258</span>
- <button class="p-quickview-trigger open-quickview-btn" data-project-id="258" title="معاينة سريعة">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
- </svg>
- </button>
- </div>
- <div class="p-card-body">
- <h3 class="p-card-title">رسوخ 258</h3>
-            <div class="p-card-location">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
- </svg>
- <span>جدة - حي مشرفة</span>
- </div>
- <p class="p-card-type">شقق متنوعة من غرفة حتى ثلاث غرف (57-126 م²) وملاحق علوية بسطح خاص</p>
+          <!-- Card 11: رسوخ 258 -->
+          <article class="project-matrix-card" data-category="series" data-status="available" data-title="رسوخ 258"
+            data-district="حي مشرفة">
+            <div class="p-card-media">
+              <img src="img/projects/card-258.webp" alt="مشروع رسوخ 258" loading="lazy">
+              <div class="p-card-overlay"></div>
+              <span class="p-code-badge">SERIES • #258</span>
+              <button class="p-quickview-trigger open-quickview-btn" data-project-id="258" title="معاينة سريعة">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
+                </svg>
+              </button>
+            </div>
+            <div class="p-card-body">
+              <h3 class="p-card-title">رسوخ 258</h3>
+              <div class="p-card-location">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                </svg>
+                <span>جدة - حي مشرفة</span>
+              </div>
+              <p class="p-card-type">شقق متنوعة من غرفة حتى ثلاث غرف (57-126 م²) وملاحق علوية بسطح خاص</p>
 
- <div class="p-card-specs-row">
- <div class="p-spec-item">
- <span class="lbl">المساحة</span>
- <span class="val">57.27 - 149.45 م²</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">الغرف</span>
- <span class="val">1 - 3 غرف</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">يبدأ من</span>
- <span class="val">290 ألف ريال</span>
- </div>
- </div>
+              <div class="p-card-specs-row">
+                <div class="p-spec-item">
+                  <span class="lbl">المساحة</span>
+                  <span class="val">57.27 - 149.45 م²</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">الغرف</span>
+                  <span class="val">1 - 3 غرف</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">يبدأ من</span>
+                  <span class="val">290 ألف ريال</span>
+                </div>
+              </div>
 
- <div class="p-card-footer">
- <a href="project-single.html?id=258" class="p-card-link-btn" title="صفحة المشروع المستقلة">
- <span>عرض المشروع</span>
- <svg viewBox="0 0 24 24">
- <path d="M14 7l-5 5 5 5V7z" />
- </svg>
- </a>
- </div>
- </div>
- </article>
+              <div class="p-card-footer">
+                <a href="project-single.html?id=258" class="p-card-link-btn" title="صفحة المشروع المستقلة">
+                  <span>عرض المشروع</span>
+                  <svg viewBox="0 0 24 24">
+                    <path d="M14 7l-5 5 5 5V7z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
 
- <!-- Card 12: رسوخ 259 -->
- <article class="project-matrix-card" data-category="series" data-status="sold" data-title="رسوخ 259"
- data-district="حي الروضة">
- <div class="p-card-media">
- <img src="img/projects/card-259.webp" alt="مشروع رسوخ 259" loading="lazy">
- <div class="p-card-overlay"></div>
- <span class="p-code-badge">SERIES • #259</span>
- <button class="p-quickview-trigger open-quickview-btn" data-project-id="259" title="معاينة سريعة">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
- </svg>
- </button>
- </div>
- <div class="p-card-body">
- <h3 class="p-card-title">رسوخ 259</h3>
-            <div class="p-card-location">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
- </svg>
- <span>جدة - حي الروضة</span>
- </div>
- <p class="p-card-type">شقق واسعة 169 م² بمدخلين مستقلين وملاحق علوية بسطح خاص</p>
+          <!-- Card 12: رسوخ 259 -->
+          <article class="project-matrix-card" data-category="series" data-status="sold" data-title="رسوخ 259"
+            data-district="حي الروضة">
+            <div class="p-card-media">
+              <img src="img/projects/card-259.webp" alt="مشروع رسوخ 259" loading="lazy">
+              <div class="p-card-overlay"></div>
+              <span class="p-code-badge">SERIES • #259</span>
+              <button class="p-quickview-trigger open-quickview-btn" data-project-id="259" title="معاينة سريعة">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
+                </svg>
+              </button>
+            </div>
+            <div class="p-card-body">
+              <h3 class="p-card-title">رسوخ 259</h3>
+              <div class="p-card-location">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                </svg>
+                <span>جدة - حي الروضة</span>
+              </div>
+              <p class="p-card-type">شقق واسعة 169 م² بمدخلين مستقلين وملاحق علوية بسطح خاص</p>
 
- <div class="p-card-specs-row">
- <div class="p-spec-item">
- <span class="lbl">المساحة</span>
- <span class="val">129.37 - 169.28 م²</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">الغرف</span>
- <span class="val">3 غرف</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">النماذج</span>
- <span class="val">4 نموذج</span>
- </div>
- </div>
+              <div class="p-card-specs-row">
+                <div class="p-spec-item">
+                  <span class="lbl">المساحة</span>
+                  <span class="val">129.37 - 169.28 م²</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">الغرف</span>
+                  <span class="val">3 غرف</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">النماذج</span>
+                  <span class="val">4 نموذج</span>
+                </div>
+              </div>
 
- <div class="p-card-footer">
- <a href="project-single.html?id=259" class="p-card-link-btn" title="صفحة المشروع المستقلة">
- <span>عرض المشروع</span>
- <svg viewBox="0 0 24 24">
- <path d="M14 7l-5 5 5 5V7z" />
- </svg>
- </a>
- </div>
- </div>
- </article>
+              <div class="p-card-footer">
+                <a href="project-single.html?id=259" class="p-card-link-btn" title="صفحة المشروع المستقلة">
+                  <span>عرض المشروع</span>
+                  <svg viewBox="0 0 24 24">
+                    <path d="M14 7l-5 5 5 5V7z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
 
- <!-- Card 13: رسوخ 261 -->
- <article class="project-matrix-card" data-category="series" data-status="sold" data-title="رسوخ 261"
- data-district="حي الزهراء">
- <div class="p-card-media">
- <img src="img/projects/card-261.webp" alt="مشروع رسوخ 261" loading="lazy">
- <div class="p-card-overlay"></div>
- <span class="p-code-badge">SERIES • #261</span>
- <button class="p-quickview-trigger open-quickview-btn" data-project-id="261" title="معاينة سريعة">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
- </svg>
- </button>
- </div>
- <div class="p-card-body">
- <h3 class="p-card-title">رسوخ 261</h3>
-            <div class="p-card-location">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
- </svg>
- <span>جدة - حي الزهراء</span>
- </div>
- <p class="p-card-type">شقق ثلاث غرف مع غرفة خادمة (140-143 م²) وملاحق 240 م² بسطح خاص</p>
+          <!-- Card 13: رسوخ 261 -->
+          <article class="project-matrix-card" data-category="series" data-status="sold" data-title="رسوخ 261"
+            data-district="حي الزهراء">
+            <div class="p-card-media">
+              <img src="img/projects/card-261.webp" alt="مشروع رسوخ 261" loading="lazy">
+              <div class="p-card-overlay"></div>
+              <span class="p-code-badge">SERIES • #261</span>
+              <button class="p-quickview-trigger open-quickview-btn" data-project-id="261" title="معاينة سريعة">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
+                </svg>
+              </button>
+            </div>
+            <div class="p-card-body">
+              <h3 class="p-card-title">رسوخ 261</h3>
+              <div class="p-card-location">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                </svg>
+                <span>جدة - حي الزهراء</span>
+              </div>
+              <p class="p-card-type">شقق ثلاث غرف مع غرفة خادمة (140-143 م²) وملاحق 240 م² بسطح خاص</p>
 
- <div class="p-card-specs-row">
- <div class="p-spec-item">
- <span class="lbl">المساحة</span>
- <span class="val">140.61 - 240.34 م²</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">الغرف</span>
- <span class="val">3 - 4 غرف</span>
- </div>
- <div class="p-spec-item">
- <span class="lbl">يبدأ من</span>
- <span class="val">750 ألف ريال</span>
- </div>
- </div>
+              <div class="p-card-specs-row">
+                <div class="p-spec-item">
+                  <span class="lbl">المساحة</span>
+                  <span class="val">140.61 - 240.34 م²</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">الغرف</span>
+                  <span class="val">3 - 4 غرف</span>
+                </div>
+                <div class="p-spec-item">
+                  <span class="lbl">يبدأ من</span>
+                  <span class="val">750 ألف ريال</span>
+                </div>
+              </div>
 
- <div class="p-card-footer">
- <a href="project-single.html?id=261" class="p-card-link-btn" title="صفحة المشروع المستقلة">
- <span>عرض المشروع</span>
- <svg viewBox="0 0 24 24">
- <path d="M14 7l-5 5 5 5V7z" />
- </svg>
- </a>
- </div>
- </div>
- </article>
+              <div class="p-card-footer">
+                <a href="project-single.html?id=261" class="p-card-link-btn" title="صفحة المشروع المستقلة">
+                  <span>عرض المشروع</span>
+                  <svg viewBox="0 0 24 24">
+                    <path d="M14 7l-5 5 5 5V7z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
 
- </div>
+        </div>
 
- <!-- No Projects Found Message (When filter/search matches 0) -->
- <div class="projects-empty-state" id="projectsEmptyState" style="display:none;">
- <div class="empty-icon">🔍</div>
- <h3>لم نجد مشاريع تطابق بحثك</h3>
- <p>يرجى تجربة كلمات بحث أخرى أو إعادة ضبط عوامل التصفية.</p>
- <button class="btn-reset-filters" id="resetFiltersBtn">عرض جميع الـ 13 مشروعاً</button>
- </div>
+        <!-- No Projects Found Message (When filter/search matches 0) -->
+        <div class="projects-empty-state" id="projectsEmptyState" style="display:none;">
+          <div class="empty-icon">🔍</div>
+          <h3>لم نجد مشاريع تطابق بحثك</h3>
+          <p>يرجى تجربة كلمات بحث أخرى أو إعادة ضبط عوامل التصفية.</p>
+          <button class="btn-reset-filters" id="resetFiltersBtn">عرض جميع الـ 13 مشروعاً</button>
+        </div>
 
- <!-- ====================================================================
+        <!-- ====================================================================
  3. Private Concierge / Advisory Banner
  ==================================================================== -->
 
 
- </div>
- </section>
+      </div>
+    </section>
 
- <!-- ==========================================================================
+    <!-- ==========================================================================
  Section: Projects Locations Map (خريطة مواقع المشاريع)
  ========================================================================== -->
- <section class="rosokh-map-section" id="projects-map">
- <div class="container">
- <div class="rmap-header">
- <span class="rmap-pretitle">مواقع مشاريعنا</span>
- <h2 class="rmap-title">مشاريع رسوخ <span>على خريطة جدة</span></h2>
- <p class="rmap-lead">اكتشف مواقع <strong id="rmapCount">13</strong> مشروعاً في أحياء جدة المميزة. اضغط على أي دبوس لفتح موقع المشروع مباشرة على خرائط جوجل.</p>
- </div>
+    <section class="rosokh-map-section" id="projects-map">
+      <div class="container">
+        <div class="rmap-header">
+          <span class="rmap-pretitle">مواقع مشاريعنا</span>
+          <h2 class="rmap-title">مشاريع رسوخ <span>على خريطة جدة</span></h2>
+          <p class="rmap-lead">اكتشف مواقع <strong id="rmapCount">13</strong> مشروعاً في أحياء جدة المميزة. اضغط على أي
+            دبوس لفتح موقع المشروع مباشرة على خرائط جوجل.</p>
+        </div>
 
- <div class="rmap-map-card">
- <div class="rmap-map" id="rosokhProjectsMap" role="region" aria-label="خريطة مواقع مشاريع رسوخ"></div>
- <button type="button" class="rmap-reset-btn" id="rmapResetBtn" title="عرض كل المشاريع">
- <svg viewBox="0 0 24 24"><path d="M12 8c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm8.94 3A8.994 8.994 0 0 0 13 3.06V1h-2v2.06A8.994 8.994 0 0 0 3.06 11H1v2h2.06A8.994 8.994 0 0 0 11 20.94V23h2v-2.06A8.994 8.994 0 0 0 20.94 13H23v-2h-2.06zM12 19c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></svg>
- <span>كل المشاريع</span>
- </button>
- <div class="rmap-info" id="rmapInfo" aria-live="polite"></div>
- </div>
- </div>
- </section>
+        <div class="rmap-map-card">
+          <div class="rmap-map" id="rosokhProjectsMap" role="region" aria-label="خريطة مواقع مشاريع رسوخ"></div>
+          <button type="button" class="rmap-reset-btn" id="rmapResetBtn" title="عرض كل المشاريع">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M12 8c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm8.94 3A8.994 8.994 0 0 0 13 3.06V1h-2v2.06A8.994 8.994 0 0 0 3.06 11H1v2h2.06A8.994 8.994 0 0 0 11 20.94V23h2v-2.06A8.994 8.994 0 0 0 20.94 13H23v-2h-2.06zM12 19c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z" />
+            </svg>
+            <span>كل المشاريع</span>
+          </button>
+          <div class="rmap-info" id="rmapInfo" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
 
- <!-- ==========================================================================
+    <!-- ==========================================================================
  Section: Our Integrated Real Estate Services (خدماتنا العقارية المتكاملة)
  ========================================================================== -->
-<!-- [COMMENTED OUT: Services Section]
+    <!-- [COMMENTED OUT: Services Section]
  <section class="rosokh-services-section" id="services">
  <div id="interiors"></div>[!-- Fallback anchor --!]
  <div class="container">
@@ -1414,277 +1419,308 @@
 
 
 
- <!-- ==========================================================================
+    <!-- ==========================================================================
  Section: WhatsApp Direct Lead Generation & Concierge Pavilion
  ========================================================================== -->
 
 
- <!-- ==========================================================================
+    <!-- ==========================================================================
  Section 4: Masterpiece Footer with Luxury Parallax Image Background
  ========================================================================== -->
- <footer class="masterpiece-footer">
+    <footer class="masterpiece-footer">
 
- <!-- Newsletter & Investor Club Strip -->
+      <!-- Newsletter & Investor Club Strip -->
 
 
- <!-- Main Footer Columns Grid -->
- <div class="container">
- <div class="footer-main-grid">
+      <!-- Main Footer Columns Grid -->
+      <div class="container">
+        <div class="footer-main-grid">
 
- <!-- Col 1: Brand Logo & About Rosokh -->
- <div class="footer-brand-box">
- <div class="footer-logo-wrap">
- <a href="index.html" aria-label="شركة رسوخ العقارية">
- <img src="./img/logo.webp" alt="شركة رسوخ العقارية" class="footer-brand-logo">
- </a>
- </div>
-
- <span class="footer-brand-slogan">رسوخ العمرانية اساس راسخ واسلوب حياة يدوم</span>
-
- <p class="footer-brand-desc">
- ريادة في تطوير وتسويق الصروح المعمارية والفلل الفاخرة بالمملكة العربية السعودية؛ نبتكر حلولاً وخدمات
- عقارية متكاملة تصنع قيمة حقيقية تدوم للأجيال.
- </p>
-
- <div class="footer-licenses-pills">
- <span class="lic-pill">ترخيص فال العقاري: 1200028471</span>
- <span class="lic-pill">س.ت: 1010892341</span>
- </div>
- </div>
-
- <!-- Col 2: Our Services -->
- <div class="footer-col">
- <h4 class="footer-col-title">
- <svg viewBox="0 0 24 24">
- <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z" />
- </svg>
- <span>خدماتنا</span>
- </h4>
- <ul class="footer-links-list">
- <li><a href="service-development/">التطوير العقاري والاستثمار</a></li>
- <li><a href="service-project-management/">إدارة المشاريع والإشراف الهندسي</a></li>
- <li><a href="service-sales-marketing/">التسويق والمبيعات وحلول التملّك</a></li>
- <li><a href="service-consulting/">الاستشارات ودراسات الجدوى</a></li>
- <li><a href="service-architectural-design/">التصميم المعماري والديكور الداخلي</a></li>
- <li><a href="service-facility-management/">إدارة الأصول وتشغيل المرافق</a></li>
- </ul>
- </div>
-
- <!-- Col 3: Exclusive Projects -->
- <div class="footer-col">
- <h4 class="footer-col-title">
- <svg viewBox="0 0 24 24">
- <path
- d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" />
- </svg>
- <span>مشاريعنا</span>
- </h4>
- <ul class="footer-links-list">
- <li><a href="project-single.html?id=elite">رسوخ إيليت (حي حطين)</a></li>
- <li><a href="project-single.html?id=residence">رسوخ ريزيدنس (حي النرجس)</a></li>
- <li><a href="project-single.html?id=riwaq">رسوخ رواق (حي الياسمين)</a></li>
- <li><a href="project-single.html?id=darwazah262">رسوخ دروازة 262</a></li>
- <li><a href="index.html#projects">سلسلة رسوخ السكنية</a></li>
- </ul>
- </div>
-
- <!-- Col 4: Contact & Interactive QR Code -->
- <div class="footer-col">
- <h4 class="footer-col-title">
- <svg viewBox="0 0 24 24">
- <path
- d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
- </svg>
- <span>المقر والتواصل</span>
- </h4>
-
- <div class="footer-contact-items">
- <div class="footer-contact-row">
-                  <div class="footer-contact-icon">
-                    <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                  </div>
-                  <a href="https://maps.app.goo.gl/hL41ZK9FU5DQ7nVm8" target="_blank" rel="noopener" class="footer-map-link" title="عرض موقع رسوخ على خرائط Google" style="color:inherit;text-decoration:none;transition:color 0.3s ease;">
-                    <span>جدة، المملكة العربية السعودية (المقر الرئيسي)</span>
-                    <span style="display:inline-block;margin-right:6px;font-size:0.78rem;color:#BF9F76;text-decoration:underline;">[عرض على خرائط Google ↗]</span>
-                  </a>
-                </div>
-
- <div class="footer-contact-row">
- <div class="footer-contact-icon">
- <svg viewBox="0 0 24 24">
- <path
- d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-2.2 2.2a15.053 15.053 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1.01A11.36 11.36 0 0 1 8.5 3.92c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.54c0-.55-.45-1-.99-1z" />
- </svg>
- </div>
- <span>الهاتف المجاني: <strong style="color:#BF9F76;" dir="ltr">920035338</strong></span>
- </div>
-
- <div class="footer-contact-row">
- <div class="footer-contact-icon">
- <svg viewBox="0 0 24 24">
- <path
- d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
- </svg>
- </div>
- <span>info@rosohk.com</span>
- </div>
- </div>
-
- 
-
- <!-- Social Media Icons -->
-            <!-- Social Media Icons -->
-            <div class="footer-social-row">
-              <a href="https://www.facebook.com/rsoukh.rs/" target="_blank" rel="noopener" class="social-circle-btn" aria-label="Facebook" title="Facebook">
-                <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-              </a>
-              <a href="https://www.instagram.com/rsoukh_rs/" target="_blank" rel="noopener" class="social-circle-btn" aria-label="Instagram" title="Instagram">
-                <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-              </a>
-              <a href="https://x.com/RSOUKH_RS" target="_blank" rel="noopener" class="social-circle-btn" aria-label="X (Twitter)" title="X (Twitter)">
-                <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-              </a>
-              <a href="https://www.tiktok.com/@rsoukh_rs" target="_blank" rel="noopener" class="social-circle-btn" aria-label="TikTok" title="TikTok">
-                <svg viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.97v7.41c-.01 2.37-.87 4.7-2.48 6.43-1.65 1.78-4.04 2.78-6.49 2.75-2.61-.03-5.11-1.16-6.79-3.15C-.4 19.35-.4 16.27.62 13.79c1.07-2.6 3.51-4.47 6.32-4.78.36-.04.72-.05 1.08-.03v4.15c-.44.02-.89.12-1.31.29-1.2.49-2.07 1.57-2.28 2.85-.25 1.48.49 3.04 1.78 3.75 1.25.7 2.85.54 3.94-.37.75-.62 1.18-1.56 1.19-2.54V.02z"/></svg>
-              </a>
-              <a href="https://www.snapchat.com/@rsoukh_rs" target="_blank" rel="noopener" class="social-circle-btn" aria-label="Snapchat" title="Snapchat">
-                <svg viewBox="0 0 24 24"><path d="M12 2c-3.79 0-6.19 2.65-6.2 5.61 0 .97.35 2.12.87 2.92.14.22.18.42.06.66-.23.47-.84.81-1.39 1.08-.43.21-.76.45-.76.82 0 .58.74 1.05 1.83 1.25.33.06.52.26.47.58-.16 1.03-.66 1.95-1.92 2.23-.39.09-.54.34-.48.64.12.63.89 1.06 1.96 1.15.54.05.86.31.86.8 0 .15-.04.32-.1.52-.25.82-.67 1.52-1.31 1.97-.33.23-.42.52-.29.83.18.42.66.69 1.35.79 1.51.22 3.12-.41 4.85-.41 1.73 0 3.34.63 4.85.41.69-.1 1.17-.37 1.35-.79.13-.31.04-.6-.29-.83-.64-.45-1.06-1.15-1.31-1.97-.06-.2-.1-.37-.1-.52 0-.49.32-.75.86-.8 1.07-.09 1.84-.52 1.96-1.15.06-.3-.09-.55-.48-.64-1.26-.28-1.76-1.2-1.92-2.23-.05-.32.14-.52.47-.58 1.09-.2 1.83-.67 1.83-1.25 0-.37-.33-.61-.76-.82-.55-.27-1.16-.61-1.39-1.08-.12-.24-.08-.44.06-.66.52-.8.87-1.95.87-2.92-.01-2.96-2.41-5.61-6.2-5.61z"/></svg>
-              </a>
-              <a href="https://www.youtube.com/@%D8%B1%D8%B3%D9%88%D8%AE%D9%85%D8%B7%D9%88%D8%B1%D9%88%D9%86%D8%B9%D9%85%D8%B1%D8%A7%D9%86%D9%8A%D9%88%D9%86" target="_blank" rel="noopener" class="social-circle-btn" aria-label="YouTube" title="YouTube">
-                <svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          <!-- Col 1: Brand Logo & About Rosokh -->
+          <div class="footer-brand-box">
+            <div class="footer-logo-wrap">
+              <a href="index.html" aria-label="شركة رسوخ العقارية">
+                <img src="./img/logo.webp" alt="شركة رسوخ العقارية" class="footer-brand-logo">
               </a>
             </div>
- </div>
 
- </div>
- </div>
+            <span class="footer-brand-slogan">رسوخ العمرانية اساس راسخ واسلوب حياة يدوم</span>
 
- <!-- Bottom Legal & Copyright Bar -->
- <div class="footer-bottom-bar">
- <div class="container">
- <div class="bottom-bar-flex">
- <p class="footer-copy-text">
- جميع الحقوق محفوظة © شركة رسوخ العقارية 2026. ريادة في بناء مجتمعات تدوم.
- </p>
- <div class="footer-legal-links">
- <a href="#">سياسة الخصوصية</a>
- <span>•</span>
- <a href="#">الشروط والأحكام</a>
- <span>•</span>
- <a href="#">الهيئة العامة للعقار</a>
- </div>
- </div>
- </div>
- </div>
- </footer>
- </main>
+            <p class="footer-brand-desc">
+              ريادة في تطوير وتسويق الصروح المعمارية والفلل الفاخرة بالمملكة العربية السعودية؛ نبتكر حلولاً وخدمات
+              عقارية متكاملة تصنع قيمة حقيقية تدوم للأجيال.
+            </p>
 
- <!-- ==========================================================================
+            <div class="footer-licenses-pills">
+              <span class="lic-pill">ترخيص فال العقاري: 1200028471</span>
+              <span class="lic-pill">س.ت: 1010892341</span>
+            </div>
+          </div>
+
+          <!-- Col 2: Our Services -->
+          <div class="footer-col">
+            <h4 class="footer-col-title">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z" />
+              </svg>
+              <span>خدماتنا</span>
+            </h4>
+            <ul class="footer-links-list">
+              <li><a href="service-development/">التطوير العقاري والاستثمار</a></li>
+              <li><a href="service-project-management/">إدارة المشاريع والإشراف الهندسي</a></li>
+              <li><a href="service-sales-marketing/">التسويق والمبيعات وحلول التملّك</a></li>
+              <li><a href="service-consulting/">الاستشارات ودراسات الجدوى</a></li>
+              <li><a href="service-architectural-design/">التصميم المعماري والديكور الداخلي</a></li>
+              <li><a href="service-facility-management/">إدارة الأصول وتشغيل المرافق</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 3: Exclusive Projects -->
+          <div class="footer-col">
+            <h4 class="footer-col-title">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" />
+              </svg>
+              <span>مشاريعنا</span>
+            </h4>
+            <ul class="footer-links-list">
+              <li><a href="project-single.html?id=elite">رسوخ إيليت (حي حطين)</a></li>
+              <li><a href="project-single.html?id=residence">رسوخ ريزيدنس (حي النرجس)</a></li>
+              <li><a href="project-single.html?id=riwaq">رسوخ رواق (حي الياسمين)</a></li>
+              <li><a href="project-single.html?id=darwazah262">رسوخ دروازة 262</a></li>
+              <li><a href="index.html#projects">سلسلة رسوخ السكنية</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 4: Contact & Interactive QR Code -->
+          <div class="footer-col">
+            <h4 class="footer-col-title">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+              </svg>
+              <span>المقر والتواصل</span>
+            </h4>
+
+            <div class="footer-contact-items">
+              <div class="footer-contact-row">
+                <div class="footer-contact-icon">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                  </svg>
+                </div>
+                <a href="https://maps.app.goo.gl/hL41ZK9FU5DQ7nVm8" target="_blank" rel="noopener"
+                  class="footer-map-link" title="عرض موقع رسوخ على خرائط Google"
+                  style="color:inherit;text-decoration:none;transition:color 0.3s ease;">
+                  <span>جدة، المملكة العربية السعودية (المقر الرئيسي)</span>
+                  <span
+                    style="display:inline-block;margin-right:6px;font-size:0.78rem;color:#BF9F76;text-decoration:underline;">[عرض
+                    على خرائط Google ↗]</span>
+                </a>
+              </div>
+
+              <div class="footer-contact-row">
+                <div class="footer-contact-icon">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-2.2 2.2a15.053 15.053 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1.01A11.36 11.36 0 0 1 8.5 3.92c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.54c0-.55-.45-1-.99-1z" />
+                  </svg>
+                </div>
+                <span>الهاتف المجاني: <strong style="color:#BF9F76;" dir="ltr">920035338</strong></span>
+              </div>
+
+              <div class="footer-contact-row">
+                <div class="footer-contact-icon">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                  </svg>
+                </div>
+                <span>info@rosohk.com</span>
+              </div>
+            </div>
+
+
+
+            <!-- Social Media Icons -->
+            <!-- Social Media Icons -->
+            <div class="footer-social-row">
+              <a href="https://www.facebook.com/rsoukh.rs/" target="_blank" rel="noopener" class="social-circle-btn"
+                aria-label="Facebook" title="Facebook">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                </svg>
+              </a>
+              <a href="https://www.instagram.com/rsoukh_rs/" target="_blank" rel="noopener" class="social-circle-btn"
+                aria-label="Instagram" title="Instagram">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                </svg>
+              </a>
+              <a href="https://x.com/RSOUKH_RS" target="_blank" rel="noopener" class="social-circle-btn"
+                aria-label="X (Twitter)" title="X (Twitter)">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                </svg>
+              </a>
+              <a href="https://www.tiktok.com/@rsoukh_rs" target="_blank" rel="noopener" class="social-circle-btn"
+                aria-label="TikTok" title="TikTok">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.97v7.41c-.01 2.37-.87 4.7-2.48 6.43-1.65 1.78-4.04 2.78-6.49 2.75-2.61-.03-5.11-1.16-6.79-3.15C-.4 19.35-.4 16.27.62 13.79c1.07-2.6 3.51-4.47 6.32-4.78.36-.04.72-.05 1.08-.03v4.15c-.44.02-.89.12-1.31.29-1.2.49-2.07 1.57-2.28 2.85-.25 1.48.49 3.04 1.78 3.75 1.25.7 2.85.54 3.94-.37.75-.62 1.18-1.56 1.19-2.54V.02z" />
+                </svg>
+              </a>
+              <a href="https://www.snapchat.com/@rsoukh_rs" target="_blank" rel="noopener" class="social-circle-btn"
+                aria-label="Snapchat" title="Snapchat">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2c-3.79 0-6.19 2.65-6.2 5.61 0 .97.35 2.12.87 2.92.14.22.18.42.06.66-.23.47-.84.81-1.39 1.08-.43.21-.76.45-.76.82 0 .58.74 1.05 1.83 1.25.33.06.52.26.47.58-.16 1.03-.66 1.95-1.92 2.23-.39.09-.54.34-.48.64.12.63.89 1.06 1.96 1.15.54.05.86.31.86.8 0 .15-.04.32-.1.52-.25.82-.67 1.52-1.31 1.97-.33.23-.42.52-.29.83.18.42.66.69 1.35.79 1.51.22 3.12-.41 4.85-.41 1.73 0 3.34.63 4.85.41.69-.1 1.17-.37 1.35-.79.13-.31.04-.6-.29-.83-.64-.45-1.06-1.15-1.31-1.97-.06-.2-.1-.37-.1-.52 0-.49.32-.75.86-.8 1.07-.09 1.84-.52 1.96-1.15.06-.3-.09-.55-.48-.64-1.26-.28-1.76-1.2-1.92-2.23-.05-.32.14-.52.47-.58 1.09-.2 1.83-.67 1.83-1.25 0-.37-.33-.61-.76-.82-.55-.27-1.16-.61-1.39-1.08-.12-.24-.08-.44.06-.66.52-.8.87-1.95.87-2.92-.01-2.96-2.41-5.61-6.2-5.61z" />
+                </svg>
+              </a>
+              <a href="https://www.youtube.com/@%D8%B1%D8%B3%D9%88%D8%AE%D9%85%D8%B7%D9%88%D8%B1%D9%88%D9%86%D8%B9%D9%85%D8%B1%D8%A7%D9%86%D9%8A%D9%88%D9%86"
+                target="_blank" rel="noopener" class="social-circle-btn" aria-label="YouTube" title="YouTube">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Bottom Legal & Copyright Bar -->
+      <div class="footer-bottom-bar">
+        <div class="container">
+          <div class="bottom-bar-flex">
+            <p class="footer-copy-text">
+              جميع الحقوق محفوظة © شركة رسوخ العقارية 2026. ريادة في بناء مجتمعات تدوم.
+            </p>
+            <div class="footer-legal-links">
+              <a href="#">سياسة الخصوصية</a>
+              <span>•</span>
+              <a href="#">الشروط والأحكام</a>
+              <span>•</span>
+              <a href="#">الهيئة العامة للعقار</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ==========================================================================
  Project Quick-View Modal (معاينة سريعة للمشروع)
  ========================================================================== -->
- <div class="modal-backdrop" id="quickViewModal">
- <div class="modal-dialog quickview-dialog">
- <button class="modal-close-btn" id="closeQuickViewModal" aria-label="إغلاق">
- <svg viewBox="0 0 24 24">
- <path
- d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z" />
- </svg>
- </button>
+  <div class="modal-backdrop" id="quickViewModal">
+    <div class="modal-dialog quickview-dialog">
+      <button class="modal-close-btn" id="closeQuickViewModal" aria-label="إغلاق">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z" />
+        </svg>
+      </button>
 
- <div class="quickview-body" id="quickViewContent">
- <!-- Injected dynamically via JavaScript -->
- </div>
- </div>
- </div>
+      <div class="quickview-body" id="quickViewContent">
+        <!-- Injected dynamically via JavaScript -->
+      </div>
+    </div>
+  </div>
 
- <!-- ==========================================================================
+  <!-- ==========================================================================
  Consultation Booking Modal
  ========================================================================== -->
- <div class="modal-backdrop" id="bookingModal">
- <div class="modal-dialog booking-dialog">
- <button class="modal-close-btn" id="closeBookingModal" aria-label="إغلاق">
- <svg viewBox="0 0 24 24">
- <path
- d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z" />
- </svg>
- </button>
+  <div class="modal-backdrop" id="bookingModal">
+    <div class="modal-dialog booking-dialog">
+      <button class="modal-close-btn" id="closeBookingModal" aria-label="إغلاق">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z" />
+        </svg>
+      </button>
 
- <div class="booking-header">
- <h3>حجز معاينة <span>خاصة</span></h3>
- <p>املأ بياناتك وسيتم التواصل معك لترتيب جولة ميدانية حصرية مع مستشار عقاري خاص.</p>
- </div>
+      <div class="booking-header">
+        <h3>حجز معاينة <span>خاصة</span></h3>
+        <p>املأ بياناتك وسيتم التواصل معك لترتيب جولة ميدانية حصرية مع مستشار عقاري خاص.</p>
+      </div>
 
- <form class="booking-form" id="bookingForm">
- <div class="form-group">
- <label for="clientName">الاسم الكريم</label>
- <input type="text" id="clientName" class="form-control" placeholder="أدخل اسمك الكريم" required>
- </div>
+      <form class="booking-form" id="bookingForm">
+        <div class="form-group">
+          <label for="clientName">الاسم الكريم</label>
+          <input type="text" id="clientName" class="form-control" placeholder="أدخل اسمك الكريم" required>
+        </div>
 
- <div class="form-group">
- <label for="clientPhone">رقم الجوال</label>
- <input type="tel" id="clientPhone" class="form-control" placeholder="05XXXXXXXX" required>
- </div>
+        <div class="form-group">
+          <label for="clientPhone">رقم الجوال</label>
+          <input type="tel" id="clientPhone" class="form-control" placeholder="05XXXXXXXX" required>
+        </div>
 
- <div class="form-group">
- <label for="preferredTime">الوقت المفضل للمعاينة</label>
- <select id="preferredTime" class="form-control">
- <option value="morning">الفترة الصباحية (10:00 ص - 01:00 م)</option>
- <option value="evening" selected>الفترة المسائية (04:00 م - 09:00 م)</option>
- <option value="weekend">عطلة نهاية الأسبوع</option>
- </select>
- </div>
+        <div class="form-group">
+          <label for="preferredTime">الوقت المفضل للمعاينة</label>
+          <select id="preferredTime" class="form-control">
+            <option value="morning">الفترة الصباحية (10:00 ص - 01:00 م)</option>
+            <option value="evening" selected>الفترة المسائية (04:00 م - 09:00 م)</option>
+            <option value="weekend">عطلة نهاية الأسبوع</option>
+          </select>
+        </div>
 
- <button type="submit" class="btn-hero-primary" style="width:100%;margin-top:10px;">
- <span>تأكيد طلب المعاينة</span>
- <svg style="width:18px;height:18px;fill:currentColor" viewBox="0 0 24 24">
- <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
- </svg>
- </button>
- </form>
- </div>
- </div>
+        <button type="submit" class="btn-hero-primary" style="width:100%;margin-top:10px;">
+          <span>تأكيد طلب المعاينة</span>
+          <svg style="width:18px;height:18px;fill:currentColor" viewBox="0 0 24 24">
+            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+          </svg>
+        </button>
+      </form>
+    </div>
+  </div>
 
- <!-- Main JavaScript File -->
- <script src="data/projects-data.js"></script>
- <script src="js/main.js"></script>
- <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
- <script src="js/projects-map.js"></script>
+  <!-- Main JavaScript File -->
+  <script src="data/projects-data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="js/projects-map.js"></script>
 
- <!-- ==========================================================================
+  <!-- ==========================================================================
  Floating Quick Contact Concierge Dock (WhatsApp & Call)
  ========================================================================== -->
- <aside class="rosokh-floating-dock" id="rosokhFloatingDock" aria-label="قنوات التواصل السريع">
- <!-- Live Concierge Badge -->
- <div class="floating-dock-badge">
- <span class="badge-dot-live"></span>
- <span>تواصل مباشر</span>
- </div>
+  <aside class="rosokh-floating-dock" id="rosokhFloatingDock" aria-label="قنوات التواصل السريع">
+    <!-- Live Concierge Badge -->
+    <div class="floating-dock-badge">
+      <span class="badge-dot-live"></span>
+      <span>تواصل مباشر</span>
+    </div>
 
- <!-- WhatsApp Action Button -->
- <a href="https://wa.me/966920035338?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%B1%D8%B3%D9%88%D8%AE%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1"
- target="_blank" rel="noopener" class="floating-dock-btn floating-dock-wa" id="floatingWhatsAppBtn"
- aria-label="محادثة واتساب مباشرة">
- <div class="dock-btn-icon">
- <svg viewBox="0 0 24 24" fill="currentColor">
- <path
- d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.328-1.766-.656-3.094-1.344-5.109-4.469-5.266-4.672-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.609-.391.813-.391s.406 0 .578.016c.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.203.781-.906.984-1.219.203-.313.406-.266.688-.156.281.109 1.797.844 2.109 1s.516.234.594.359c.078.125.078.734-.172 1.438zM12.04 20.14c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31c-.82-1.31-1.26-2.83-1.26-4.38 0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24s-3.7 8.24-8.23 8.24zm4.52-6.18c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.07-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.17 1.73 2.64 4.19 3.7 0.59.25 1.04.41 1.4.52.59.19 1.13.16 1.56.1 0.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.07-.12-.23-.19-.48-.31z" />
- </svg>
- </div>
- <span class="dock-btn-label">محادثة واتساب</span>
- </a>
+    <!-- WhatsApp Action Button -->
+    <a href="https://wa.me/966920035338?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%B1%D8%B3%D9%88%D8%AE%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1"
+      target="_blank" rel="noopener" class="floating-dock-btn floating-dock-wa" id="floatingWhatsAppBtn"
+      aria-label="محادثة واتساب مباشرة">
+      <div class="dock-btn-icon">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.328-1.766-.656-3.094-1.344-5.109-4.469-5.266-4.672-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.609-.391.813-.391s.406 0 .578.016c.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.203.781-.906.984-1.219.203-.313.406-.266.688-.156.281.109 1.797.844 2.109 1s.516.234.594.359c.078.125.078.734-.172 1.438zM12.04 20.14c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31c-.82-1.31-1.26-2.83-1.26-4.38 0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24s-3.7 8.24-8.23 8.24zm4.52-6.18c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.07-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.17 1.73 2.64 4.19 3.7 0.59.25 1.04.41 1.4.52.59.19 1.13.16 1.56.1 0.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.07-.12-.23-.19-.48-.31z" />
+        </svg>
+      </div>
+      <span class="dock-btn-label">محادثة واتساب</span>
+    </a>
 
- <!-- Call Action Button -->
- <a href="tel:920035338" class="floating-dock-btn floating-dock-call" id="floatingCallBtn"
- aria-label="اتصال هاتفي مباشر">
- <div class="dock-btn-icon">
- <svg viewBox="0 0 24 24" fill="currentColor">
- <path
- d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-2.2 2.2a15.053 15.053 0 01-6.59-6.59l2.2-2.21a.96.96 0 00.25-1.01A11.36 11.36 0 018.57 3.9c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.52c0-.55-.45-1-.99-1z" />
- </svg>
- </div>
- <span class="dock-btn-label">اتصل بنا <b dir="ltr">920035338</b></span>
- </a>
- </aside>
+    <!-- Call Action Button -->
+    <a href="tel:920035338" class="floating-dock-btn floating-dock-call" id="floatingCallBtn"
+      aria-label="اتصال هاتفي مباشر">
+      <div class="dock-btn-icon">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-2.2 2.2a15.053 15.053 0 01-6.59-6.59l2.2-2.21a.96.96 0 00.25-1.01A11.36 11.36 0 018.57 3.9c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.52c0-.55-.45-1-.99-1z" />
+        </svg>
+      </div>
+      <span class="dock-btn-label">اتصل بنا <b dir="ltr">920035338</b></span>
+    </a>
+  </aside>
 
 </body>
 

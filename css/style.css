@@ -1,8 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&display=swap');
+
 /* ==========================================================================
    شركة رسوخ العقارية - Rosokh Real Estate
    Luxury Real Estate Landing Page & Hero Section
    Colors: Primary #101F30 | Secondary #BF9F76
-   Font: Almarai (الخط المعتمد في هوية رسوخ)
+   Font: Alexandria (الخط المعتمد في هوية رسوخ)
    ========================================================================== */
 
 :root {
@@ -48,8 +50,8 @@
   --radius-xl: 40px;
   --radius-full: 9999px;
 
-  /* Typography: Almarai / DIN Next Arabic */
-  --font-family: 'Almarai', 'DIN Next LT Arabic', 'DIN Next', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  /* Typography: Alexandria / DIN Next Arabic */
+  --font-family: 'Alexandria', 'DIN Next LT Arabic', 'DIN Next', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -61,6 +63,7 @@
 }
 
 html {
+  font-size: 14.5px;
   font-family: var(--font-family);
   direction: rtl;
   text-align: right;
@@ -213,8 +216,8 @@ img, video {
 }
 
 .nav-link {
-  font-size: 1.08rem;
-  font-weight: 700;
+  font-size: 0.96rem;
+  font-weight: 600;
   color: #D6DFEA;
   position: relative;
   padding: 8px 0;
@@ -1144,7 +1147,7 @@ img, video {
   font-weight: 800;
   color: #BF9F76;
   line-height: 1.1;
-  font-family: 'Almarai', sans-serif;
+  font-family: 'Alexandria', sans-serif;
   letter-spacing: 0.5px;
 }
 
@@ -1695,7 +1698,7 @@ img, video {
   color: #FFFFFF;
   line-height: 1.25;
   margin-bottom: 10px;
-  font-family: 'Almarai', sans-serif;
+  font-family: 'Alexandria', sans-serif;
 }
 
 .concierge-subtitle {
@@ -1746,7 +1749,7 @@ img, video {
   border-radius: 12px;
   padding: 0 16px 0 42px;
   font-size: 0.98rem;
-  font-family: 'Almarai', sans-serif;
+  font-family: 'Alexandria', sans-serif;
   color: #FFFFFF;
   transition: all 0.25s ease;
   outline: none;
@@ -1837,7 +1840,7 @@ img, video {
   color: #0C1826;
   font-size: 1.1rem;
   font-weight: 800;
-  font-family: 'Almarai', sans-serif;
+  font-family: 'Alexandria', sans-serif;
   border: none;
   border-radius: var(--radius-full);
   cursor: pointer;
@@ -4068,8 +4071,8 @@ img, video {
 }
 
 .p-card-title {
-  font-size: 1.4rem;
-  font-weight: 800;
+  font-size: 1.24rem;
+  font-weight: 700;
   color: var(--primary);
   margin-bottom: 6px;
   line-height: 1.3;
@@ -4623,7 +4626,7 @@ img, video {
 
 /* ==========================================================================
    Pages Stylesheet: About Us & Contact Us (شركة رسوخ العقارية)
-   Almarai Font • Primary: #101F30 • Secondary: #BF9F76
+   Alexandria Font • Primary: #101F30 • Secondary: #BF9F76
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
@@ -6070,7 +6073,7 @@ img, video {
   white-space: nowrap;
   font-size: 0.86rem;
   font-weight: 700;
-  font-family: 'Almarai', sans-serif;
+  font-family: 'Alexandria', sans-serif;
   transition: max-width 0.4s cubic-bezier(0.16, 1, 0.3, 1),
               opacity 0.3s ease,
               padding 0.3s ease;
@@ -6309,7 +6312,7 @@ img, video {
   background: rgba(191, 159, 118, 0.12);
   padding: 3px 8px;
   border-radius: 6px;
-  font-family: 'Almarai', sans-serif;
+  font-family: 'Alexandria', sans-serif;
   letter-spacing: 0.5px;
 }
 
@@ -6813,4 +6816,65 @@ img, video {
   .rmap-pin-label { font-size: 0.66rem; padding: 3px 8px; margin-bottom: 4px; }
   .rmap-pin-head { width: 28px; height: 28px; border-width: 2px; }
   .rmap-pin-head svg { width: 13px; height: 13px; }
+}
+
+
+/* ==========================================================================
+   Alexandria Balanced Typographic Scale & Hierarchy
+   ========================================================================== */
+@media (max-width: 768px) {
+  html {
+    font-size: 13.5px;
+  }
+}
+
+body {
+  font-size: 0.96rem;
+  font-weight: 400;
+}
+
+h1, .page-hero-title, .project-hero-title {
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+h2, .section-title, .concierge-title, .similar-title, .social-section-headline {
+  font-weight: 700;
+}
+
+h3, h4, .block-title, .p-card-title, .vm-text h3 {
+  font-weight: 700;
+}
+
+p, .p-card-type, .overview-paragraph, .f-desc, .w-sub {
+  font-weight: 400;
+}
+
+.page-hero-title {
+  font-size: 2.45rem !important;
+}
+
+.page-hero-subtitle {
+  font-size: 1.04rem !important;
+  font-weight: 400 !important;
+}
+
+.project-hero-title {
+  font-size: 2.6rem !important;
+}
+
+.section-title, .concierge-title, .social-section-headline, .about-section-heading {
+  font-size: 1.95rem !important;
+}
+
+.block-title {
+  font-size: 1.22rem !important;
+}
+
+.p-card-title {
+  font-size: 1.2rem !important;
+}
+
+.p-card-type {
+  font-size: 0.9rem !important;
 }
