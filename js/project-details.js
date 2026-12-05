@@ -772,10 +772,16 @@ document.addEventListener('DOMContentLoaded', async () => {
   // Brochure PDF Button (Conditional)
   if (sidebarBrochureBtn) {
     if (project.brochurePdf) {
-      sidebarBrochureBtn.href = encodeURI(project.brochurePdf);
+      // Open in the in-site PDF viewer so phones display it instead of downloading it
+      const viewerParams = new URLSearchParams({
+        file: project.brochurePdf,
+        title: 'كتالوج ' + project.name,
+        back: 'project-single.html?id=' + (project.id || '')
+      });
+      sidebarBrochureBtn.href = 'pdf-viewer.html?' + viewerParams.toString();
       sidebarBrochureBtn.removeAttribute('download');
-      sidebarBrochureBtn.setAttribute('target', '_blank');
-      sidebarBrochureBtn.setAttribute('rel', 'noopener');
+      sidebarBrochureBtn.removeAttribute('target');
+      sidebarBrochureBtn.removeAttribute('rel');
       sidebarBrochureBtn.style.display = '';
       sidebarBrochureBtn.addEventListener('click', () => {
         showToast('جاري فتح عرض كتالوج ' + project.name + ' (PDF)...');

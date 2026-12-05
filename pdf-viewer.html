@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>كتالوج المشروع | رسوخ العمرانية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --primary: #101F30; --gold: #BF9F76; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { background: #1B2633; font-family: 'Alexandria', sans-serif; color: #fff; }
+
+    .pv-bar {
+      position: sticky; top: 0; z-index: 10;
+      display: flex; align-items: center; gap: 10px;
+      padding: 10px 14px;
+      background: var(--primary);
+      border-bottom: 1px solid rgba(191, 159, 118, 0.35);
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+    }
+    .pv-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      min-width: 40px; height: 40px; padding: 0 12px;
+      border-radius: 12px; border: 1px solid rgba(191, 159, 118, 0.45);
+      background: rgba(255, 255, 255, 0.06); color: #fff;
+      font: inherit; font-size: 0.85rem; font-weight: 700;
+      text-decoration: none; cursor: pointer; flex-shrink: 0;
+    }
+    .pv-btn:hover { background: rgba(191, 159, 118, 0.2); }
+    .pv-btn svg { width: 18px; height: 18px; fill: currentColor; }
+    .pv-title {
+      flex: 1; min-width: 0;
+      font-size: 0.95rem; font-weight: 700; color: var(--gold);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .pv-count { font-size: 0.8rem; color: #A3B5C7; white-space: nowrap; }
+    .pv-zoom { display: flex; gap: 6px; }
+
+    .pv-pages {
+      display: flex; flex-direction: column; align-items: center;
+      gap: 14px; padding: 16px 10px 40px;
+    }
+    .pv-page {
+      position: relative; width: 100%;
+      background: #fff; border-radius: 6px; overflow: hidden;
+      box-shadow: 0 8px 26px rgba(0, 0, 0, 0.35);
+    }
+    .pv-page canvas { display: block; width: 100%; height: auto; }
+
+    .pv-status {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 16px; min-height: 60vh; padding: 30px; text-align: center;
+      color: #A3B5C7; font-weight: 600; line-height: 1.8;
+    }
+    .pv-spinner {
+      width: 44px; height: 44px; border-radius: 50%;
+      border: 4px solid rgba(191, 159, 118, 0.25); border-top-color: var(--gold);
+      animation: pvspin 0.9s linear infinite;
+    }
+    @keyframes pvspin { to { transform: rotate(360deg); } }
+    .pv-status a { color: var(--gold); }
+
+    @media (max-width: 576px) {
+      .pv-bar { padding: 8px 10px; gap: 6px; }
+      .pv-btn { min-width: 36px; height: 36px; padding: 0 9px; }
+      .pv-btn .pv-btn-text { display: none; }
+      .pv-title { font-size: 0.82rem; }
+      .pv-count { display: none; }
+      .pv-pages { padding: 10px 6px 30px; gap: 10px; }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="pv-bar">
+    <a class="pv-btn" id="pvBack" href="index.html" aria-label="رجوع">
+      <svg viewBox="0 0 24 24"><path d="M4 11h12.17l-5.59-5.59L12 4l8 8-8 8-1.41-1.41L16.17 13H4v-2z" /></svg>
+      <span class="pv-btn-text">رجوع</span>
+    </a>
+    <div class="pv-title" id="pvTitle">كتالوج المشروع</div>
+    <span class="pv-count" id="pvCount"></span>
+    <div class="pv-zoom">
+      <button type="button" class="pv-btn" id="pvZoomOut" aria-label="تصغير">
+        <svg viewBox="0 0 24 24"><path d="M5 11h14v2H5z" /></svg>
+      </button>
+      <button type="button" class="pv-btn" id="pvZoomIn" aria-label="تكبير">
+        <svg viewBox="0 0 24 24"><path d="M11 5h2v6h6v2h-6v6h-2v-6H5v-2h6z" /></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="pv-pages" id="pvPages">
+    <div class="pv-status" id="pvStatus">
+      <div class="pv-spinner"></div>
+      <span>جاري تحميل الكتالوج...</span>
+    </div>
+  </main>
+
+  <script type="module">
+    import * as pdfjsLib from 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.min.mjs';
+    pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.worker.min.mjs';
+
+    const params = new URLSearchParams(location.search);
+    const file = params.get('file') || '';
+    const title = params.get('title') || 'كتالوج المشروع';
+    const back = params.get('back');
+
+    const pagesEl = document.getElementById('pvPages');
+    const statusEl = document.getElementById('pvStatus');
+    document.getElementById('pvTitle').textContent = title;
+    document.title = title + ' | رسوخ العمرانية';
+
+    // Back: same-site link only
+    const backBtn = document.getElementById('pvBack');
+    if (back && /^[\w\-./?=&%]+$/.test(back) && !back.includes('//')) backBtn.href = back;
+    backBtn.addEventListener('click', (e) => {
+      if (history.length > 1 && document.referrer && new URL(document.referrer).origin === location.origin) {
+        e.preventDefault();
+        history.back();
+      }
+    });
+
+    // Only PDFs inside this site's pdf/ folder
+    const safeFile = /^pdf\/[^/\\]+\.pdf$/i.test(file) ? file : '';
+
+    function fail() {
+      statusEl.innerHTML = '<span>تعذر عرض الكتالوج حالياً.</span>' +
+        (safeFile ? `<a href="${encodeURI(safeFile)}" target="_blank" rel="noopener">فتح الملف مباشرة</a>` : '');
+    }
+
+    let zoom = 1;
+    const MAX_W = 1000;
+    const pageEls = [];
+
+    function applyZoom() {
+      const w = Math.round(Math.min(window.innerWidth - 20, MAX_W) * zoom);
+      pageEls.forEach(el => { el.style.width = w + 'px'; el.style.maxWidth = 'none'; });
+      pagesEl.style.alignItems = zoom > 1 ? 'flex-start' : 'center';
+      pagesEl.style.overflowX = zoom > 1 ? 'auto' : '';
+      rerenderVisible();
+    }
+    document.getElementById('pvZoomIn').addEventListener('click', () => { zoom = Math.min(3, +(zoom + 0.25).toFixed(2)); applyZoom(); });
+    document.getElementById('pvZoomOut').addEventListener('click', () => { zoom = Math.max(1, +(zoom - 0.25).toFixed(2)); applyZoom(); });
+
+    let pdf;
+    const rendered = new Map(); // page number -> rendered css width
+
+    async function renderPage(num) {
+      const holder = pageEls[num - 1];
+      const cssW = holder.clientWidth;
+      if (!cssW || rendered.get(num) === cssW) return;
+      rendered.set(num, cssW);
+      const page = await pdf.getPage(num);
+      const base = page.getViewport({ scale: 1 });
+      const dpr = Math.min(window.devicePixelRatio || 1, 3);
+      const scale = (cssW / base.width) * dpr;
+      const vp = page.getViewport({ scale });
+      const canvas = document.createElement('canvas');
+      canvas.width = Math.floor(vp.width);
+      canvas.height = Math.floor(vp.height);
+      await page.render({ canvasContext: canvas.getContext('2d'), viewport: vp }).promise;
+      holder.replaceChildren(canvas);
+      holder.style.aspectRatio = '';
+    }
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(en => { if (en.isIntersecting) renderPage(+en.target.dataset.page); });
+    }, { rootMargin: '600px 0px' });
+
+    function rerenderVisible() {
+      pageEls.forEach((el) => {
+        const r = el.getBoundingClientRect();
+        if (r.bottom > -600 && r.top < window.innerHeight + 600) renderPage(+el.dataset.page);
+      });
+    }
+
+    let resizeT;
+    window.addEventListener('resize', () => { clearTimeout(resizeT); resizeT = setTimeout(applyZoom, 250); });
+
+    if (!safeFile) {
+      fail();
+    } else {
+      try {
+        pdf = await pdfjsLib.getDocument({ url: encodeURI(safeFile) }).promise;
+        const first = await pdf.getPage(1);
+        const v = first.getViewport({ scale: 1 });
+        statusEl.remove();
+        document.getElementById('pvCount').textContent = pdf.numPages + ' صفحة';
+        for (let i = 1; i <= pdf.numPages; i++) {
+          const el = document.createElement('div');
+          el.className = 'pv-page';
+          el.dataset.page = i;
+          el.style.aspectRatio = `${v.width} / ${v.height}`;
+          el.style.maxWidth = MAX_W + 'px';
+          pagesEl.appendChild(el);
+          pageEls.push(el);
+          io.observe(el);
+        }
+      } catch (err) {
+        console.error(err);
+        fail();
+      }
+    }
+  </script>
+</body>
+
+</html>
