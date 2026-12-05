@@ -861,48 +861,6 @@
     </footer>
 
   <!-- Scripts -->
-  <script>
-    // Mobile Drawer Toggle
-    const mobileToggle = document.getElementById('mobileToggle');
-    const navMenu = document.getElementById('navMenu');
-    const navBackdrop = document.getElementById('navBackdrop');
-
-    if (mobileToggle && navMenu && navBackdrop) {
-      mobileToggle.addEventListener('click', () => {
-        mobileToggle.classList.toggle('active');
-        navMenu.classList.toggle('active');
-        navBackdrop.classList.toggle('active');
-        document.body.classList.toggle('no-scroll');
-      });
-
-      navBackdrop.addEventListener('click', () => {
-        mobileToggle.classList.remove('active');
-        navMenu.classList.remove('active');
-        navBackdrop.classList.remove('active');
-        document.body.classList.remove('no-scroll');
-      });
-    }
-
-    // Interactive WhatsApp Direct Form Submission
-    const contactForm = document.getElementById('contactPageForm');
-    if (contactForm) {
-      contactForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-
-        const name = document.getElementById('contactName').value.trim();
-        const phone = document.getElementById('contactPhone').value.trim();
-        const email = document.getElementById('contactEmail').value.trim();
-        const interest = document.getElementById('contactInterest').value;
-        const project = document.getElementById('contactProject').value;
-        const message = document.getElementById('contactMessage').value.trim();
-
-        const waText = `مرحباً شركة رسوخ العقارية 🏛️\nأرغب في حجز استشارة عقارية واستفسار:\n\n👤 *الاسم:* ${name}\n📱 *الجوال:* ${phone}\n✉️ *البريد:* ${email || 'غير محدد'}\n🎯 *نوع الاهتمام:* ${interest}\n🏢 *المشروع المفضل:* ${project}\n💬 *ملاحظات:* ${message || 'لا توجد ملاحظات إضافية'}`;
-
-        const waUrl = `https://wa.me/966920035338?text=${encodeURIComponent(waText)}`;
-        window.open(waUrl, '_blank');
-      });
-    }
-  </script>
 
 
   <!-- ==========================================================================

@@ -76,7 +76,43 @@
   }
 
   const L = window.L;
-  const map = L.map(mapEl, { zoomControl: false, scrollWheelZoom: false, attributionControl: true });
+  // On touch screens one finger must scroll the page, not move/zoom the map:
+  // dragging + double-tap zoom are off, pinch (two fingers) still zooms.
+  const map = L.map(mapEl, {
+    zoomControl: false,
+    scrollWheelZoom: false,
+    attributionControl: true,
+    dragging: !isTouch,
+    doubleClickZoom: !isTouch,
+    touchZoom: true,
+    bounceAtZoomLimits: false
+  });
+  if (isTouch) {
+    const hint = document.createElement('div');
+    hint.className = 'rmap-touch-hint';
+    hint.textContent = 'استخدم إصبعين لتحريك الخريطة وتكبيرها';
+    mapEl.parentNode.appendChild(hint);
+    let hintTimer;
+    let startY = 0;
+    mapEl.addEventListener('touchstart', (e) => {
+      if (e.touches.length === 1) {
+        startY = e.touches[0].clientY;
+      } else {
+        hint.classList.remove('show');
+        map.dragging.enable();
+      }
+    }, { passive: true });
+    mapEl.addEventListener('touchmove', (e) => {
+      if (e.touches.length === 1 && Math.abs(e.touches[0].clientY - startY) > 12) {
+        hint.classList.add('show');
+        clearTimeout(hintTimer);
+        hintTimer = setTimeout(() => hint.classList.remove('show'), 1200);
+      }
+    }, { passive: true });
+    mapEl.addEventListener('touchend', (e) => {
+      if (e.touches.length === 0) map.dragging.disable();
+    }, { passive: true });
+  }
   L.control.zoom({ position: 'bottomleft' }).addTo(map);
 
   // Esri street basemap (free, no API key). Falls back to OpenStreetMap if Esri fails.
@@ -96,7 +132,7 @@
   });
 
   // Enable scroll zoom only after the user clicks into the map (keeps page scrolling smooth)
-  mapEl.addEventListener('click', () => map.scrollWheelZoom.enable(), { once: true });
+  if (!isTouch) mapEl.addEventListener('click', () => map.scrollWheelZoom.enable(), { once: true });
 
   const HOUSE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg>';
 
