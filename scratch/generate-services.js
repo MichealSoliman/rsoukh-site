@@ -184,7 +184,7 @@ const SERVICES_DATA = {
     file: "service-sales-marketing.html",
     code: "SRV-03",
     category: "التسويق والمبيعات",
-    title: "التسويق والمبيعات وحلول التملّك",
+    title: "التسويق والمبيعات",
     enTitle: "Marketing, Sales & Smart Ownership Solutions",
     slogan: "استراتيجيات تسويقية رقمية مبتكرة وحلول تملّك وتمويل عقاري ميسرة تربط المطورين بأرقى شرائح المشترين والمستثمرين.",
     overview: "في رسوخ، نؤمن بأن التسويق العقاري الناجح فن يعتمد على البيانات واستيعاب سلوك العميل. نبتكر حملات رقمية متطورة، ونقدم جولات واقع افتراضي (VR) تأخذ العميل إلى قلب منزله المستقبلي قبل وضع حجر الأساس، مع فريق مبيعات استشاري يرافق العميل في كافة خطوات التمويل والإفراغ العقاري عبر البنوك المعتمدة.",
@@ -263,7 +263,7 @@ const SERVICES_DATA = {
       { q: "هل يمكنني حجز الوحدة السكنية عبر الإنترنت؟", a: "نعم، نوفر خدمة حجز إلكترونية موثقة تتيح لك الاطلاع على المخططات واختيار الوحدة وسداد العربون لحجزها رسمياً." },
       { q: "كمطور عقاري، ما الذي تقدمه رسوخ لتسويق مشروعي بالكامل؟", a: "نتولى دورة التسويق والمبيعات الشاملة: من التسعير وصناعة الهوية والحملات الرقمية، وحتى إدارة صالة المبيعات وإبرام العقود وتوريد المبالغ لحسابك." }
     ],
-    whatsAppMsg: "مرحباً شركة رسوخ العقارية، أود الاستفسار عن خدمة (التسويق والمبيعات وحلول التملّك) وعروض المشاريع المتاحة."
+    whatsAppMsg: "مرحباً شركة رسوخ العقارية، أود الاستفسار عن خدمة (التسويق والمبيعات) وعروض المشاريع المتاحة."
   },
 
   "consulting": {
@@ -597,7 +597,7 @@ const MASTERPIECE_FOOTER_HTML = `
           <ul class="footer-links-list">
             <li><a href="service-development.html">التطوير العقاري والاستثمار</a></li>
             <li><a href="service-project-management.html">إدارة المشاريع والإشراف الهندسي</a></li>
-            <li><a href="service-sales-marketing.html">التسويق والمبيعات وحلول التملّك</a></li>
+            <li><a href="service-sales-marketing.html">التسويق والمبيعات</a></li>
             <li><a href="service-consulting.html">الاستشارات ودراسات الجدوى</a></li>
             <li><a href="service-architectural-design.html">التصميم المعماري والديكور الداخلي</a></li>
             <li><a href="service-facility-management.html">إدارة الأصول وتشغيل المرافق</a></li>
@@ -852,14 +852,9 @@ function generateServiceHtml(service) {
                 <div class="item-icon-box">
                   <svg viewBox="0 0 24 24"><path d="M16 6l2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z"/></svg>
                 </div>
-                <span>التسويق والمبيعات وحلول التملّك</span>
+                <span>التسويق والمبيعات</span>
               </a>
-              <a href="service-consulting.html" class="dropdown-item ${service.id === 'consulting' ? 'current-active' : ''}">
-                <div class="item-icon-box">
-                  <svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
-                </div>
-                <span>الاستشارات ودراسات الجدوى</span>
-              </a>
+              
               <a href="service-architectural-design.html" class="dropdown-item ${service.id === 'architectural-design' ? 'current-active' : ''}">
                 <div class="item-icon-box">
                   <svg viewBox="0 0 24 24"><path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/></svg>
@@ -884,45 +879,33 @@ function generateServiceHtml(service) {
             <div class="dropdown-menu projects-mega-dropdown">
               <div class="mega-columns-grid">
                 <div class="mega-column">
-                  <div class="mega-group-title">
-                    <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                    <span>مشاريع النخبة</span>
-                  </div>
                   <a href="project-single.html?id=elite" class="project-item">
                     <div class="project-item-inner">
                       <div class="project-mini-icon"><svg viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg></div>
                       <span>رسوخ إيليت</span>
                     </div>
-                    <span class="project-tag">فاخر</span>
                   </a>
                   <a href="project-single.html?id=residence" class="project-item">
                     <div class="project-item-inner">
                       <div class="project-mini-icon"><svg viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg></div>
                       <span>رسوخ ريزيدنس</span>
                     </div>
-                    <span class="project-tag">سكني</span>
                   </a>
                   <a href="project-single.html?id=riwaq" class="project-item">
                     <div class="project-item-inner">
                       <div class="project-mini-icon"><svg viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg></div>
                       <span>رسوخ رواق</span>
                     </div>
-                    <span class="project-tag">عصري</span>
                   </a>
                   <a href="project-single.html?id=darwazah262" class="project-item">
                     <div class="project-item-inner">
                       <div class="project-mini-icon"><svg viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg></div>
                       <span>رسوخ دروازة 262</span>
                     </div>
-                    <span class="project-tag">حصري</span>
                   </a>
                 </div>
 
                 <div class="mega-column">
-                  <div class="mega-group-title">
-                    <svg viewBox="0 0 24 24"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12z"/></svg>
-                    <span>سلسلة رسوخ السكنية</span>
-                  </div>
                   <a href="project-single.html?id=269" class="project-item">
                     <div class="project-item-inner"><span>رسوخ 269</span></div>
                   </a>
@@ -938,10 +921,6 @@ function generateServiceHtml(service) {
                 </div>
 
                 <div class="mega-column">
-                  <div class="mega-group-title">
-                    <svg viewBox="0 0 24 24"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12z"/></svg>
-                    <span>سلسلة رسوخ السكنية</span>
-                  </div>
                   <a href="project-single.html?id=257" class="project-item">
                     <div class="project-item-inner"><span>رسوخ 257</span></div>
                   </a>

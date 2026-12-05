@@ -791,11 +791,12 @@ document.addEventListener('DOMContentLoaded', async () => {
   if (sidebarBrochureBtn) {
     if (project.brochurePdf) {
       sidebarBrochureBtn.href = encodeURI(project.brochurePdf);
-      sidebarBrochureBtn.setAttribute('download', `${project.name} - بروشور.pdf`);
+      sidebarBrochureBtn.removeAttribute('download');
       sidebarBrochureBtn.setAttribute('target', '_blank');
+      sidebarBrochureBtn.setAttribute('rel', 'noopener');
       sidebarBrochureBtn.style.display = '';
       sidebarBrochureBtn.addEventListener('click', () => {
-        showToast('جاري تحميل بروشور ومخططات ' + project.name + ' بصيغة PDF...');
+        showToast('جاري فتح عرض كتالوج ' + project.name + ' (PDF)...');
       });
     } else {
       sidebarBrochureBtn.style.display = 'none';

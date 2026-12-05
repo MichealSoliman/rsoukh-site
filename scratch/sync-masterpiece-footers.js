@@ -59,7 +59,7 @@ const MASTERPIECE_FOOTER_HTML = `<footer class="masterpiece-footer">
           <ul class="footer-links-list">
             <li><a href="service-development.html">التطوير العقاري والاستثمار</a></li>
             <li><a href="service-project-management.html">إدارة المشاريع والإشراف الهندسي</a></li>
-            <li><a href="service-sales-marketing.html">التسويق والمبيعات وحلول التملّك</a></li>
+            <li><a href="service-sales-marketing.html">التسويق والمبيعات</a></li>
             <li><a href="service-consulting.html">الاستشارات ودراسات الجدوى</a></li>
             <li><a href="service-architectural-design.html">التصميم المعماري والديكور الداخلي</a></li>
             <li><a href="service-facility-management.html">إدارة الأصول وتشغيل المرافق</a></li>
