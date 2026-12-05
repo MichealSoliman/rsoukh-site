@@ -272,7 +272,7 @@ document.addEventListener('DOMContentLoaded', () => {
       deed: 'تم الإفراغ للملاك',
       desc: 'أحد أبرز صروح رسوخ التاريخية في حي الملقا؛ فلل فارهة بقبو ترفيهي وصالة سينما خاصة ومصعد إيطالي وشلالات زجاجية مميزة.',
       img: 'img/projects/card-darwazah262.webp',
-      features: ['قبو ترفيهي وسينما', 'مصعد إيطالي مدمج', 'مسبح داخلي دافئ', 'مباع 100% بنجاح']
+      features: ['قبو ترفيهي وسينما', 'مصعد إيطالي مدمج', 'مسبح داخلي دافئ']
     },
     269: {
       id: '269',
@@ -617,9 +617,6 @@ document.addEventListener('DOMContentLoaded', () => {
           <img src="${data.img}" alt="${data.title}">
           <div class="p-card-top-badges">
             <span class="p-category-tag ${data.category === 'elite' ? 'tag-elite' : 'tag-series'}">${data.categoryName}</span>
-            <span class="p-status-pill ${data.status === 'available' ? 'pill-available' : 'pill-sold'}">
-              <span class="dot"></span> ${data.statusText}
-            </span>
           </div>
           <span class="p-code-badge">${data.code}</span>
         </div>

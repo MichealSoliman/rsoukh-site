@@ -156,7 +156,7 @@
   projects.forEach(p => {
     const icon = L.divIcon({
       className: 'rmap-marker-wrap',
-      html: `<div class="rmap-pin ${p.sold ? 'is-sold' : 'is-available'}" data-id="${esc(p.id)}">
+      html: `<div class="rmap-pin is-available" data-id="${esc(p.id)}">
                <span class="rmap-pin-label">${esc(p.name)}</span>
                <span class="rmap-pin-head">${HOUSE_SVG}</span>
              </div>`,

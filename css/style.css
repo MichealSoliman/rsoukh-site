@@ -7122,3 +7122,9 @@ p, .p-card-type, .overview-paragraph, .f-desc, .w-sub {
 @media (max-width: 576px) {
   .overview-paragraph, .about-lead-paragraph, .about-sub-paragraph { text-align: right !important; }
 }
+
+/* Floating WhatsApp: official logo + brand green */
+.floating-dock-wa { background: #25D366; }
+.floating-dock-wa .dock-btn-icon svg { width: 30px; height: 30px; color: #FFFFFF; fill: #FFFFFF; }
+
+.overview-highlight-banner:empty { display: none; }

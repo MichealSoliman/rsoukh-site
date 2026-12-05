@@ -69,9 +69,6 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   const isAvailable = project.isAvailable !== false && project.status !== 'sold' && (project.availableUnits === undefined || project.availableUnits > 0);
   const statusLabel = '';
-  const totalUnits = project.totalUnits || 16;
-  const soldUnits = project.soldUnits !== undefined ? project.soldUnits : (isAvailable ? 12 : totalUnits);
-  const soldUnitsText = `تم بيع ${soldUnits} من أصل ${totalUnits} وحدة`;
 
   const pStatusBadge = document.getElementById('pStatusBadge');
   if (pStatusBadge) {
@@ -80,34 +77,19 @@ document.addEventListener('DOMContentLoaded', async () => {
     pStatusBadge.style.display = 'none';
   }
 
-  const pSoldUnitsBadge = document.getElementById('pSoldUnitsBadge');
-  if (pSoldUnitsBadge) {
-    pSoldUnitsBadge.textContent = soldUnitsText;
-    pSoldUnitsBadge.className = `badge-tag-units-sold ${isAvailable ? '' : 'sold-out'}`;
-    pSoldUnitsBadge.style.display = '';
-  }
-
-  // Update Overview Banner status & sold counters
+  // Update Overview Banner status
   const overviewStatusVal = document.getElementById('overviewStatusVal');
   if (overviewStatusVal) {
     overviewStatusVal.textContent = statusLabel;
     overviewStatusVal.className = `h-val ${isAvailable ? 'status-avail' : 'status-sold'}`;
   }
-  const overviewSoldVal = document.getElementById('overviewSoldVal');
-  if (overviewSoldVal) {
-    overviewSoldVal.textContent = soldUnitsText;
-  }
 
   // Update Sidebar Status Widget
   const sideStatusBadge = document.getElementById('sideStatusBadge');
   const sideStatusText = document.getElementById('sideStatusText');
-  const sideUnitsSoldText = document.getElementById('sideUnitsSoldText');
   if (sideStatusBadge && sideStatusText) {
     sideStatusText.textContent = statusLabel;
     sideStatusBadge.className = `widget-status-badge ${isAvailable ? 'available' : 'sold'}`;
-  }
-  if (sideUnitsSoldText) {
-    sideUnitsSoldText.textContent = soldUnitsText;
   }
 
   const pCodeBadge = document.getElementById('pCodeBadge');
