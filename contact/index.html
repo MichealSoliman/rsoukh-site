@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>تواصل معنا | شركة رسوخ العقارية - حجز استشارة وزيارة</title>
   <meta name="description"
-    content="تواصل مع فريق شركة رسوخ العقارية بالرياض؛ احجز استشارتك العقارية أو موعد زيارة مشاريعنا وصالات العرض عبر الهاتف أو الواتساب أو النموذج المباشر.">
+    content="تواصل مع فريق شركة رسوخ العمرانية في جدة؛ احجز استشارتك العقارية أو موعد زيارة مشاريعنا وصالات العرض عبر الهاتف أو الواتساب أو النموذج المباشر.">
 
   <!-- Google Fonts: Alexandria -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,7 +17,6 @@
   <!-- Stylesheets -->
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/pages.css">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 </head>
 
 <body class="contact-page-body">
@@ -384,9 +383,9 @@
                 d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
             </svg>
           </div>
-          <span class="channel-badge">العاصمة الرياض</span>
+          <span class="channel-badge">جدة</span>
           <h3 class="channel-title">المقر وصالة العرض</h3>
-          <p class="channel-desc">طريق الملك فهد، جدة، الرياض، المملكة العربية السعودية.</p>
+          <p class="channel-desc">جدة، المملكة العربية السعودية. <a href="https://maps.app.goo.gl/hL41ZK9FU5DQ7nVm8" target="_blank" rel="noopener" style="color:#BF9F76;">عرض الموقع على الخريطة</a></p>
           <div class="channel-link-wrap">
             <span class="channel-sub-info">الأحد - الخميس: 9:00 ص - 6:00 م</span>
           </div>
@@ -573,13 +572,13 @@
         <!-- Map Embed Frame -->
         <div class="map-embed-wrapper">
           <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115865.17415443425!2d46.5977995!3d24.8115591!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2ee37e8c33f269%3A0x7d0a27e36611f77b!2sAs%20Sahafah%2C%20Riyadh%20Saudi%20Arabia!5e0!3m2!1sen!2ssa!4v1716000000000!5m2!1sen!2ssa"
+            src="https://maps.google.com/maps?q=21.5976166,39.1214385&amp;hl=ar&amp;z=16&amp;output=embed"
             width="100%" height="330" style="border:0;" allowfullscreen="" loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade" title="موقع شركة رسوخ العقارية - جدة، الرياض">
+            referrerpolicy="no-referrer-when-downgrade" title="موقع شركة رسوخ العمرانية - جدة">
           </iframe>
           <div class="map-overlay-badge">
             <span class="live-dot"></span>
-            <span>المقر الرئيسي - جدة، الرياض</span>
+            <a href="https://maps.app.goo.gl/hL41ZK9FU5DQ7nVm8" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">المقر الرئيسي - جدة (فتح في خرائط Google)</a>
           </div>
         </div>
 
@@ -648,29 +647,6 @@
 
 
 
-  <!-- Projects locations map -->
-  <section class="rosokh-map-section" id="projects-map">
-    <div class="container">
-      <div class="rmap-header">
-        <span class="rmap-pretitle">مواقع مشاريعنا</span>
-        <h2 class="rmap-title">مشاريع رسوخ <span>على خريطة جدة</span></h2>
-        <p class="rmap-lead">اكتشف مشاريعنا في أحياء جدة المميزة. اضغط على الدبوس لفتح موقع المشروع مباشرة على خرائط
-          جوجل.</p>
-      </div>
-
-      <div class="rmap-map-card">
-        <div class="rmap-map" id="rosokhProjectsMap" role="region" aria-label="خريطة مواقع مشاريع رسوخ"></div>
-        <button type="button" class="rmap-reset-btn" id="rmapResetBtn" title="عرض كل المشاريع">
-          <svg viewBox="0 0 24 24">
-            <path
-              d="M12 8c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm8.94 3A8.994 8.994 0 0 0 13 3.06V1h-2v2.06A8.994 8.994 0 0 0 3.06 11H1v2h2.06A8.994 8.994 0 0 0 11 20.94V23h2v-2.06A8.994 8.994 0 0 0 20.94 13H23v-2h-2.06zM12 19c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z" />
-          </svg>
-          <span>كل المشاريع</span>
-        </button>
-        <div class="rmap-info" id="rmapInfo" aria-live="polite"></div>
-      </div>
-    </div>
-  </section>
 
   <footer class="masterpiece-footer">
 
@@ -896,9 +872,6 @@
     </a>
   </aside>
 
-  <script src="../data/projects-data.js"></script>
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script src="../js/projects-map.js"></script>
   <script src="../js/main.js"></script>
 </body>
 

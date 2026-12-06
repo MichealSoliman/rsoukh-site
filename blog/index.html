@@ -4,9 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>المدونة والمعرفة المعمارية | شركة رسوخ العقارية</title>
+    <title>أخبار رسوخ | شركة رسوخ العمرانية</title>
     <meta name="description"
-        content="مدونة شركة رسوخ العقارية: مقالات تحليلية، رؤى استثمارية، واتجاهات التصميم المعماري الحديث والتقنيات الذكية في السوق العقاري السعودي.">
+        content="آخر أخبار شركة رسوخ العمرانية: الشراكات والاتفاقيات، الإنجازات، ومبادرات المسؤولية المجتمعية.">
 
     <!-- Google Fonts: Alexandria -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -261,8 +261,54 @@
                 grid-template-columns: 1fr;
             }
         }
+
+        /* ---------- News (أخبار رسوخ) ---------- */
+        .blog-card-media { display: block; }
+        .blog-card-title a { color: inherit; text-decoration: none; }
+        .news-meta-ic { width: 15px; height: 15px; fill: #BF9F76; vertical-align: -2px; }
+
+        .news-article-section { padding: 70px 0 100px; background: #F8F9FA; }
+        .news-article {
+            max-width: 860px; margin: 0 auto; background: #FFFFFF;
+            border: 1px solid #EDF2F7; border-radius: 24px; overflow: hidden;
+            box-shadow: 0 18px 45px rgba(16, 31, 48, 0.07);
+        }
+        .news-gallery { display: grid; gap: 4px; background: #0E1B29; }
+        .news-gallery.has-2 { grid-template-columns: 1fr 1fr; }
+        .news-gallery img { display: block; width: 100%; height: auto; max-height: 620px; object-fit: contain; background: #0E1B29; }
+        .news-article-body { padding: 40px 48px 44px; }
+        .news-article-body p { font-size: 1.08rem; line-height: 2.05; color: #2D3748; margin: 0 0 18px; }
+        .news-ext-link { color: #9A7B54; font-weight: 700; word-break: break-word; }
+        .news-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 26px 0 0; }
+        .news-tag { padding: 6px 14px; border-radius: 999px; background: rgba(191, 159, 118, 0.12); color: #9A7B54; font-size: 0.85rem; font-weight: 700; }
+        .news-article-footer {
+            display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+            margin-top: 30px; padding-top: 22px; border-top: 1px solid #EDF2F7;
+        }
+        .news-source { display: inline-flex; align-items: center; gap: 8px; color: #4A5568; font-weight: 700; font-size: 0.9rem; text-decoration: none; }
+        .news-source svg { width: 16px; height: 16px; fill: currentColor; }
+        .news-source:hover { color: #101F30; }
+        .news-back {
+            display: inline-flex; align-items: center; gap: 8px; padding: 11px 22px; border-radius: 999px;
+            background: #101F30; color: #FFFFFF; font-weight: 700; font-size: 0.9rem; text-decoration: none;
+        }
+        .news-back:hover { background: #1B2E46; }
+        .news-more { max-width: 1100px; margin: 70px auto 0; }
+        .news-more-title { font-size: 1.6rem; font-weight: 800; color: #101F30; margin: 0 0 26px; text-align: center; }
+        .news-hero-meta { display: inline-flex; align-items: center; gap: 12px; flex-wrap: wrap; justify-content: center; color: #A3B5C7; font-size: 0.95rem; }
+        .news-hero-meta .blog-badge { position: static; }
+        .news-hero-title { font-size: 2.3rem; max-width: 900px; margin-left: auto; margin-right: auto; }
+
+        @media (max-width: 768px) {
+            .news-article-section { padding: 40px 0 70px; }
+            .news-article { border-radius: 18px; }
+            .news-article-body { padding: 26px 20px 30px; }
+            .news-article-body p { font-size: 1rem; line-height: 1.95; }
+            .news-gallery.has-2 { grid-template-columns: 1fr; }
+            .news-hero-title { font-size: 1.6rem; }
+            .news-more { margin-top: 50px; }
+        }
     </style>
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 </head>
 
 <body>
@@ -550,200 +596,126 @@
                 <div class="blog-breadcrumbs">
                     <a href="../">الرئيسية</a>
                     <span>/</span>
-                    <span>المدونة والمعرفة المعمارية</span>
+                    <span>أخبار رسوخ</span>
                 </div>
 
                 <h1 class="blog-hero-headline">
-                    رؤى معمارية <span>وفكر استثماري راسخ</span>
+                    أخبار <span>رسوخ العمرانية</span>
                 </h1>
 
                 <p class="blog-hero-desc">
-                    استكشف مقالاتنا المتخصصة حول اتجاهات التطوير العقاري الحديث، فلسفة التصميم المعماري الإنساني،
-                    والتحليلات السوقية الدقيقة في قلب العاصمة الرياض.
+                    تابع آخر أخبار رسوخ العمرانية: الشراكات والاتفاقيات، الإنجازات، ومبادراتنا في المسؤولية المجتمعية.
                 </p>
             </div>
         </section>
 
         <!-- ==========================================================================
- Blog Content Grid Section
+ News Grid Section
  ========================================================================== -->
         <section class="blog-content-section">
             <div class="container">
-
-                
-
-                <!-- Articles Grid -->
                 <div class="blog-grid">
 
-                    <!-- Article 1 -->
                     <article class="blog-card">
-                        <div class="blog-card-media">
-                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=85"
-                                alt="شمال الرياض واستثمار المستقبل">
+                        <a href="news-mosque-restoration.html" class="blog-card-media" aria-label="رسوخ العمرانية تساهم في ترميم أحد بيوت الله">
+                            <img src="../img/news/mosque-restoration.webp" alt="رسوخ العمرانية تساهم في ترميم أحد بيوت الله" loading="lazy">
+                            <span class="blog-badge">المسؤولية المجتمعية</span>
+                        </a>
+                        <div class="blog-card-body">
+                            <div class="blog-meta">
+                                <span><svg viewBox="0 0 24 24" class="news-meta-ic"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/></svg> 24 فبراير 2026</span>
+                            </div>
+                            <h2 class="blog-card-title"><a href="news-mosque-restoration.html">رسوخ العمرانية تساهم في ترميم أحد بيوت الله</a></h2>
+                            <p class="blog-card-excerpt">تشرفت شركة رسوخ العمرانية بالمساهمة في ترميم أحد بيوت الله، انطلاقًا من مسؤوليتنا المجتمعية وإيماننا بأهمية دعم المبادرات ذات الأثر المستدام.</p>
+                            <div class="blog-card-footer">
+                                <span class="blog-author">رسوخ العمرانية</span>
+                                <a href="news-mosque-restoration.html" class="blog-read-more">
+                                    <span>قراءة الخبر</span>
+                                    <svg viewBox="0 0 24 24"><path d="M14 7l-5 5 5 5V7z" /></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="blog-card">
+                        <a href="news-cityscape-fund.html" class="blog-card-media" aria-label="فيصل الراعي يعلن توقيع صندوق عقاري سكني نوعي لرسوخ العمرانية في معرض سيتي سكيب – الرياض">
+                            <img src="../img/news/cityscape-fund.webp" alt="فيصل الراعي يعلن توقيع صندوق عقاري سكني نوعي لرسوخ العمرانية في معرض سيتي سكيب – الرياض" loading="lazy">
                             <span class="blog-badge">استثمار عقاري</span>
-                        </div>
+                        </a>
                         <div class="blog-card-body">
                             <div class="blog-meta">
-                                <span>🗓️ نوفمبر 2026</span>
-                                <span>⏱️ 5 دقائق قراءة</span>
+                                <span><svg viewBox="0 0 24 24" class="news-meta-ic"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/></svg> 20 نوفمبر 2025</span>
                             </div>
-                            <h2 class="blog-card-title">معايير اختيار الموقع الاستثماري في شمال الرياض</h2>
-                            <p class="blog-card-excerpt">
-                                كيف تختار موقع فيلتك أو وحدتك السكنية لضمان نمو القيمة الاستثمارية وجودة الحياة بالقرب
-                                من المحاور الحيوية ومراكز الأعمال.
-                            </p>
+                            <h2 class="blog-card-title"><a href="news-cityscape-fund.html">فيصل الراعي يعلن توقيع صندوق عقاري سكني نوعي لرسوخ العمرانية في معرض سيتي سكيب – الرياض</a></h2>
+                            <p class="blog-card-excerpt">أعلن الأستاذ فيصل الراعي – الرئيس التنفيذي لشركة رسوخ العمرانية، خلال مشاركته في معرض سيتي سكيب العالمي – الرياض، عن توقيع اتفاقية إطلاق صندوق…</p>
                             <div class="blog-card-footer">
-                                <span class="blog-author">فريق أبحاث رسوخ</span>
-                                <a href="#" class="blog-read-more">
-                                    <span>قراءة المقال</span>
-                                    <svg viewBox="0 0 24 24">
-                                        <path d="M14 7l-5 5 5 5V7z" />
-                                    </svg>
+                                <span class="blog-author">رسوخ العمرانية</span>
+                                <a href="news-cityscape-fund.html" class="blog-read-more">
+                                    <span>قراءة الخبر</span>
+                                    <svg viewBox="0 0 24 24"><path d="M14 7l-5 5 5 5V7z" /></svg>
                                 </a>
                             </div>
                         </div>
                     </article>
 
-                    <!-- Article 2 -->
                     <article class="blog-card">
-                        <div class="blog-card-media">
-                            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=85"
-                                alt="التقنيات الذكية في العمارة">
-                            <span class="blog-badge">تقنيات ذكية</span>
-                        </div>
+                        <a href="news-alkhuraiji-agreement.html" class="blog-card-media" aria-label="رسوخ العمرانية توقع اتفاقية استراتيجية مع شركة سليمان عبدالله الخريجي للاستشارات الهندسية">
+                            <img src="../img/news/alkhuraiji-agreement.webp" alt="رسوخ العمرانية توقع اتفاقية استراتيجية مع شركة سليمان عبدالله الخريجي للاستشارات الهندسية" loading="lazy">
+                            <span class="blog-badge">شراكات</span>
+                        </a>
                         <div class="blog-card-body">
                             <div class="blog-meta">
-                                <span>🗓️ أكتوبر 2026</span>
-                                <span>⏱️ 4 دقائق قراءة</span>
+                                <span><svg viewBox="0 0 24 24" class="news-meta-ic"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/></svg> 1 سبتمبر 2025</span>
                             </div>
-                            <h2 class="blog-card-title">مستقبل العمارة السكنية الذكية: توازن التقنية والخصوصية</h2>
-                            <p class="blog-card-excerpt">
-                                فلسفة رسوخ في دمج أنظمة المنزل الذكي (Smart Home) مع الخصوصية العائلية السعودية
-                                والواجهات العازلة لتوفير أعلى كفاءة طاقة.
-                            </p>
+                            <h2 class="blog-card-title"><a href="news-alkhuraiji-agreement.html">رسوخ العمرانية توقع اتفاقية استراتيجية مع شركة سليمان عبدالله الخريجي للاستشارات الهندسية</a></h2>
+                            <p class="blog-card-excerpt">رسوخ العمرانية توقع اتفاقية استراتيجية مع شركة سليمان عبدالله الخريجي للاستشارات الهندسية، إحدى الشركات الرائدة والمعروفة بخبراتها الواسعة في…</p>
                             <div class="blog-card-footer">
-                                <span class="blog-author">قسم الابتكار المعماري</span>
-                                <a href="#" class="blog-read-more">
-                                    <span>قراءة المقال</span>
-                                    <svg viewBox="0 0 24 24">
-                                        <path d="M14 7l-5 5 5 5V7z" />
-                                    </svg>
+                                <span class="blog-author">رسوخ العمرانية</span>
+                                <a href="news-alkhuraiji-agreement.html" class="blog-read-more">
+                                    <span>قراءة الخبر</span>
+                                    <svg viewBox="0 0 24 24"><path d="M14 7l-5 5 5 5V7z" /></svg>
                                 </a>
                             </div>
                         </div>
                     </article>
 
-                    <!-- Article 3 -->
                     <article class="blog-card">
-                        <div class="blog-card-media">
-                            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=85"
-                                alt="ضمانات البناء والتشطيب الفاخر">
-                            <span class="blog-badge">ضمانات وتشطيبات</span>
-                        </div>
+                        <a href="news-first-grade-classification.html" class="blog-card-media" aria-label="رسوخ المتقدمة تحصد تصنيف الدرجة الأولى في التشييد والبناء">
+                            <img src="../img/news/first-grade-classification.webp" alt="رسوخ المتقدمة تحصد تصنيف الدرجة الأولى في التشييد والبناء" loading="lazy">
+                            <span class="blog-badge">إنجازات</span>
+                        </a>
                         <div class="blog-card-body">
                             <div class="blog-meta">
-                                <span>🗓️ سبتمبر 2026</span>
-                                <span>⏱️ 6 دقائق قراءة</span>
+                                <span><svg viewBox="0 0 24 24" class="news-meta-ic"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/></svg> 7 أبريل 2025</span>
                             </div>
-                            <h2 class="blog-card-title">دليلك لضمانات البناء الإنشائي وجودة التشطيب الفندقي</h2>
-                            <p class="blog-card-excerpt">
-                                ما الذي تعنيه الضمانات المعتمدة لـ 25 عاماً؟ وكيف تضمن فحص الهيكل الخرساني، العوازل
-                                المائية والحرارية، وتمديدات السباكة والكهرباء.
-                            </p>
+                            <h2 class="blog-card-title"><a href="news-first-grade-classification.html">رسوخ المتقدمة تحصد تصنيف الدرجة الأولى في التشييد والبناء</a></h2>
+                            <p class="blog-card-excerpt">خطوة تعكس جودة أعمالنا وتميزنا.</p>
                             <div class="blog-card-footer">
-                                <span class="blog-author">الإشراف الهندسي</span>
-                                <a href="#" class="blog-read-more">
-                                    <span>قراءة المقال</span>
-                                    <svg viewBox="0 0 24 24">
-                                        <path d="M14 7l-5 5 5 5V7z" />
-                                    </svg>
+                                <span class="blog-author">رسوخ العمرانية</span>
+                                <a href="news-first-grade-classification.html" class="blog-read-more">
+                                    <span>قراءة الخبر</span>
+                                    <svg viewBox="0 0 24 24"><path d="M14 7l-5 5 5 5V7z" /></svg>
                                 </a>
                             </div>
                         </div>
                     </article>
 
-                    <!-- Article 4 -->
                     <article class="blog-card">
-                        <div class="blog-card-media">
-                            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=85"
-                                alt="اتجاهات التصميم الداخلي 2026">
-                            <span class="blog-badge">عمارة وتصميم</span>
-                        </div>
+                        <a href="news-future-stars-2024.html" class="blog-card-media" aria-label="رسوخ ترعى نجوم المستقبل 2024">
+                            <img src="../img/news/future-stars-1.webp" alt="رسوخ ترعى نجوم المستقبل 2024" loading="lazy">
+                            <span class="blog-badge">المسؤولية المجتمعية</span>
+                        </a>
                         <div class="blog-card-body">
                             <div class="blog-meta">
-                                <span>🗓️ أغسطس 2026</span>
-                                <span>⏱️ 4 دقائق قراءة</span>
+                                <span><svg viewBox="0 0 24 24" class="news-meta-ic"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/></svg> 31 ديسمبر 2024</span>
                             </div>
-                            <h2 class="blog-card-title">اتجاهات التصميم الداخلي لعام 2026: البساطة الفندقية</h2>
-                            <p class="blog-card-excerpt">
-                                كيف تصنع المساحات المفتوحة والإنارة الطبيعية شعوراً دائماً بالراحة والاتساع داخل مسكنك
-                                اليومي.
-                            </p>
+                            <h2 class="blog-card-title"><a href="news-future-stars-2024.html">رسوخ ترعى نجوم المستقبل 2024</a></h2>
+                            <p class="blog-card-excerpt">ضمن مشاركاتها المجتمعية، قدَّمت رسوخ جوائز المركز الأول والثاني في بطولة نجوم المستقبل 2024 التي نظَّمتها كليَّة الأعمال بجامعة الملك عبدالعزيز -…</p>
                             <div class="blog-card-footer">
-                                <span class="blog-author">استوديو التصميم</span>
-                                <a href="#" class="blog-read-more">
-                                    <span>قراءة المقال</span>
-                                    <svg viewBox="0 0 24 24">
-                                        <path d="M14 7l-5 5 5 5V7z" />
-                                    </svg>
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Article 5 -->
-                    <article class="blog-card">
-                        <div class="blog-card-media">
-                            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=85"
-                                alt="الصكوك الإلكترونية والإفراغ">
-                            <span class="blog-badge">استثمار عقاري</span>
-                        </div>
-                        <div class="blog-card-body">
-                            <div class="blog-meta">
-                                <span>🗓️ يوليو 2026</span>
-                                <span>⏱️ 3 دقائق قراءة</span>
-                            </div>
-                            <h2 class="blog-card-title">الصكوك الإلكترونية المستقلة: أمان قانوني وإفراغ فوري</h2>
-                            <p class="blog-card-excerpt">
-                                خطوات الإفراغ العقاري الإلكتروني عبر منصة البورصة العقارية وضمان حقوق المشتري من اليوم
-                                الأول.
-                            </p>
-                            <div class="blog-card-footer">
-                                <span class="blog-author">الإدارة القانونية</span>
-                                <a href="#" class="blog-read-more">
-                                    <span>قراءة المقال</span>
-                                    <svg viewBox="0 0 24 24">
-                                        <path d="M14 7l-5 5 5 5V7z" />
-                                    </svg>
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Article 6 -->
-                    <article class="blog-card">
-                        <div class="blog-card-media">
-                            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=85"
-                                alt="إدارة المرافق وصون الأصول">
-                            <span class="blog-badge">إدارة الأصول</span>
-                        </div>
-                        <div class="blog-card-body">
-                            <div class="blog-meta">
-                                <span>🗓️ يونيو 2026</span>
-                                <span>⏱️ 5 دقائق قراءة</span>
-                            </div>
-                            <h2 class="blog-card-title">إدارة المرافق بعد التسليم: كيف تصون استثمارك لعقود؟</h2>
-                            <p class="blog-card-excerpt">
-                                منظومة الصيانة الوقائية والتشغيل الدوري وأهميتها في الحفاظ على رونق العقار ورفع عائده
-                                الإيجاري والبيعي.
-                            </p>
-                            <div class="blog-card-footer">
-                                <span class="blog-author">تشغيل المرافق</span>
-                                <a href="#" class="blog-read-more">
-                                    <span>قراءة المقال</span>
-                                    <svg viewBox="0 0 24 24">
-                                        <path d="M14 7l-5 5 5 5V7z" />
-                                    </svg>
+                                <span class="blog-author">رسوخ العمرانية</span>
+                                <a href="news-future-stars-2024.html" class="blog-read-more">
+                                    <span>قراءة الخبر</span>
+                                    <svg viewBox="0 0 24 24"><path d="M14 7l-5 5 5 5V7z" /></svg>
                                 </a>
                             </div>
                         </div>
@@ -757,29 +729,6 @@
     <!-- ==========================================================================
  Official Rosokh Masterpiece Footer
  ========================================================================== -->
-    <!-- Projects locations map -->
-    <section class="rosokh-map-section" id="projects-map">
-        <div class="container">
-            <div class="rmap-header">
-                <span class="rmap-pretitle">مواقع مشاريعنا</span>
-                <h2 class="rmap-title">مشاريع رسوخ <span>على خريطة جدة</span></h2>
-                <p class="rmap-lead">اكتشف مشاريعنا في أحياء جدة المميزة. اضغط على الدبوس لفتح موقع المشروع مباشرة على
-                    خرائط جوجل.</p>
-            </div>
-
-            <div class="rmap-map-card">
-                <div class="rmap-map" id="rosokhProjectsMap" role="region" aria-label="خريطة مواقع مشاريع رسوخ"></div>
-                <button type="button" class="rmap-reset-btn" id="rmapResetBtn" title="عرض كل المشاريع">
-                    <svg viewBox="0 0 24 24">
-                        <path
-                            d="M12 8c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm8.94 3A8.994 8.994 0 0 0 13 3.06V1h-2v2.06A8.994 8.994 0 0 0 3.06 11H1v2h2.06A8.994 8.994 0 0 0 11 20.94V23h2v-2.06A8.994 8.994 0 0 0 20.94 13H23v-2h-2.06zM12 19c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z" />
-                    </svg>
-                    <span>كل المشاريع</span>
-                </button>
-                <div class="rmap-info" id="rmapInfo" aria-live="polite"></div>
-            </div>
-        </div>
-    </section>
 
     <footer class="masterpiece-footer">
 
@@ -970,9 +919,6 @@
     </footer>
 
     <script src="../js/main.js"></script>
-    <script src="../data/projects-data.js"></script>
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-    <script src="../js/projects-map.js"></script>
 </body>
 
 </html>
