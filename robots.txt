@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /scratch/
+Disallow: /tools/
+Disallow: /pdf-viewer.html
+
+Sitemap: https://www.rsoukh.com/sitemap.xml

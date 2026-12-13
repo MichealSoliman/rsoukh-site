@@ -12,8 +12,8 @@ const SERVICES_DATA = {
     category: "التطوير والاستثمار",
     title: "التطوير العقاري والاستثمار",
     enTitle: "Real Estate Development & Investment",
-    slogan: "صناعة صروح عمرانية ومجتمعات سكنية فاخرة تُعيد تعريف جودة الحياة وتحقق أعلى عوائد استثمارية في الرياض.",
-    overview: "تُعد شركة رسوخ العقارية شريكاً استراتيجياً في قيادة حركة التطوير العمراني في المملكة العربية السعودية. ننفذ مشاريعنا عبر دورة حياة متكاملة تبدأ من استكشاف واستحواذ الأراضي الاستراتيجية الأكثر تميزاً في شمال وشرق العاصمة الرياض، مروراً بالهندسة القيمية والتمويل المنظم، ووصولاً إلى تسليم مجتمعات سكنية متكاملة تدمج بين الأصالة النجدية وأحدث النظم الذكية العالمية.",
+    slogan: "صناعة صروح عمرانية ومجتمعات سكنية فاخرة تُعيد تعريف جودة الحياة وتحقق أعلى عوائد استثمارية في جدة.",
+    overview: "تُعد شركة رسوخ العمرانية شريكاً استراتيجياً في قيادة حركة التطوير العمراني في المملكة العربية السعودية. ننفذ مشاريعنا عبر دورة حياة متكاملة تبدأ من استكشاف واستحواذ الأراضي الاستراتيجية الأكثر تميزاً في أحياء جدة المميزة، مروراً بالهندسة القيمية والتمويل المنظم، ووصولاً إلى تسليم مجتمعات سكنية متكاملة تدمج بين الأصالة العمرانية وأحدث النظم الذكية العالمية.",
     heroImage: "img/projects/p-elite.webp",
     singleShowcase: {
       url: "img/259/مبنى رُسُوخ ٢٥٩ بإطلالة مسائية.png",
@@ -23,7 +23,7 @@ const SERVICES_DATA = {
     scopes: [
       {
         title: "الاستحواذ على الأراضي الاستراتيجية",
-        desc: "دراسات موقعية دقيقة وتحليل الفرص الاستثمارية الواعدة في أسرع الأحياء نمواً وطلباً بالعاصمة.",
+        desc: "دراسات موقعية دقيقة وتحليل الفرص الاستثمارية الواعدة في أسرع الأحياء نمواً وطلباً في جدة.",
         tag: "استثمار أراضي"
       },
       {
@@ -85,11 +85,11 @@ const SERVICES_DATA = {
       { title: "ترخيص البيع على الخارطة (وافي)", period: "معتمد نظامياً", provider: "الهيئة العامة للعقار - برنامج وافي" }
     ],
     faqs: [
-      { q: "ما هي معايير رسوخ في اختيار مواقع مشاريع التطوير العقاري؟", a: "نركز على الأحياء الاستراتيجية في شمال وشرق الرياض ذات البنية التحتية المتطورة، وبالقرب من المحاور الرئيسية والجهات الحيوية والمدارس المتميزة ومراكز الأعمال لضمان نمو القيمة الاستثمارية." },
+      { q: "ما هي معايير رسوخ في اختيار مواقع مشاريع التطوير العقاري؟", a: "نركز على الأحياء الاستراتيجية في جدة ذات البنية التحتية المتطورة، وبالقرب من المحاور الرئيسية والجهات الحيوية والمدارس المتميزة ومراكز الأعمال لضمان نمو القيمة الاستثمارية." },
       { q: "هل مشاريع رسوخ التطويرية حاصلة على تراخيص وافي؟", a: "نعم، كافة مشاريعنا التي تُطرح قبل أو أثناء البناء تكون مرخصة بالكامل من لجنة البيع أو التأجير على الخارطة (وافي) مع وجود حسابات ضمان مصرفية مخصصة لحماية أموال المستثمرين." },
       { q: "كيف تضمن رسوخ الجودة الإنشائية للصروح المطورة؟", a: "نلتزم 100% بالكود السعودي للمباني، مع تعيين مكاتب إشراف هندسي مستقلة، وفحوصات مخبرية مستمرة للخرسانات والحديد والعوازل في كل مرحلة من مراحل البناء." }
     ],
-    whatsAppMsg: "مرحباً شركة رسوخ العقارية، أود الاستفسار عن خدمة (التطوير العقاري والاستثمار) والفرص الاستثمارية المتاحة لديكم."
+    whatsAppMsg: "مرحباً شركة رسوخ العمرانية، أود الاستفسار عن خدمة (التطوير العقاري والاستثمار) والفرص الاستثمارية المتاحة لديكم."
   },
 
   "project-management": {
@@ -173,10 +173,10 @@ const SERVICES_DATA = {
     ],
     faqs: [
       { q: "ما الفرق بين المقاول وفريق الإشراف الهندسي من رسوخ؟", a: "المقاول هو المنفذ، بينما فريق رسوخ هو ممثل المالك الحصري الذي يراقب المقاول، ويفحص جودة المواد، ويدقق الأسعار والمستخلصات، ويضمن تطبيق المواصفات بدقة متناهية دون مجاملة." },
-      { q: "كيف أتابع سير العمل في مشروعي إذا كنت مشغولاً أو خارج الرياض؟", a: "نوفر لك لوحة تحكم رقمية مع تقارير أسبوعية تفصيلية مدعومة بالصور ومقاطع الفيديو التوثيقية ونسب الإنجاز الفعلي مقارنة بالمخطط." },
+      { q: "كيف أتابع سير العمل في مشروعي إذا كنت مشغولاً أو خارج جدة؟", a: "نوفر لك لوحة تحكم رقمية مع تقارير أسبوعية تفصيلية مدعومة بالصور ومقاطع الفيديو التوثيقية ونسب الإنجاز الفعلي مقارنة بالمخطط." },
       { q: "هل تقدمون خدمات الإشراف على الفلل الخاصة أم فقط المشاريع الكبرى؟", a: "نقدم خدماتنا لكافة الصروح: الفلل السكنية الفاخرة، المجمعات السكنية، والمباني التجارية والمكتبية، بذات المستوى العالي من الاحترافية." }
     ],
-    whatsAppMsg: "مرحباً شركة رسوخ العقارية، أود الاستفسار عن خدمة (إدارة المشاريع والإشراف الهندسي) لمشروعي."
+    whatsAppMsg: "مرحباً شركة رسوخ العمرانية، أود الاستفسار عن خدمة (إدارة المشاريع والإشراف الهندسي) لمشروعي."
   },
 
   "sales-marketing": {
@@ -263,7 +263,7 @@ const SERVICES_DATA = {
       { q: "هل يمكنني حجز الوحدة السكنية عبر الإنترنت؟", a: "نعم، نوفر خدمة حجز إلكترونية موثقة تتيح لك الاطلاع على المخططات واختيار الوحدة وسداد العربون لحجزها رسمياً." },
       { q: "كمطور عقاري، ما الذي تقدمه رسوخ لتسويق مشروعي بالكامل؟", a: "نتولى دورة التسويق والمبيعات الشاملة: من التسعير وصناعة الهوية والحملات الرقمية، وحتى إدارة صالة المبيعات وإبرام العقود وتوريد المبالغ لحسابك." }
     ],
-    whatsAppMsg: "مرحباً شركة رسوخ العقارية، أود الاستفسار عن خدمة (التسويق والمبيعات) وعروض المشاريع المتاحة."
+    whatsAppMsg: "مرحباً شركة رسوخ العمرانية، أود الاستفسار عن خدمة (التسويق والمبيعات) وعروض المشاريع المتاحة."
   },
 
   "consulting": {
@@ -350,7 +350,7 @@ const SERVICES_DATA = {
       { q: "هل دراسات الجدوى من رسوخ مقبولة لدى جهات التمويل والصناديق؟", a: "نعم، نعد دراساتنا وفق منهجيات مهنية صارمة ونماذج مالية معتمدة تلبي اشتراطات البنوك السعودية وصناديق الاستثمار العقاري المرخصة." },
       { q: "ما هي المدة الزمنية المستغرقة لإعداد دراسة جدوى متكاملة؟", a: "تتراوح المدة عادة بين أسبوعين إلى 4 أسابيع بحسب حجم المشروع وتعقيد مكوناته الاستثمارية." }
     ],
-    whatsAppMsg: "مرحباً شركة رسوخ العقارية، أود الاستفسار عن خدمة (الاستشارات ودراسات الجدوى العقارية) لموقعي الاستثماري."
+    whatsAppMsg: "مرحباً شركة رسوخ العمرانية، أود الاستفسار عن خدمة (الاستشارات ودراسات الجدوى العقارية) لموقعي الاستثماري."
   },
 
   "architectural-design": {
@@ -360,8 +360,8 @@ const SERVICES_DATA = {
     category: "التصميم والهندسة المعمارية",
     title: "التصميم المعماري والديكور الداخلي",
     enTitle: "Architectural Design & Luxury Interior Architecture",
-    slogan: "صياغة هوية بصرية معمارية فريدة تدمج الطراز السلماني النجدي الأصيل مع حداثة الفخامة العالمية والتصميم الداخلي المتقن.",
-    overview: "نبدع في رسوخ بتحويل الأفكار والاحتياجات إلى لوحات معمارية استثنائية. يقود استوديو التصميم لدينا نخبة من المعماريين ومصممي الديكور الذين يجمعون بين فلسفة الطراز السلماني النجدي والتقنيات البيئية المستدامة، مع التركيز على الانسيابية والإنارة الطبيعية واختيار أرقى الخامات العالمية لابتكار صروح معمارية تسر الأنظار وتدوم لأجيال.",
+    slogan: "صياغة هوية بصرية معمارية فريدة تدمج الأصالة المعمارية مع حداثة الفخامة العالمية والتصميم الداخلي المتقن.",
+    overview: "نبدع في رسوخ بتحويل الأفكار والاحتياجات إلى لوحات معمارية استثنائية. يقود استوديو التصميم لدينا نخبة من المعماريين ومصممي الديكور الذين يجمعون بين فلسفة العمارة الأصيلة والتقنيات البيئية المستدامة، مع التركيز على الانسيابية والإنارة الطبيعية واختيار أرقى الخامات العالمية لابتكار صروح معمارية تسر الأنظار وتدوم لأجيال.",
     heroImage: "img/projects/interior-master.webp",
     singleShowcase: {
       url: "img/projects/interior-master.webp",
@@ -371,7 +371,7 @@ const SERVICES_DATA = {
     scopes: [
       {
         title: "التصميم المعماري للواجهات (Exterior Facades)",
-        desc: "واجهات من حجر الرياض الطبيعي، زجاج استركشر عازل، وتفاصيل مودرن مستوحاة من الهوية النجدية.",
+        desc: "واجهات من الحجر الطبيعي، زجاج استركشر عازل، وتفاصيل مودرن مستوحاة من الهوية المحلية.",
         tag: "واجهات خارجية"
       },
       {
@@ -427,17 +427,17 @@ const SERVICES_DATA = {
       }
     ],
     warranties: [
-      { title: "توافق 100% مع كود البناء السعودي (SBC)", period: "معتمد نظامياً", provider: "استيفاء اشتراطات أمانة منطقة الرياض" },
+      { title: "توافق 100% مع كود البناء السعودي (SBC)", period: "معتمد نظامياً", provider: "استيفاء اشتراطات أمانة محافظة جدة" },
       { title: "حزمة المخططات التنفيذية الكاملة (Shop Drawings)", period: "ملف تفصيلي", provider: "جاهزة للتنفيذ المباشر دون تعديلات" },
       { title: "حماية حقوق الملكية الفكرية للتصميم", period: "تصميم حصري", provider: "تصاميم خاصة غير مكررة لكل عميل" },
       { title: "دعم فني واستشاري أثناء فترة البناء", period: "طوال مدة التنفيذ", provider: "فريق استوديو التصميم بشركة رسوخ" }
     ],
     faqs: [
-      { q: "ما الذي يميز فلسفة التصميم المعماري في رسوخ؟", a: "نجمع بين جماليات الطراز السلماني النجدي ومتطلبات الرفاهية المعاصرة: أسقف مرتفعة، إضاءة طبيعية وافرة، خصوصية كاملة للعائلة، وتكامل تام بين الفراغات الداخلية والحدائق الخارجية." },
+      { q: "ما الذي يميز فلسفة التصميم المعماري في رسوخ؟", a: "نجمع بين جماليات العمارة الأصيلة ومتطلبات الرفاهية المعاصرة: أسقف مرتفعة، إضاءة طبيعية وافرة، خصوصية كاملة للعائلة، وتكامل تام بين الفراغات الداخلية والحدائق الخارجية." },
       { q: "هل أحصل على مخططات معتمدة وجاهزة لإصدار رخصة البناء فوراً؟", a: "نعم، كافة تصاميمنا تصدر عبر منصة بلدي بمخططات هندسية معتمدة ومتوافقة بالكامل مع كود البناء السعودي وكود وادي حنيفة والأمانة." },
       { q: "هل يشمل التصميم الداخلي اختيار الأثاث والمواد الفعلية؟", a: "نعم، نقدم جداول مواصفات تفصيلية بأسماء الموردين، أكواد الدهانات، أنواع الرخام، وتصاميم الأثاث والمطابخ الموصى بها لتنفيذ سهل ودقيق." }
     ],
-    whatsAppMsg: "مرحباً شركة رسوخ العقارية، أود الاستفسار عن خدمة (التصميم المعماري والديكور الداخلي) لتصميم صرحي الخاص."
+    whatsAppMsg: "مرحباً شركة رسوخ العمرانية، أود الاستفسار عن خدمة (التصميم المعماري والديكور الداخلي) لتصميم صرحي الخاص."
   },
 
   "facility-management": {
@@ -524,7 +524,7 @@ const SERVICES_DATA = {
       { q: "كيف تتم إدارة مصاريف اتحاد الملاك في المجمعات السكنية؟", a: "تتم إدارة المصاريف عبر حساب مصرفي رسمي مخصص للمجمع مع إصدار كشوفات حساب وتقارير ربع سنوية مفصلة تضمن الشفافية المطلقة لكل مالك." },
       { q: "هل تقدمون خدمات تأجير الوحدات وتحصيل الإيجارات للمستثمرين؟", a: "نعم، نقدم خدمة إدارة الأملاك الكاملة: اختيار المستأجرين، توثيق العقود عبر منصة إيجار، تحصيل الإيرادات، ومتابعة الصيانة الدورية نيابة عن المالك." }
     ],
-    whatsAppMsg: "مرحباً شركة رسوخ العقارية، أود الاستفسار عن خدمة (إدارة الأصول وتشغيل المرافق) لمجمعي العقاري."
+    whatsAppMsg: "مرحباً شركة رسوخ العمرانية، أود الاستفسار عن خدمة (إدارة الأصول وتشغيل المرافق) لمجمعي العقاري."
   }
 };
 
@@ -571,8 +571,8 @@ const MASTERPIECE_FOOTER_HTML = `
         <!-- Col 1: Brand Logo & About Rosokh -->
         <div class="footer-brand-box">
           <div class="footer-logo-wrap">
-            <a href="index.html" aria-label="شركة رسوخ العقارية">
-              <img src="./img/logo.webp" alt="شركة رسوخ العقارية" class="footer-brand-logo">
+            <a href="index.html" aria-label="شركة رسوخ العمرانية">
+              <img src="./img/logo.webp" alt="شركة رسوخ العمرانية" class="footer-brand-logo">
             </a>
           </div>
 
@@ -611,10 +611,10 @@ const MASTERPIECE_FOOTER_HTML = `
             <span>مشاريعنا</span>
           </h4>
           <ul class="footer-links-list">
-            <li><a href="project-single.html?id=elite">رسوخ إيليت (حي حطين)</a></li>
-            <li><a href="project-single.html?id=residence">رسوخ ريزيدنس (حي النرجس)</a></li>
-            <li><a href="project-single.html?id=riwaq">رسوخ رواق (حي الياسمين)</a></li>
-            <li><a href="project-single.html?id=darwazah262">رسوخ دروازة 262</a></li>
+            <li><a href="projects/rosokh-elite/">رسوخ إيليت (حي حطين)</a></li>
+            <li><a href="projects/rosokh-residence/">رسوخ ريزيدنس (حي النرجس)</a></li>
+            <li><a href="projects/rosokh-riwaq/">رسوخ رواق (حي الياسمين)</a></li>
+            <li><a href="projects/rosokh-darwazah262/">رسوخ دروازة 262</a></li>
             <li><a href="index.html#projects">سلسلة رسوخ السكنية</a></li>
           </ul>
         </div>
@@ -687,7 +687,7 @@ const MASTERPIECE_FOOTER_HTML = `
       <div class="container">
         <div class="bottom-bar-flex">
           <p class="footer-copy-text">
-            جميع الحقوق محفوظة © شركة رسوخ العقارية 2026. ريادة في بناء مجتمعات تدوم.
+            جميع الحقوق محفوظة © شركة رسوخ العمرانية 2026. ريادة في بناء مجتمعات تدوم.
           </p>
           <div class="footer-legal-links">
             <a href="#">سياسة الخصوصية</a>
@@ -799,7 +799,7 @@ function generateServiceHtml(service) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${service.title} | شركة رسوخ العقارية</title>
+  <title>${service.title} | شركة رسوخ العمرانية</title>
   <meta name="description" content="${service.slogan}">
   
   <!-- Google Fonts: Almarai -->
@@ -820,8 +820,8 @@ function generateServiceHtml(service) {
     <div class="container">
       <nav class="navbar">
         <!-- Brand Logo -->
-        <a href="index.html" class="brand-logo" aria-label="شركة رسوخ العقارية">
-          <img src="./img/logo.webp" alt="شركة رسوخ العقارية" class="navbar-brand-logo">
+        <a href="index.html" class="brand-logo" aria-label="شركة رسوخ العمرانية">
+          <img src="./img/logo.webp" alt="شركة رسوخ العمرانية" class="navbar-brand-logo">
         </a>
 
         <!-- Desktop Navigation Menu -->
@@ -879,25 +879,25 @@ function generateServiceHtml(service) {
             <div class="dropdown-menu projects-mega-dropdown">
               <div class="mega-columns-grid">
                 <div class="mega-column">
-                  <a href="project-single.html?id=elite" class="project-item">
+                  <a href="projects/rosokh-elite/" class="project-item">
                     <div class="project-item-inner">
                       <div class="project-mini-icon"><svg viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg></div>
                       <span>رسوخ إيليت</span>
                     </div>
                   </a>
-                  <a href="project-single.html?id=residence" class="project-item">
+                  <a href="projects/rosokh-residence/" class="project-item">
                     <div class="project-item-inner">
                       <div class="project-mini-icon"><svg viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg></div>
                       <span>رسوخ ريزيدنس</span>
                     </div>
                   </a>
-                  <a href="project-single.html?id=riwaq" class="project-item">
+                  <a href="projects/rosokh-riwaq/" class="project-item">
                     <div class="project-item-inner">
                       <div class="project-mini-icon"><svg viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg></div>
                       <span>رسوخ رواق</span>
                     </div>
                   </a>
-                  <a href="project-single.html?id=darwazah262" class="project-item">
+                  <a href="projects/rosokh-darwazah262/" class="project-item">
                     <div class="project-item-inner">
                       <div class="project-mini-icon"><svg viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg></div>
                       <span>رسوخ دروازة 262</span>
@@ -906,31 +906,31 @@ function generateServiceHtml(service) {
                 </div>
 
                 <div class="mega-column">
-                  <a href="project-single.html?id=269" class="project-item">
+                  <a href="projects/rosokh-269/" class="project-item">
                     <div class="project-item-inner"><span>رسوخ 269</span></div>
                   </a>
-                  <a href="project-single.html?id=235" class="project-item">
+                  <a href="projects/rosokh-235/" class="project-item">
                     <div class="project-item-inner"><span>رسوخ 235</span></div>
                   </a>
-                  <a href="project-single.html?id=247" class="project-item">
+                  <a href="projects/rosokh-247/" class="project-item">
                     <div class="project-item-inner"><span>رسوخ 247</span></div>
                   </a>
-                  <a href="project-single.html?id=248" class="project-item">
+                  <a href="projects/rosokh-248/" class="project-item">
                     <div class="project-item-inner"><span>رسوخ 248</span></div>
                   </a>
                 </div>
 
                 <div class="mega-column">
-                  <a href="project-single.html?id=257" class="project-item">
+                  <a href="projects/rosokh-257/" class="project-item">
                     <div class="project-item-inner"><span>رسوخ 257</span></div>
                   </a>
-                  <a href="project-single.html?id=258" class="project-item">
+                  <a href="projects/rosokh-258/" class="project-item">
                     <div class="project-item-inner"><span>رسوخ 258</span></div>
                   </a>
-                  <a href="project-single.html?id=259" class="project-item">
+                  <a href="projects/rosokh-259/" class="project-item">
                     <div class="project-item-inner"><span>رسوخ 259</span></div>
                   </a>
-                  <a href="project-single.html?id=261" class="project-item">
+                  <a href="projects/rosokh-261/" class="project-item">
                     <div class="project-item-inner"><span>رسوخ 261</span></div>
                   </a>
                 </div>
@@ -1115,7 +1115,7 @@ function generateServiceHtml(service) {
                   <div class="block-icon-wrap">
                     <svg viewBox="0 0 24 24"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"/></svg>
                   </div>
-                  <h3 class="block-title">تصفح باقي خدمات رسوخ العقارية</h3>
+                  <h3 class="block-title">تصفح باقي خدمات رسوخ العمرانية</h3>
                 </div>
               </div>
               <div class="other-services-switcher-grid">
@@ -1267,7 +1267,7 @@ Object.values(SERVICES_DATA).forEach(service => {
 
 // 6. Generate service-single.html (dynamic fallback)
 const serviceSingleHtml = generateServiceHtml(SERVICES_DATA["development"])
-  .replace('<title>التطوير العقاري والاستثمار | شركة رسوخ العقارية</title>', '<title id="dynTitle">تفاصيل الخدمة | شركة رسوخ العقارية</title>')
+  .replace('<title>التطوير العقاري والاستثمار | شركة رسوخ العمرانية</title>', '<title id="dynTitle">تفاصيل الخدمة | شركة رسوخ العمرانية</title>')
   .replace('<body>', '<body data-dynamic="true">');
 fs.writeFileSync(path.join(ROOT_DIR, 'service-single.html'), serviceSingleHtml, 'utf8');
 console.log('✅ Generated service-single.html');

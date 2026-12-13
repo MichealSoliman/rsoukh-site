@@ -1,5 +1,5 @@
 /**
- * شركة رسوخ العقارية - Rosokh Real Estate
+ * شركة رسوخ العمرانية - Rosokh Real Estate
  * Interactive Features & Video Controllers
  * Font: Alexandria
  */
@@ -185,7 +185,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const email = document.getElementById('waLeadEmail')?.value.trim() || 'غير محدد';
       const interest = document.getElementById('waLeadInterest')?.value || 'استفسار عام';
 
-      const messageText = `مرحباً شركة رسوخ العقارية 🌟\nأود الاستفسار والتواصل بخصوص مشاريعكم العقارية:\n\n👤 *الاسم:* ${name}\n📱 *رقم الجوال:* ${phone}\n✉️ *البريد الإلكتروني:* ${email}\n🎯 *نوع الاهتمام:* ${interest}\n\nأرجو تزويدي بالأسعار والمخططات المتاحة، شكراً لكم!`;
+      const messageText = `مرحباً شركة رسوخ العمرانية 🌟\nأود الاستفسار والتواصل بخصوص مشاريعكم العقارية:\n\n👤 *الاسم:* ${name}\n📱 *رقم الجوال:* ${phone}\n✉️ *البريد الإلكتروني:* ${email}\n🎯 *نوع الاهتمام:* ${interest}\n\nأرجو تزويدي بالأسعار والمخططات المتاحة، شكراً لكم!`;
 
       const encodedMsg = encodeURIComponent(messageText);
       const waUrl = `https://wa.me/966920035338?text=${encodedMsg}`;
@@ -207,7 +207,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'رسـوخ إيـلـيـت',
       enTitle: 'ROSOKH ELITE',
       code: 'R-ELITE-01',
-      district: 'حي حطين الراقي (شمال الرياض)',
+      district: 'جدة',
       category: 'elite',
       categoryName: 'مشاريع النخبة',
       status: 'available',
@@ -216,7 +216,7 @@ document.addEventListener('DOMContentLoaded', () => {
       rooms: '6 أجنحة ماستر ملكية',
       warranty: '25 سنة هيكل إنشائي معتمد',
       deed: 'صك إلكتروني مستقل فوري',
-      desc: 'تحفة معمارية تنبض بالحداثة والخصوصية المطلقة في أرقى مربعات حي حطين؛ قصور وفلل فارهة صُممت لتلائم نخبة المجتمع، مع مسابح خاصة ومصاعد وتكييف مركزي مخفي VRF ونظام سمارت هوم متكامل.',
+      desc: 'مشروع سكني من رسوخ العمرانية في جدة.',
       img: 'img/projects/card-elite.webp',
       features: ['مسبح إنفينيتي خاص', 'مصعد بانورامي إيطالي', 'تكييف مركزي VRF مخفي', 'سمارت هوم كامل', 'كراج ذكي يتسع لـ 3 سيارات']
     },
@@ -225,7 +225,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'رسـوخ ريـزيـدنـس',
       enTitle: 'ROSOKH RESIDENCE',
       code: 'R-RES-02',
-      district: 'حي النرجس (شمال طريق الملك سلمان)',
+      district: 'جدة',
       category: 'elite',
       categoryName: 'مشاريع النخبة',
       status: 'available',
@@ -243,7 +243,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'رسـوخ رِواق',
       enTitle: 'ROSOKH RIWAQ',
       code: 'R-RWQ-03',
-      district: 'حي الياسمين النموذجي',
+      district: 'جدة',
       category: 'elite',
       categoryName: 'مشاريع النخبة',
       status: 'available',
@@ -252,7 +252,7 @@ document.addEventListener('DOMContentLoaded', () => {
       rooms: '4 غرف نوم',
       warranty: '15 سنة شاملة',
       deed: 'صك إلكتروني مستقل',
-      desc: 'فلل روف وشقق بوتيك فاخرة بتصميم نيوكلاسيك معاصر ومصاعد خاصة وإطلالات بانورامية مفتوحة في أحد أهدأ مواقع حي الياسمين.',
+      desc: 'مشروع سكني من رسوخ العمرانية في جدة.',
       img: 'img/projects/card-riwaq.webp',
       features: ['تراسات واسعة بإطلالة مفتوحة', 'دخول ذكي ببصمة وكود', 'مواقف سيارات قبو مظللة']
     },
@@ -297,7 +297,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'رسـوخ 235',
       enTitle: 'ROSOKH 235',
       code: 'R-235',
-      district: 'حي النرجس (موقع حيوي)',
+      district: 'جدة',
       category: 'series',
       categoryName: 'سلسلة رسوخ السكنية',
       status: 'sold',
@@ -306,7 +306,7 @@ document.addEventListener('DOMContentLoaded', () => {
       rooms: '4 غرف نوم',
       warranty: '20 سنة',
       deed: 'تم الإفراغ للملاك',
-      desc: 'تاون هاوس وأدوار سكنية مستقلة بمداخل سيارات خاصة وتشطيب سوبر ديلوكس في قلب حي النرجس الحيوي.',
+      desc: 'مشروع سكني من رسوخ العمرانية في جدة.',
       img: 'img/projects/card-235.webp',
       features: ['مدخل خاص لكل وحدة', 'عدادات كهرباء ومياه مستقلة']
     },
@@ -315,7 +315,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'رسـوخ 247',
       enTitle: 'ROSOKH 247',
       code: 'R-247',
-      district: 'حي الياسمين (مربع 14)',
+      district: 'جدة',
       category: 'series',
       categoryName: 'سلسلة رسوخ السكنية',
       status: 'available',
@@ -324,7 +324,7 @@ document.addEventListener('DOMContentLoaded', () => {
       rooms: '5 أجنحة ماستر',
       warranty: '25 سنة',
       deed: 'صك إلكتروني مستقل',
-      desc: 'فلل سكنية بطراز معماري سلماني حديث يدمج مفردات العمارة النجدية مع راحة وتقنيات الحياة المعاصرة.',
+      desc: 'مشروع سكني من رسوخ العمرانية في جدة.',
       img: 'img/projects/card-247.webp',
       features: ['طراز سلماني أصيل', 'أفنية داخلية مضاءة', 'مصعد مؤسس ومسبح']
     },
@@ -414,7 +414,7 @@ document.addEventListener('DOMContentLoaded', () => {
       rooms: '4 غرف نوم',
       warranty: '20 سنة',
       deed: 'تم الإفراغ للملاك',
-      desc: 'فلل دبلكس مودرن مع حدائق أسطح مجهزة لجلسات الشواء وإطلالات ساحرة على شمال الرياض.',
+      desc: 'مشروع سكني من رسوخ العمرانية في جدة.',
       img: 'img/projects/card-259.webp',
       features: ['حديقة سطح VIP', 'تصميم دبلكس فسيح']
     },
@@ -650,7 +650,7 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
 
           <div class="quickview-footer-actions">
-            <a href="project-single.html?id=${data.id}" class="btn-qv-fullpage">
+            <a href="projects/rosokh-${data.id}/" class="btn-qv-fullpage">
               <span>استكشف صفحة المشروع والمخططات</span>
               <svg viewBox="0 0 24 24"><path d="M14 7l-5 5 5 5V7z"/></svg>
             </a>

@@ -7128,3 +7128,37 @@ p, .p-card-type, .overview-paragraph, .f-desc, .w-sub {
 .floating-dock-wa .dock-btn-icon svg { width: 30px; height: 30px; color: #FFFFFF; fill: #FFFFFF; }
 
 .overview-highlight-banner:empty { display: none; }
+
+/* ----- Home: browse by district (SEO internal links) ----- */
+.home-districts-section { padding: 80px 0 40px; background: #FFFFFF; }
+.home-districts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.home-district-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  padding: 22px 20px;
+  border: 1px solid rgba(191, 159, 118, 0.35);
+  border-radius: 16px;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FBF8F3 100%);
+  text-decoration: none;
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.home-district-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: var(--secondary); }
+.hdc-name { font-size: 1.15rem; font-weight: 800; color: var(--primary); }
+.hdc-sub { font-size: 0.92rem; color: var(--secondary-dark); font-weight: 600; }
+.home-districts-all { text-align: center; margin: 26px 0 0; }
+.home-districts-all a { color: var(--primary); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 768px) {
+  .home-districts-section { padding: 56px 0 24px; }
+  .home-districts-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .home-district-card { padding: 16px 14px; }
+  .hdc-name { font-size: 1rem; }
+  .hdc-sub { font-size: 0.82rem; }
+}

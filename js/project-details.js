@@ -1,5 +1,5 @@
 /**
- * شركة رسوخ العقارية - Rosokh Real Estate
+ * شركة رسوخ العمرانية - Rosokh Real Estate
  * Dynamic Project Single Page Engine
  * Loads and renders project data strictly from data/projects.json
  * Implements Conditional Rendering: Missing fields are NEVER rendered!
@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // 1. Get Project ID from URL query parameters (e.g. ?id=elite)
   const urlParams = new URLSearchParams(window.location.search);
-  const projectId = urlParams.get('id') || 'elite';
+  const projectId = window.PROJECT_ID || urlParams.get('id') || 'elite';
 
   // 2. Fetch Projects Data from JSON
   let allProjects = {};
@@ -45,9 +45,10 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   // 3. Render Page Header & Title
-  document.title = `${project.name} | شركة رسوخ العقارية`;
+  // Static project pages (projects/rosokh-*/) already ship an SEO title & description: keep them.
+  if (!window.PROJECT_ID) document.title = `${project.name} | شركة رسوخ العمرانية`;
   const metaDesc = document.querySelector('meta[name="description"]');
-  if (metaDesc && project.subtitle) {
+  if (!window.PROJECT_ID && metaDesc && project.subtitle) {
     metaDesc.setAttribute('content', `${project.name} - ${project.subtitle}`);
   }
 
@@ -141,13 +142,13 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   if (heroWhatsAppBtn) {
-    const waText = encodeURIComponent(`مرحباً شركة رسوخ العقارية، أود الاستفسار عن مشروع (${project.name} - ${project.code || ''}).`);
+    const waText = encodeURIComponent(`مرحباً شركة رسوخ العمرانية، أود الاستفسار عن مشروع (${project.name} - ${project.code || ''}).`);
     heroWhatsAppBtn.href = `https://wa.me/966920035338?text=${waText}`;
   }
 
   const floatingWhatsAppBtn = document.getElementById('floatingWhatsAppBtn');
   if (floatingWhatsAppBtn && project) {
-    const waText = encodeURIComponent(`مرحباً شركة رسوخ العقارية، أود الاستفسار عن تفاصيل وحجز مشروع (${project.name} - ${project.code || ''}).`);
+    const waText = encodeURIComponent(`مرحباً شركة رسوخ العمرانية، أود الاستفسار عن تفاصيل وحجز مشروع (${project.name} - ${project.code || ''}).`);
     floatingWhatsAppBtn.href = `https://wa.me/966920035338?text=${waText}`;
   }
 
@@ -751,7 +752,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   // Populate Mobile Bottom Action Bar
   const mBarWaBtn = document.getElementById('mBarWaBtn');
   if (mBarWaBtn) {
-    const waText = encodeURIComponent(`مرحباً شركة رسوخ العقارية، أود الاستفسار عن مشروع (${project.name} - ${project.code || ''}).`);
+    const waText = encodeURIComponent(`مرحباً شركة رسوخ العمرانية، أود الاستفسار عن مشروع (${project.name} - ${project.code || ''}).`);
     mBarWaBtn.href = `https://wa.me/966920035338?text=${waText}`;
   }
 
@@ -776,7 +777,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       const viewerParams = new URLSearchParams({
         file: project.brochurePdf,
         title: 'كتالوج ' + project.name,
-        back: 'project-single.html?id=' + (project.id || '')
+        back: 'projects/rosokh-' + (project.id || '') + '/'
       });
       sidebarBrochureBtn.href = 'pdf-viewer.html?' + viewerParams.toString();
       sidebarBrochureBtn.removeAttribute('download');
@@ -793,7 +794,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // WhatsApp Pre-filled CTA
   if (sidebarWhatsAppBtn) {
-    const waText = encodeURIComponent(`مرحباً شركة رسوخ العقارية، أود الاستفسار عن تفاصيل ومشروع (${project.name} - ${project.code || ''}).`);
+    const waText = encodeURIComponent(`مرحباً شركة رسوخ العمرانية، أود الاستفسار عن تفاصيل ومشروع (${project.name} - ${project.code || ''}).`);
     sidebarWhatsAppBtn.href = `https://wa.me/966920035338?text=${waText}`;
   }
 
@@ -848,7 +849,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             <p class="p-card-type">${sim.subtitle || ''}</p>
             
             <div class="p-card-footer">
-              <a href="project-single.html?id=${sim.id}" class="p-card-link-btn" style="width:100%;justify-content:center;">
+              <a href="projects/rosokh-${sim.id}/" class="p-card-link-btn" style="width:100%;justify-content:center;">
                 <span>عرض المشروع</span>
                 <svg viewBox="0 0 24 24"><path d="M14 7l-5 5 5 5V7z"/></svg>
               </a>
@@ -875,7 +876,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       if (modalProjectInput) modalProjectInput.value = `${project.name} (${project.code || ''})`;
       const modalWaBtn = document.getElementById('modalWaBtn');
       if (modalWaBtn && project) {
-        modalWaBtn.href = `https://wa.me/966920035338?text=${encodeURIComponent(`مرحباً شركة رسوخ العقارية، أود حجز موعد معاينة لمشروع (${project.name} - ${project.code || ''}).`)}`;
+        modalWaBtn.href = `https://wa.me/966920035338?text=${encodeURIComponent(`مرحباً شركة رسوخ العمرانية، أود حجز موعد معاينة لمشروع (${project.name} - ${project.code || ''}).`)}`;
       }
       bookingModal.classList.add('active');
       document.body.style.overflow = 'hidden';
@@ -914,7 +915,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       const email = document.getElementById('waLeadEmail')?.value.trim() || 'غير محدد';
       const interest = document.getElementById('waLeadInterest')?.value || 'استفسار عام';
 
-      const messageText = `مرحباً شركة رسوخ العقارية 🌟\nأود الاستفسار والتواصل بخصوص مشروع (${project.name} - ${project.code || ''}):\n\n👤 *الاسم:* ${name}\n📱 *رقم الجوال:* ${phone}\n✉️ *البريد الإلكتروني:* ${email}\n🎯 *نوع الاهتمام:* ${interest}\n\nأرجو تزويدي بكافة التفاصيل والأسعار والمخططات المتاحة، شكراً لكم!`;
+      const messageText = `مرحباً شركة رسوخ العمرانية 🌟\nأود الاستفسار والتواصل بخصوص مشروع (${project.name} - ${project.code || ''}):\n\n👤 *الاسم:* ${name}\n📱 *رقم الجوال:* ${phone}\n✉️ *البريد الإلكتروني:* ${email}\n🎯 *نوع الاهتمام:* ${interest}\n\nأرجو تزويدي بكافة التفاصيل والأسعار والمخططات المتاحة، شكراً لكم!`;
 
       const encodedMsg = encodeURIComponent(messageText);
       const waUrl = `https://wa.me/966920035338?text=${encodedMsg}`;

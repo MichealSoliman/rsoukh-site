@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title id="pageTitle">مشروع رسوخ إيليت | شركة رسوخ العقارية</title>
-  <meta name="description" content="تفاصيل ومخططات صروح شركة رسوخ العقارية في أرقى أحياء الرياض - صكوك إلكترونية وضمانات حتى 25 عاماً.">
+  <title id="pageTitle">مشروع رسوخ إيليت | شركة رسوخ العمرانية</title>
+  <meta name="description" content="تفاصيل ومخططات صروح شركة رسوخ العمرانية في أرقى أحياء الرياض - صكوك إلكترونية وضمانات حتى 25 عاماً.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
@@ -273,7 +273,7 @@
   <!-- Navigation Header (Matching Index) -->
   <header class="site-header scrolled">
     <div class="container header-container">
-      <a href="index.html" class="brand-logo" aria-label="شركة رسوخ العقارية">
+      <a href="index.html" class="brand-logo" aria-label="شركة رسوخ العمرانية">
         <div class="brand-emblem">
           <svg viewBox="0 0 24 24"><path d="M12 2L2 9.5V22h7v-7h6v7h7V9.5L12 2zm0 3.8l6 4.5v9.7h-3v-7H9v7H6V10.3l6-4.5z"/></svg>
         </div>
@@ -740,7 +740,7 @@
     const project = projectsData[projectId] || projectsData['elite'];
 
     // Populate Page Elements
-    document.getElementById('pageTitle').textContent = `مشروع ${project.title} | شركة رسوخ العقارية`;
+    document.getElementById('pageTitle').textContent = `مشروع ${project.title} | شركة رسوخ العمرانية`;
     document.getElementById('breadcrumbCurrent').textContent = project.title;
     document.getElementById('pTitle').childNodes[0].nodeValue = project.title + ' ';
     document.getElementById('pEnTitle').textContent = project.enTitle;
@@ -766,7 +766,7 @@
     document.getElementById('specDeed').textContent = project.deed;
 
     // WhatsApp CTA
-    document.getElementById('pWhatsAppBtn').href = `https://wa.me/966920035338?text=${encodeURIComponent('مرحباً شركة رسوخ العقارية، أود الاستفسار عن مشروع ' + project.title)}`;
+    document.getElementById('pWhatsAppBtn').href = `https://wa.me/966920035338?text=${encodeURIComponent('مرحباً شركة رسوخ العمرانية، أود الاستفسار عن مشروع ' + project.title)}`;
 
     // Floor plan switcher
     function switchPlan(btn, type) {

@@ -61,7 +61,7 @@
         <span class="rmap-info-district">${esc(p.district)}</span>
         <div class="rmap-info-actions">
           <a href="${esc(p.link)}" target="_blank" rel="noopener" class="rmap-act-loc">افتح الموقع</a>
-          <a href="${BASE}project-single.html?id=${encodeURIComponent(p.id)}" class="rmap-act-details">التفاصيل</a>
+          <a href="${BASE}projects/rosokh-${encodeURIComponent(p.id)}/" class="rmap-act-details">التفاصيل</a>
         </div>
       </div>`;
   }

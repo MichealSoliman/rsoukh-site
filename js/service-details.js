@@ -1,5 +1,5 @@
 /**
- * شركة رسوخ العقارية - Rosokh Real Estate
+ * شركة رسوخ العمرانية - Rosokh Real Estate
  * Service Single Page Details Engine & Interactive Features
  */
 
@@ -31,7 +31,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (floatingWhatsAppBtn) {
     const serviceTitle = document.querySelector('.hero-title-main')?.textContent?.trim();
     if (serviceTitle) {
-      const waText = encodeURIComponent(`مرحباً شركة رسوخ العقارية، أود الاستفسار وطلب خدمة (${serviceTitle}).`);
+      const waText = encodeURIComponent(`مرحباً شركة رسوخ العمرانية، أود الاستفسار وطلب خدمة (${serviceTitle}).`);
       floatingWhatsAppBtn.href = `https://wa.me/966920035338?text=${waText}`;
     }
   }
@@ -102,14 +102,14 @@ window.submitServiceConsultation = function(serviceTitle) {
   }
 
   const messageText = [
-    `*طلب استشارة VIP - شركة رسوخ العقارية*`,
+    `*طلب استشارة VIP - شركة رسوخ العمرانية*`,
     `الخدمة المطلوبة: ${serviceTitle}`,
     `الاسم الكريم: ${name}`,
     `رقم الجوال: ${phone}`,
     `نوع العقار / المشروع: ${type}`,
     notes ? `ملاحظات العميل: ${notes}` : null,
     `--------------------------------`,
-    `تم الإرسال عبر البوابة الرسمية لشركة رسوخ العقارية`
+    `تم الإرسال عبر البوابة الرسمية لشركة رسوخ العمرانية`
   ].filter(Boolean).join('\n');
 
   const waUrl = `https://wa.me/966920035338?text=${encodeURIComponent(messageText)}`;
