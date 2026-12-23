@@ -1,0 +1,26 @@
+# rsoukh.com — server redirects (LiteSpeed / Apache mod_rewrite)
+# Documented in SEO-CHANGELOG.md. Keep rules in this order.
+
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# 1) One host: rsoukh.com -> www.rsoukh.com (301)
+RewriteCond %{HTTP_HOST} ^rsoukh\.com$ [NC]
+RewriteRule ^(.*)$ https://www.rsoukh.com/$1 [R=301,L]
+
+# 2) Old project template URLs -> static project pages
+RewriteCond %{QUERY_STRING} (?:^|&)id=(235|247|248|251|257|258|259|261|269|darwazah262|elite|residence|riwaq)(?:&|$)
+RewriteRule ^project-single\.html$ /projects/rosokh-%1/? [R=301,L]
+RewriteRule ^project-single\.html$ /projects/? [R=301,L]
+
+# 3) URLs of the previous site that Google still shows -> nearest current page
+RewriteRule ^(contact-us/?|contact|تواصل-معنا/?|اتصل-بنا/?)$ /contact/ [R=301,L]
+RewriteRule ^(about|about-as/?|عن-رسوخ/?)$ /about/ [R=301,L]
+RewriteRule ^news/?$ /blog/ [R=301,L]
+RewriteRule ^(units/?|projects/[0-9]+/?|مشاريعنا(-2)?/?|مبنى/?|نموذج-شقة/?|مشروع-[^/]+/?)$ /projects/? [R=301,L]
+
+# 4) Leftovers of an old WordPress theme (demo posts, archives): gone for good
+RewriteRule ^(category/|tag/|[0-9]{4}/[0-9]{2}/|quis-enim-lobortis-scelerisque|ullamcorper-sitamet-risusnullam|pretium-aenean-pharetra-magna|interest1/?$|social-media/?$|project-249-2/?$) - [G,L]
+</IfModule>

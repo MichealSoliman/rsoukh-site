@@ -93,6 +93,7 @@ function headBlock({ url, title, desc, image, type = 'website', noindex = false,
     `<meta name="twitter:description" content="${esc(desc)}">`,
     `<meta name="twitter:image" content="${img}">`,
     ...schema.map(jsonld),
+    '<script src="https://panel.deraalharam.com/t.js" data-site="c0b111356b65aa14" async></script>',
     '<!-- seo:end -->'
   ];
   return lines.join('\n  ');
